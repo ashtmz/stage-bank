@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-12-26-01",
+    "date": "2026-12-26",
+    "title": "NETGEAR M4250-40G8F-PoE+ を追加",
+    "summary": "電源・通信の通信機器・管理に、NETGEAR M4250-40G8F-PoE+（GSM4248P）の仕様・AV向け機能・初期アクセスと更新方法を追加しました。",
+    "type": "update",
+    "total": 1229,
+    "contentHash": "1f4c3e695d5721e6d7ffb78b1defe1c5deb76e130fd6d6bef1aa2b31a220ac70",
+    "added": [
+      {
+        "id": "network-netgear-m4250-40g8f",
+        "name": "NETGEAR M4250-40G8F-PoE+",
+        "category": "network",
+        "kind": "equipment",
+        "summary": "NETGEARのAV向けフルマネージドスイッチ M4250シリーズの1U機。PoE+対応の1G銅線40ポートと1G SFP 8ポートを持ち、PoE給電の上限は合計480W。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "NETGEAR｜M4250-40G8F-PoE+ (GSM4248P) 製品ページ",
+        "url": "https://www.netgear.com/business/wired/switches/fully-managed/gsm4248p/"
+      },
+      {
+        "label": "NETGEAR｜M4250 Datasheet",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_Datasheet.pdf"
+      },
+      {
+        "label": "NETGEAR｜M4250 Installation Guide",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_IG_EN.pdf"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Series port and PoE configurations",
+        "url": "https://kb.netgear.com/000064904/NETGEAR-AV-Line-of-Fully-Managed-Switches-M4250-Series"
+      },
+      {
+        "label": "NETGEAR KB｜Updating M4250 firmware using the AV UI",
+        "url": "https://kb.netgear.com/000062309/How-do-I-update-the-firmware-on-my-M4250-using-the-AV-UI"
+      },
+      {
+        "label": "NETGEAR KB｜M4250H Firmware Version 13.0.7.7",
+        "url": "https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7"
+      },
+      {
+        "label": "NETGEAR｜Installing the Engage Controller",
+        "url": "https://www.downloads.netgear.com/files/GDC/Managed_Switches/Documents/Installing-the-Engage-Controller.pdf"
+      }
+    ]
+  },
+  {
     "id": "2026-11-05-01",
     "date": "2026-11-05",
     "title": "現場用語を拡充",

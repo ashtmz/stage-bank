@@ -23722,6 +23722,69 @@
     ]
   },
   {
+    "id": "network-netgear-m4250-40g8f",
+    "name": "NETGEAR M4250-40G8F-PoE+",
+    "category": "network",
+    "kind": "equipment",
+    "definition": "NETGEARのAV向けフルマネージドスイッチ M4250シリーズの1U機。PoE+対応の1G銅線40ポートと1G SFP 8ポートを持ち、PoE給電の上限は合計480W。",
+    "hash": "7f7d5343b28fddcbde111bb701aebb95c92a188ce47a517cbf0f13a28c9767a0",
+    "fields": {
+      "id": "2c8ff405327aeaef9428a085636b62a337415649e14be56296344e35bcb2556c",
+      "name": "f0dca9f5e33888fdfb5230cf249d4230fd88d58c70c134128ed82720ddb48d93",
+      "reading": "97487ef9e4a6468d11b2a1aa4e553e2bfcf9a401aee50330fb87ca0c0013f110",
+      "english": "892a23f491c9d9664a3ad40bd5bdbe0b4e8c5d4dfe563ba3057774ee5b5dfb74",
+      "aliases": "0f0b33e11aaa904c4afd4a3045062b6cb953583daf0730a333afbb30325e6dc1",
+      "category": "57b8970d2bd78c559a08c62a134238a8ac9bc182c20322c4dcc7690ac409b200",
+      "subcategory": "7d3b43f6695b7dd37965ec672b531a19c468391b0300d4da08ac2177772bc524",
+      "definition": "34f404b35b09dfaaa9b2aabd93ff872f5901e1c0790e38fe8b9d6c7ae4c7798a",
+      "detail": "e3d3466c11a728472ca2ec93b9a70622badfc7a8b2c02e7ccd39da12c177d11a",
+      "usage": "b0ec71c957c502b46150e47495f43634da1f36645a299bbfcf9675c71e2b8ddc",
+      "examples": "fe8bead92548f5cbaf63de665ecdb1223aa9e9ea94251858f8638670ad4e2c1c",
+      "pitfalls": "78267d5c2a8a8648e0c4bf0df71682a89708a47d1d077d63bb3ba6fbe4f15716",
+      "japan": "cee063bd96e95151ae649c1673cb096c97e80430e90e15edefc3d1f46c801c4a",
+      "us": "6f860a4cee4e3c3c679c133b33f62f011849b23868178cf43f7e0a7977844cba",
+      "uk": "6f860a4cee4e3c3c679c133b33f62f011849b23868178cf43f7e0a7977844cba",
+      "note": "dda379d83f0c03b626b1557540364fb3c823869e9b6685d155a9f8220e488572",
+      "related": "40b70297f09e52464255fd9566ee5334508d9c9dd832830401fb4936c3b15d5c",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "ee4d82775a80b68a99bd625c714e6382bc56df584b0fc3d388341ee35fa33100",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "9e4295266fa6adf24cb6fa2ba6c5633c6bee891ab3eb710b101c22125cea0c7d",
+      "version": "a529807fa17e0dc3d81a3cc9afef6cf88a167e54be57261f18709b0969a5a9d5",
+      "specs": "df6ad02762d8088bf25fbd196d3862cc077e4120c33317e677b07f37d717470e"
+    },
+    "sources": [
+      {
+        "label": "NETGEAR｜M4250-40G8F-PoE+ (GSM4248P) 製品ページ",
+        "url": "https://www.netgear.com/business/wired/switches/fully-managed/gsm4248p/"
+      },
+      {
+        "label": "NETGEAR｜M4250 Datasheet",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_Datasheet.pdf"
+      },
+      {
+        "label": "NETGEAR｜M4250 Installation Guide",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_IG_EN.pdf"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Series port and PoE configurations",
+        "url": "https://kb.netgear.com/000064904/NETGEAR-AV-Line-of-Fully-Managed-Switches-M4250-Series"
+      },
+      {
+        "label": "NETGEAR KB｜Updating M4250 firmware using the AV UI",
+        "url": "https://kb.netgear.com/000062309/How-do-I-update-the-firmware-on-my-M4250-using-the-AV-UI"
+      },
+      {
+        "label": "NETGEAR KB｜M4250H Firmware Version 13.0.7.7",
+        "url": "https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7"
+      },
+      {
+        "label": "NETGEAR｜Installing the Engage Controller",
+        "url": "https://www.downloads.netgear.com/files/GDC/Managed_Switches/Documents/Installing-the-Engage-Controller.pdf"
+      }
+    ]
+  },
+  {
     "id": "network-pdu",
     "name": "PDU",
     "category": "network",

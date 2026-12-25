@@ -1776,5 +1776,154 @@
         "url": "https://www.cisco.com/c/en/us/td/docs/interfaces_modules/transceiver_modules/installation/note/78_15160.html"
       }
     ]
+  },
+  {
+    "id": "network-netgear-m4250-40g8f",
+    "name": "NETGEAR M4250-40G8F-PoE+",
+    "reading": "ねとぎあえむよんにーごーぜろよんじゅうじーはちえふ",
+    "english": "NETGEAR M4250-40G8F-PoE+ (GSM4248P)",
+    "aliases": [
+      "M4250-40G8F",
+      "GSM4248P",
+      "NETGEAR AV Line M4250"
+    ],
+    "category": "network",
+    "subcategory": "通信機器・管理",
+    "definition": "NETGEARのAV向けフルマネージドスイッチ M4250シリーズの1U機。PoE+対応の1G銅線40ポートと1G SFP 8ポートを持ち、PoE給電の上限は合計480W。",
+    "detail": "Dante、AES67、Q-SYS、NDI、SDVoEなどのAV機器向けに、ポートごとの設定をまとめたプロファイルを選べるAV専用のWeb画面（AV UI）を備える。IGMP Plusによりマルチキャストを初期状態から扱え、M4250同士はAuto-Trunk・Auto-LAGで自動接続される。複数台の管理は別アプリのNETGEAR Engage、詳細設定はメインWeb UIやCLIで行う。AVBは別売ライセンスで有効化する。資料確認日に公式掲載されている機種として扱い、新発売を意味しない。",
+    "usage": "PoE給電のスピーカー、マイク、カメラ、Dante機器などを多数つなぐ配信卓まわりやラックのエッジスイッチとして使う。",
+    "examples": [
+      "AV UIでDanteやNDIなどのプロファイルをポートごとに色分けして割り当て、用途別に系統を分ける。",
+      "NETGEAR Engageで会場内の複数のM4250を検出し、VLANなどのネットワーク設定とファームウェアをまとめて配る。",
+      "初期状態はDHCPクライアント。DHCPサーバーがない直結時は、PCを同じ範囲の固定IPにしてネットワークポートの169.254.100.100（サービスポートは192.168.0.239）を開き、ユーザー名adminで入る。初回ログイン時にパスワードを設定する。",
+      "ファームウェアは公式サイトから.stk形式を入手し、AV UIのConfigure > Maintenanceで読み込んで再起動する。",
+      "サービスポートやコンソールポート（RJ45またはUSB-C、115200bps）で、本線と分けて管理画面に入る。"
+    ],
+    "pitfalls": [
+      "M4250-40G8XF-PoE+（GSM4248PX）やPoE++機とは別機種。40G8FのSFPは1Gのみで10Gアップリンクを持たない。",
+      "40ポート×30Wの合計は480Wを超えるため、多数のPoE機器を同時に最大給電できるとは限らない。",
+      "ファームウェアは小型機のM4250系列と別のM4250H系列として配布される。",
+      "Engage・AV UIとNETGEAR Insightによる管理は同時に使えず、切り替えには初期化が必要。",
+      "13.0.5.20以降はHTTPSが既定で自己署名証明書のため、ブラウザで警告が出ることがある。",
+      "ファンを止めるモードは低い給電負荷の条件で示されたもので、高負荷時の静音を保証するものではない。"
+    ],
+    "japan": "「M4250」や型番、旧来の品番「GSM4248P」で呼ばれる。",
+    "us": "NETGEAR M4250-40G8F-PoE+ (GSM4248P)。",
+    "uk": "NETGEAR M4250-40G8F-PoE+ (GSM4248P)。",
+    "note": "仕様は資料確認日の公式データシート・製品ページによる。AVBの対応ストリーム数はデータシート内で記載が一致しないため載せていない。",
+    "related": [
+      "ネットワークスイッチ",
+      "PoEバジェット",
+      "IGMPスヌーピング",
+      "VLAN",
+      "SFP",
+      "PTP"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "NETGEAR｜M4250-40G8F-PoE+ (GSM4248P) 製品ページ",
+        "url": "https://www.netgear.com/business/wired/switches/fully-managed/gsm4248p/"
+      },
+      {
+        "label": "NETGEAR｜M4250 Datasheet",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_Datasheet.pdf"
+      },
+      {
+        "label": "NETGEAR｜M4250 Installation Guide",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_IG_EN.pdf"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Series port and PoE configurations",
+        "url": "https://kb.netgear.com/000064904/NETGEAR-AV-Line-of-Fully-Managed-Switches-M4250-Series"
+      },
+      {
+        "label": "NETGEAR KB｜Updating M4250 firmware using the AV UI",
+        "url": "https://kb.netgear.com/000062309/How-do-I-update-the-firmware-on-my-M4250-using-the-AV-UI"
+      },
+      {
+        "label": "NETGEAR KB｜M4250H Firmware Version 13.0.7.7",
+        "url": "https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7"
+      },
+      {
+        "label": "NETGEAR｜Installing the Engage Controller",
+        "url": "https://www.downloads.netgear.com/files/GDC/Managed_Switches/Documents/Installing-the-Engage-Controller.pdf"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-26",
+    "manufacturer": "NETGEAR",
+    "version": "M4250H Firmware 13.0.7.7（2026-12-15公開の掲載を確認）",
+    "specs": [
+      {
+        "label": "区分",
+        "value": "AV向けフルマネージドスイッチ（1Uラック）"
+      },
+      {
+        "label": "銅線ポート",
+        "value": "40 × 10/100/1000BASE-T、PoE+（IEEE 802.3af/at）"
+      },
+      {
+        "label": "光ポート",
+        "value": "8 × 1000BASE-X SFP（10Gポートなし）"
+      },
+      {
+        "label": "PoE",
+        "value": "合計480W、1ポート最大30W"
+      },
+      {
+        "label": "スイッチング容量",
+        "value": "96 Gbps / 71.42 Mpps"
+      },
+      {
+        "label": "マルチキャスト",
+        "value": "IGMP Plus、IGMPグループ4K（IPv4 2,048 / IPv6 2,048）"
+      },
+      {
+        "label": "VLAN",
+        "value": "802.1Q 4,093"
+      },
+      {
+        "label": "時刻同期",
+        "value": "IEEE 1588 PTPv2（1-step E2E透過クロック）"
+      },
+      {
+        "label": "AVプロファイル",
+        "value": "音声: Dante、AES67、Q-SYS、AVB / 映像: NDI、SDVoE、NVX など"
+      },
+      {
+        "label": "管理",
+        "value": "AV UI（ポート8080）、メインWeb UI、CLI、SNMP、NETGEAR Engage"
+      },
+      {
+        "label": "管理用ポート",
+        "value": "RJ45サービスポート、RJ45 / USB-Cコンソール"
+      },
+      {
+        "label": "初期アドレス",
+        "value": "DHCPクライアント。直結時 169.254.100.100（サービスポート 192.168.0.239）"
+      },
+      {
+        "label": "AVB",
+        "value": "別売ライセンス（AVB4248P-10000S）"
+      },
+      {
+        "label": "電源",
+        "value": "内蔵電源（C14）、最大消費624.8W（PoE使用時）"
+      },
+      {
+        "label": "寸法・重量",
+        "value": "440 × 400 × 43.2 mm、5.85 kg"
+      },
+      {
+        "label": "保証",
+        "value": "NETGEAR限定ライフタイム保証（ハードウェア）"
+      }
+    ]
   }
 ]
