@@ -8349,6 +8349,7 @@
         "label": "Yamaha｜DM5 and R Series Utility I/O Announcement",
         "url": "https://www.yamaha.com/en/news_release/2026/26091001/"
       }
+<<<<<<< Updated upstream
     ],
     "kind": "equipment",
     "verifiedAt": "2026-12-26",
@@ -8377,5 +8378,58 @@
       }
     ],
     "genre": "ソフトウェア・サービス"
+=======
+    ]
+  },
+  {
+    "aliases": [],
+    "japan": "",
+    "us": "",
+    "uk": "",
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "verifiedAt": "2026-12-22",
+    "id": "audio-yamaha-console-file-converter",
+    "name": "Console File Converter",
+    "reading": "こんそーるふぁいるこんばーたー",
+    "english": "Yamaha Console File Converter",
+    "category": "audio",
+    "subcategory": "卓・シーン管理",
+    "kind": "feature",
+    "manufacturer": "Yamaha",
+    "version": "6.2.0",
+    "announcedAt": "2026-11-12",
+    "definition": "Yamahaのデジタルミキサー間で共通する設定を変換するアプリ。V6.2.0はDM7・DM5のV2系ファイル形式に対応した。",
+    "detail": "異なる卓へ公演データを移す際に、複数シーンの共通パラメーターや入力名などを変換する。公式案内ではDM7・DM5からの変換先はRIVAGE PM、両シリーズへの変換元はRIVAGE PMまたはCL/QLに限定される。対応しないパラメーターには初期値が設定されるため、変換後はパッチや処理設定を現場の構成と照合する。対応する卓のファームウェアとアプリの組合せは互換表で確認する。",
+    "usage": "ツアー先で卓の機種が変わる際のシーン移行を検討する。",
+    "examples": [
+      "CL/QLのデータをDM7・DM5へ移す際に変換方向を確認する。"
+    ],
+    "pitfalls": [
+      "すべての設定が移行できるわけではない。変換前の原本を保持し、対応版と変換先を確認する。"
+    ],
+    "note": "発表日と互換表の更新日は異なる。",
+    "related": [],
+    "specs": [
+      {
+        "label": "確認した版",
+        "value": "V6.2.0 / Windows・Mac"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yamaha｜Console File Converter",
+        "url": "https://asia-oceania.yamaha.com/en/business/audio/products/software-apps/console-file-converter/index.html"
+      },
+      {
+        "label": "Yamaha｜互換表 2026-11-24",
+        "url": "https://data.yamaha.com/en/download/files/2221077/"
+      }
+    ]
+>>>>>>> Stashed changes
   }
 ]

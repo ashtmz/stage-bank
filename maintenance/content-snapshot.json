@@ -11664,6 +11664,50 @@
     ]
   },
   {
+    "id": "audio-yamaha-console-file-converter",
+    "name": "Console File Converter",
+    "category": "audio",
+    "kind": "feature",
+    "definition": "Yamahaのデジタルミキサー間で共通する設定を変換するアプリ。V6.2.0はDM7・DM5のV2系ファイル形式に対応した。",
+    "hash": "05e66dc65016e0bb61076b57d4f8fe9a571ffd5ad80653f45b258682583f1f57",
+    "fields": {
+      "aliases": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "japan": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "us": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "uk": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "id": "2a9af36f4dbb3c0d7bfb81ffcd11fa5cb265e26f49893e796eb607108cf37618",
+      "name": "737be98e8cd0a431ad3f51512c3bfc19cab0c734eebef06bd8f0fe9b22fbf1b8",
+      "reading": "a05c3b321b1319558625ddd5146915062e2ccd3cc0073d8c943665aaf787f720",
+      "english": "16441fe1ef0ed7091874628dc1bfe9467ce7c54b238d699861f2feff044b532f",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "acdaf47c39493e6880d4cabf577805570cb53f3cef67ca50e2e5dbaf31d338cc",
+      "kind": "1ff4393bcd872405377779cd81a787a54906f836cdd1d316ed2c5710d98d925b",
+      "manufacturer": "32e22abb29bb17217f058a4979c64a2773f330da14ba5b66df4d628e6d933128",
+      "version": "924687e02818c67b11bc84a752290a5db8c36ad4aaf4f193eb0d6a6b1cb087fe",
+      "announcedAt": "eb349f71a7e711e0ce6d06c80026691e8a28047d509b4438a3b8a72f9b6646a0",
+      "definition": "e35f62a5ecb8f0166c817d9937ccbad1ddabfafd28feebab24d2c8f87f1775dd",
+      "detail": "d8b7a6d207d27f0ba42d7fac3e162397a64534f529d40ba5d2c8de25ad07475d",
+      "usage": "a15819bca3a540fb70875e4e1ae9a9f3062ba7bfb87d2820f7af66ceadffaee3",
+      "examples": "80cb4fff2647d1772dc26d8c654c81e5752885c6265a0c608dba018cfaef8896",
+      "pitfalls": "313ea66ae8909e59158f3d67e29ae537717339976c8dc7ae8227ba4aa4a9a70f",
+      "note": "b91ca2e788227a392fbedbd08cea119b6ee3b49f6c5db64e95bec09e763f2e82",
+      "related": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "specs": "38eb3614ad33e1172b74e6989919ffe4324eed45f4e6a37ac09c521e4ff9cae8",
+      "sources": "ba327ed42fabc8bf95a5b81c2cd1a1291d8a6618f9b8c95bc1bce61e996bbf89"
+    },
+    "sources": [
+      {
+        "label": "Yamaha｜Console File Converter",
+        "url": "https://asia-oceania.yamaha.com/en/business/audio/products/software-apps/console-file-converter/index.html"
+      },
+      {
+        "label": "Yamaha｜互換表 2026-11-24",
+        "url": "https://data.yamaha.com/en/download/files/2221077/"
+      }
+    ]
+  },
+  {
     "id": "costume-baldcap",
     "name": "ボールドキャップ",
     "category": "costume",
@@ -15212,6 +15256,44 @@
       {
         "label": "ETC Eos｜Effects Editor",
         "url": "https://www.etcconnect.com/WebDocs/Controls/EosFamilyOnlineHelp/en/Content/14_Effects/01_Effects_Editor/About_the_Effects_Editor.htm"
+      }
+    ]
+  },
+  {
+    "id": "lighting-eos-vela",
+    "name": "Eos Vela",
+    "category": "lighting",
+    "kind": "equipment",
+    "definition": "ETCが2026年12月に試作機を公開したEos系照明卓。AltaとBrevaの二つの画面構成が予告されている。",
+    "hash": "12ee970a52cde626d7d88c6cf635090b686684611b5aa8bb1b32139012e790c2",
+    "fields": {
+      "aliases": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "japan": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "us": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "uk": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "id": "01a06258ebefc434118146989cde10ad252242134ef917f94e6c5d101c93e22d",
+      "name": "82a3f99ea2afaf15133b09f0b88988115c38927b61f92ff855c948bb3f9ad8f4",
+      "reading": "dc62b679dee1d1f29d5752f1f2b7e34694caf1f32270deae514c83e588ead3ec",
+      "english": "3034880ecc5bc896f030c982ec862d3bc357e49c504a95d9d184742755e54b59",
+      "category": "e7a687555838752aa6296c7f24238952f94ebd95dfde2e89ace8ab29360acf88",
+      "subcategory": "f9ab0a709d329c021461ecba25b22c8a953e2dcbddbb54a0dc54943bf5743f0f",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "5273c50aee32f5d0e9d5337b3090aeb6f5e7ed369c8b380f9873fce47d6908c5",
+      "definition": "e38cacdb2d69feba090b417beeaac902517d347263e216d8d98b43718ec6977a",
+      "detail": "adaa816bf3887c417e1f7e278ff84be8d73d4f23cf738b200283b4bf69232685",
+      "usage": "038cb3c785c168e1a926bb99e16e94967ae5eb79369c1e61acb74fd2ad10585c",
+      "examples": "f98227a64ad4c573334130def4040ff675f6e07ecb4eb52c1de9a6e2eca1bc8e",
+      "pitfalls": "b6bbccea694b9c66beed6718911b76d374ae1ab16c7a53ce3cb25636a3c5d598",
+      "note": "0f85fc16cf01314373509775083a87ba94a49f799142fa67402b74ae80f603da",
+      "related": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "specs": "312b37923da4babd8332dd8bc36f8cf68e8d0c6c618aecf364cfe2272a136065",
+      "sources": "b06fb967bdb45aeaea4b05b1170756a519935825d34cb94dfa21827abf4c4949"
+    },
+    "sources": [
+      {
+        "label": "ETC｜Eos Vela",
+        "url": "https://info.etcconnect.com/vela"
       }
     ]
   },

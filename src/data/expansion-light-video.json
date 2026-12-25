@@ -8285,5 +8285,49 @@
         "value": "入力領域／単色の時間的なフレーム割り当て"
       }
     ]
+  },
+  {
+    "aliases": [],
+    "japan": "",
+    "us": "",
+    "uk": "",
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "verifiedAt": "2026-12-22",
+    "id": "lighting-eos-vela",
+    "name": "Eos Vela",
+    "reading": "いおすゔぇら",
+    "english": "ETC Eos Vela",
+    "category": "lighting",
+    "subcategory": "照明卓・操作",
+    "kind": "equipment",
+    "manufacturer": "ETC",
+    "definition": "ETCが2026年12月に試作機を公開したEos系照明卓。AltaとBrevaの二つの画面構成が予告されている。",
+    "detail": "巡演や収録現場への持ち出しを想定したEosファミリーの卓。公式予告ではAltaは可動式の大型画面、Brevaは横長画面を備える構成を示す。Eosの操作環境を使う設計で、ネットワーク出力にはsACNとArt-Netが挙げられている。試作展示時点の仕様は変更され得る。メーカーは2027年3月22日の予約開始と同年夏の終わりごろの出荷を予定しており、正式提供状況は改めて確認する。",
+    "usage": "巡演用の照明卓や既存Eos環境への追加卓を検討するときに参照する。",
+    "examples": [
+      "AltaとBrevaの画面構成を比較する。"
+    ],
+    "pitfalls": [
+      "予告段階の仕様と出荷予定を確定事項として扱わない。"
+    ],
+    "note": "2026年12月6日付のメーカー案内に基づく。Wi-Fiは将来のソフトウェアで有効化予定とされる。",
+    "related": [],
+    "specs": [
+      {
+        "label": "画面",
+        "value": "Alta 29.5インチ / Breva 27.7インチ（予告仕様）"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ETC｜Eos Vela",
+        "url": "https://info.etcconnect.com/vela"
+      }
+    ]
   }
 ]

@@ -1,5 +1,6 @@
 [
   {
+<<<<<<< Updated upstream
     "id": "2026-12-26-07",
     "date": "2026-12-26",
     "title": "ネットワーク・舞台の機材6件を新しい書き方に更新",
@@ -1138,12 +1139,36 @@
         "category": "audio",
         "kind": "equipment",
         "summary": "DiGiCoのデジタルミキシングコンソール。Quantumシリーズの中では小さめの卓で、上位機と同じ系統の音作りの機能をコンパクトな本体で使える。"
+=======
+    "id": "2026-12-22-01",
+    "date": "2026-12-22",
+    "title": "月次更新",
+    "summary": "Yamaha Console File Converter V6.2.0のDM7・DM5対応と変換範囲、ETC Eos Velaの試作公開と提供予定を追加。",
+    "type": "update",
+    "total": 1230,
+    "contentHash": "20e21c9888950e6774e7f89dd4c2742c0644a893feed5bcabc3d2acd9d54db7e",
+    "added": [
+      {
+        "id": "audio-yamaha-console-file-converter",
+        "name": "Console File Converter",
+        "category": "audio",
+        "kind": "feature",
+        "summary": "Yamahaのデジタルミキサー間で共通する設定を変換するアプリ。V6.2.0はDM7・DM5のV2系ファイル形式に対応した。"
+      },
+      {
+        "id": "lighting-eos-vela",
+        "name": "Eos Vela",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "ETCが2026年12月に試作機を公開したEos系照明卓。AltaとBrevaの二つの画面構成が予告されている。"
+>>>>>>> Stashed changes
       }
     ],
     "changed": [],
     "removed": [],
     "sources": [
       {
+<<<<<<< Updated upstream
         "label": "DiGiCo｜Quantum 225 製品ページ",
         "url": "https://digico.biz/consoles/quantum225/"
       },
@@ -1765,6 +1790,18 @@
       {
         "label": "Stagetext・Captioning and Surtitles FAQ",
         "url": "https://www.stagetext.org/about-us/faqs/"
+=======
+        "label": "Yamaha｜Console File Converter",
+        "url": "https://asia-oceania.yamaha.com/en/business/audio/products/software-apps/console-file-converter/index.html"
+      },
+      {
+        "label": "Yamaha｜互換表 2026-11-24",
+        "url": "https://data.yamaha.com/en/download/files/2221077/"
+      },
+      {
+        "label": "ETC｜Eos Vela",
+        "url": "https://info.etcconnect.com/vela"
+>>>>>>> Stashed changes
       }
     ]
   },
