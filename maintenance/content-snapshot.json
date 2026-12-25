@@ -112,6 +112,65 @@
     ]
   },
   {
+    "id": "audio-ad4qj-z16",
+    "name": "AD4QJ-Z16",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "ShureのAxient Digital（AXT Digital）の4チャンネル受信機の国内モデルで、1.2GHz帯（Z16）を受ける版。ワイヤレスマイク4本分の電波を1Uの本体1台で受けて、卓へ音声を送る。",
+    "hash": "1e569ce09bc638ab0637291ab3a4c511d948e509a22e02df0a13253e3adb7295",
+    "fields": {
+      "id": "b2f5394ee9377ba369420270d060479f49768f27424b655649ed6c8fbf534d27",
+      "name": "f44925b954092a9a67367d5c61b0a26f5a1594aea00230f97c7a78774cac1736",
+      "reading": "c7f22757f7f9b92858d0343ba1ffc52cbfd409f2f45521a800e5e248e156bb47",
+      "english": "a4a0732c20b1547d612b5c4bfb97a3fe9242b54eee7f067a29b9c7ba4566811a",
+      "aliases": "13ed39f4bf41d2596e2e7f2f69a49f031bbcf03dc4ffdafda6244d11202752b9",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "027703118dd7fdb7782255b8296992b61af22eb7a27b2e7474dfa440fb9b47fe",
+      "detail": "6e4405eaf3f4aa2f8e3551394884911d1c4fd4e8823e20ba602486137e9eb9e8",
+      "usage": "41928984105dcdb06d12b1f48063e037f9908916430b1815106f4a54274bd8bb",
+      "examples": "308c01407d97dea9adee25a880b42a65d0cedc5ece6c47c84393bb0851e9c80f",
+      "pitfalls": "7e07383048ff2b8856bd6abdba669ab45ab0464c5f39468d427815ade95e28d8",
+      "japan": "77bb7c5cca278a353535a85fbfc6a781a4385fc0a858dd456039ceb4a6c53ad0",
+      "us": "95d578ec4a39d2af2d9a89c576030db471f35bbd2674f63868aee093176279e8",
+      "uk": "6d6cdc650838cfcc96b87c58ffd153b962a505af064bd802b57522c9be80d09b",
+      "note": "b35679fe5f581acd463fcf6b123e4537730b85fdb718a4f0373e08ab24f4a986",
+      "related": "62633c863d0e7ff74b8dfa86fc2635a74f5fd4638529098e3a354ac5d84655f8",
+      "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
+      "sources": "20c0ec70cb4848ef94ea47d4b83ed5e00c2e473eee90aca96816a68a84f66957",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "758b5e6c8377990014b26e6e6ce5e243bbbe880cb63c9153537cccd6371f6a3a",
+      "specs": "e038c680b9119cf0dd53c9b9abb43efacffbf1e2988dce3a82301df45221c397",
+      "genre": "5046701fc3f30e88ee8415bb06bbe2942c0fbd933805821547bfd1b34830fe6d"
+    },
+    "sources": [
+      {
+        "label": "Shure｜AD4Q 4チャンネルデジタルワイヤレス受信機（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad4q"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital カタログ（2025年11月）",
+        "url": "https://content-files.shure.com/go/catalog/pdf/AXT%20Digital_Brochure_JP_Web.pdf"
+      },
+      {
+        "label": "ヒビノインターサウンド｜AXT Digital カタログ",
+        "url": "https://www.hibino-intersound.co.jp/download/file/22647.pdf"
+      },
+      {
+        "label": "Shure｜AD4Q Bedienungsanleitung",
+        "url": "https://www.shure.de/productdocumentsfiles/default/products/wireless-receivers/ad4q/ad4quserguidede-52f6cbb6f7bb733727add810ca8f99ae.pdf"
+      },
+      {
+        "label": "特定ラジオマイク運用調整機構｜900MHz帯を使用する新たな無線利用の提案（総務省掲載）",
+        "url": "https://www.soumu.go.jp/main_content/001053379.pdf"
+      },
+      {
+        "label": "特定ラジオマイク運用調整機構｜特定ラジオマイクの運用とこれからの課題",
+        "url": "https://www.zenkoubun.jp/training/pdf/h31_report/technic0207_1300radiomike.pdf"
+      }
+    ]
+  },
+  {
     "id": "audio-adat",
     "name": "ADATオプティカル",
     "category": "audio",

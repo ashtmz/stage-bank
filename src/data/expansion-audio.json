@@ -6350,6 +6350,138 @@
     "genre": "ワイヤレス・IEM"
   },
   {
+    "id": "audio-ad4qj-z16",
+    "name": "AD4QJ-Z16",
+    "reading": "えーでぃーふぉーきゅーじぇいぜっとじゅうろく",
+    "english": "Shure Axient Digital AD4QJ-Z16",
+    "aliases": [
+      "AD4QJ Z16",
+      "AD4QJ",
+      "AD4Q",
+      "AD4QJ-DC-Z16",
+      "Axient Digital 4ch受信機"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "ShureのAxient Digital（AXT Digital）の4チャンネル受信機の国内モデルで、1.2GHz帯（Z16）を受ける版。ワイヤレスマイク4本分の電波を1Uの本体1台で受けて、卓へ音声を送る。",
+    "detail": "ひとことで言うと「1.2GHz帯のA型ワイヤレスを、4本まとめてデジタルで受けるラック受信機」。テレビのホワイトスペース帯（-A）やB型を含む帯域（-B）とは別に、1.24〜1.26GHzの1.2GHz帯専用で作られている。音声はアナログ（XLR・TRS）、AES3、Danteで同時に出せ、Danteは冗長化もできる。電波は各チャンネルでデジタル・ダイバーシティで受け、アンテナを4本使うQuadversityにすると広い舞台でも途切れにくくなる。間隔を詰めて多くの本数を並べるHDモード、AES-256の暗号化、Wireless Workbenchでのネットワーク監視も使える。",
+    "usage": "劇場やコンサートで、1.2GHz帯のワイヤレスマイク4本分を1台で受け、卓へ送る。",
+    "examples": [
+      "初めてつなぐとき：送信機も同じZ16帯のAD1（ボディーパック）かAD2（ハンドヘルド）を用意し、アンテナも1.2GHz帯用（UA8-1240-1260、指向性のUA874Z16など）にそろえる。受動アンテナならアンテナ給電（バイアス）を切る。",
+      "周波数を決めるとき：送信機の電源を切った状態でスキャンし、Wireless Workbenchで組み合わせを決める。決めた周波数は送信機の赤外線窓を受信機に近づけて同期（IR同期）して渡す。",
+      "本数を増やしたいとき：HDモード（送信出力2mW）にすると、1.2GHz帯で並べられる波数の目安がスタンダードの47から148に増える。そのぶん飛ぶ距離は短くなるので、近距離の場面向け。",
+      "広い舞台や見通しの悪い場所のとき：Quadversityにしてアンテナを4本つなぐ。受けられるチャンネルは2つに減る。",
+      "受信機を2台以上並べるとき：本体背面のカスケード出力で、同じZ16の受信機へ電波を渡せる。それ以上の台数はアンテナ分配器（UA844+Z16-Jなど）を使う。",
+      "卓へ送るとき：Danteなら1本のLANで4ch分を送れて、冗長化もできる。アナログ（XLR・TRS）とAES3も同時に使えるので、予備の系統として並行して出しておける。",
+      "本番中に見張るとき：前面のチャンネルクオリティメーター（5段）やWireless Workbenchで電波の状態を見て、落ち始めに早めに気づく。前面のヘッドホンでは、Dante Cueで同じネットワークの別の受信機の音も聴ける。",
+      "盗聴を防ぎたいとき：AES-256の暗号化をオンにする。オン・オフを変えたら、送信機ともう一度IR同期する。"
+    ],
+    "pitfalls": [
+      "Z16は1.2GHz帯の特定ラジオマイク（A型）なので、使うには無線局の免許と、ほかの利用者との運用調整が必要。免許のいらないB型（806〜810MHz）を受けられるのは-Bの受信機で、Z16ではない。",
+      "-A（470〜636MHz）、-B（606〜714MHz・806〜810MHz）、-Z16（1.24〜1.26GHz）は別の製品。送信機、アンテナ、分配器、カスケード先の受信機をすべて同じ帯にそろえる。",
+      "-Aや-Bに付いているUHF用アンテナ（UA8-470-636、UA8-606-810）は1.2GHz帯には合わない。Z16では1.2GHz帯用のアンテナ類を別に用意する。",
+      "1252〜1253MHzは特定小電力無線に割り当てられていて、特定ラジオマイクとしては使えない。1.2GHz帯は放送用FPUやレーダーとも周波数を分け合うので、空いて見えても自由に選べるとは限らない。",
+      "国内カタログ（2025年11月時点）では、ADXシリーズ送信機の帯域にZ16がない。Z16で組むときはAD1・AD2が前提になる。",
+      "受信機と送信機でファームウェアの版（MAJOR.MINORの2桁）が合っていないと正しく動かない。更新するときは送信機側もまとめてそろえる。",
+      "末尾にJの付かない海外向けのAD4Qとは別物。国内では、国内の技術基準の認証を受けたモデルを使う。"
+    ],
+    "japan": "国内では型番の後に周波数帯の記号を付け、「AD4QJ-Z16」のように書く。Z16は1.2GHz帯を示す。",
+    "us": "Shure AD4Q（Axient Digital quad channel receiver）。帯域の記号と使える周波数は地域ごとに違い、Z16と国内の免許区分はそのまま当てはまらない。",
+    "uk": "Shure AD4Q。帯域の記号と使える周波数は地域ごとに違い、Z16と国内の免許区分はそのまま当てはまらない。",
+    "note": "仕様は2025年11月時点の国内カタログと取扱説明書による。免許や運用調整の手続きは、特定ラジオマイク運用調整機構や総務省の最新情報で確かめる。",
+    "related": [
+      "ANX4",
+      "Axient Digital PSM",
+      "Axient Digital Channel Linking",
+      "ワイヤレスマイク",
+      "周波数コーディネーション",
+      "アンテナ分配",
+      "ダイバーシティー",
+      "Dante",
+      "Dante冗長伝送",
+      "AES3"
+    ],
+    "regions": [
+      "JP"
+    ],
+    "sources": [
+      {
+        "label": "Shure｜AD4Q 4チャンネルデジタルワイヤレス受信機（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad4q"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital カタログ（2025年11月）",
+        "url": "https://content-files.shure.com/go/catalog/pdf/AXT%20Digital_Brochure_JP_Web.pdf"
+      },
+      {
+        "label": "ヒビノインターサウンド｜AXT Digital カタログ",
+        "url": "https://www.hibino-intersound.co.jp/download/file/22647.pdf"
+      },
+      {
+        "label": "Shure｜AD4Q Bedienungsanleitung",
+        "url": "https://www.shure.de/productdocumentsfiles/default/products/wireless-receivers/ad4q/ad4quserguidede-52f6cbb6f7bb733727add810ca8f99ae.pdf"
+      },
+      {
+        "label": "特定ラジオマイク運用調整機構｜900MHz帯を使用する新たな無線利用の提案（総務省掲載）",
+        "url": "https://www.soumu.go.jp/main_content/001053379.pdf"
+      },
+      {
+        "label": "特定ラジオマイク運用調整機構｜特定ラジオマイクの運用とこれからの課題",
+        "url": "https://www.zenkoubun.jp/training/pdf/h31_report/technic0207_1300radiomike.pdf"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-26",
+    "manufacturer": "Shure",
+    "specs": [
+      {
+        "label": "受信チャンネル",
+        "value": "4ch（Quadversity使用時は2ch）"
+      },
+      {
+        "label": "周波数帯",
+        "value": "1.24〜1.26GHz（1.2GHz帯、A型）。1252〜1253MHzは除く"
+      },
+      {
+        "label": "並べられる波数の目安",
+        "value": "スタンダード47 / HDモード148（1.2GHz帯、送信機側の表）"
+      },
+      {
+        "label": "遅延",
+        "value": "スタンダード2ms / HDモード2.9ms（送信機入力〜受信機アナログ出力）"
+      },
+      {
+        "label": "音声出力",
+        "value": "アナログXLR・TRS各4、AES3（XLR）、Dante（RJ45、冗長化対応）"
+      },
+      {
+        "label": "最大出力レベル",
+        "value": "ライン+18dBV / マイク−12dBV / フォーン+8dBV"
+      },
+      {
+        "label": "アンテナ端子",
+        "value": "BNC（50Ω）入力2・カスケード出力2、給電DC12〜13.5V・最大150mA"
+      },
+      {
+        "label": "対応送信機",
+        "value": "AD1-Z16・AD2-Z16（送信出力2 / 10 / 30mW）"
+      },
+      {
+        "label": "暗号化",
+        "value": "AES-256"
+      },
+      {
+        "label": "電源",
+        "value": "AC100V 50/60Hz、26W。DC入力付きのAD4QJ-DC（10.5〜32V）もある"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "1U、483 × 44 × 333 mm、4.6kg"
+      }
+    ],
+    "genre": "ワイヤレス・IEM"
+  },
+  {
     "id": "audio-spectera-equipment",
     "name": "Spectera",
     "reading": "すぺくてら",

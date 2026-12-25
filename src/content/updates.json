@@ -1,5 +1,51 @@
 [
   {
+    "id": "2026-12-26-03",
+    "date": "2026-12-26",
+    "title": "Shure AD4QJ-Z16 を追加",
+    "summary": "Shure の国内資料と特定ラジオマイク運用調整機構の資料を確認し、1.2GHz帯（Z16）の Axient Digital 4ch 受信機 AD4QJ-Z16 を機材（ワイヤレス・IEM）に追加しました。",
+    "type": "update",
+    "total": 1231,
+    "contentHash": "219225c08146b9cecedfbb418dd9c8e79eac824e5394b3d3440f798cb84e26b6",
+    "added": [
+      {
+        "id": "audio-ad4qj-z16",
+        "name": "AD4QJ-Z16",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "ShureのAxient Digital（AXT Digital）の4チャンネル受信機の国内モデルで、1.2GHz帯（Z16）を受ける版。ワイヤレスマイク4本分の電波を1Uの本体1台で受けて、卓へ音声を送る。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Shure｜AD4Q 4チャンネルデジタルワイヤレス受信機（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad4q"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital カタログ（2025年11月）",
+        "url": "https://content-files.shure.com/go/catalog/pdf/AXT%20Digital_Brochure_JP_Web.pdf"
+      },
+      {
+        "label": "ヒビノインターサウンド｜AXT Digital カタログ",
+        "url": "https://www.hibino-intersound.co.jp/download/file/22647.pdf"
+      },
+      {
+        "label": "Shure｜AD4Q Bedienungsanleitung",
+        "url": "https://www.shure.de/productdocumentsfiles/default/products/wireless-receivers/ad4q/ad4quserguidede-52f6cbb6f7bb733727add810ca8f99ae.pdf"
+      },
+      {
+        "label": "特定ラジオマイク運用調整機構｜900MHz帯を使用する新たな無線利用の提案（総務省掲載）",
+        "url": "https://www.soumu.go.jp/main_content/001053379.pdf"
+      },
+      {
+        "label": "特定ラジオマイク運用調整機構｜特定ラジオマイクの運用とこれからの課題",
+        "url": "https://www.zenkoubun.jp/training/pdf/h31_report/technic0207_1300radiomike.pdf"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-02",
     "date": "2026-12-26",
     "title": "DiGiCo Quantum225 を追加",
