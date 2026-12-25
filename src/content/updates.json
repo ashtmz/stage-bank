@@ -1,5 +1,59 @@
 [
   {
+    "id": "2026-12-26-02",
+    "date": "2026-12-26",
+    "title": "DiGiCo Quantum225 を追加",
+    "summary": "DiGiCo の公式資料を確認し、デジタルコンソール Quantum225 を機材（ミキサー・コンソール）に追加しました。",
+    "type": "update",
+    "total": 1230,
+    "contentHash": "26805e7799824dfbb62f2367421e81f32dd593501fe942eabeb68433f17e2d3b",
+    "added": [
+      {
+        "id": "audio-quantum225",
+        "name": "Quantum225",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "DiGiCoのデジタルミキシングコンソール。Quantumシリーズの中では小さめの卓で、上位機と同じ系統の音作りの機能をコンパクトな本体で使える。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "DiGiCo｜Quantum 225 製品ページ",
+        "url": "https://digico.biz/consoles/quantum225/"
+      },
+      {
+        "label": "DiGiCo｜Quantum 225 and Pulse Data Sheet",
+        "url": "https://digico.biz/wp-content/uploads/2026/03/DiGiCo-Quantum-225-and-Pulse-Data-Sheet.pdf"
+      },
+      {
+        "label": "DiGiCo｜Pulse Software Updates for Quantum338, Quantum338T and Quantum225",
+        "url": "https://digico.biz/digico-announces-pulse-software-updates-for-quantum338-quantum338t-and-quantum225-consoles"
+      },
+      {
+        "label": "DiGiCo Shop｜Quantum225 Pulse upgrade",
+        "url": "https://digico.biz/?p=19936"
+      },
+      {
+        "label": "DiGiCo｜Quantum 225DS",
+        "url": "https://digico.biz/consoles/quantum-225ds/"
+      },
+      {
+        "label": "DiGiCo｜Quantum 225T",
+        "url": "https://digico.biz/consoles/quantum225t/"
+      },
+      {
+        "label": "DiGiCo｜TN 722 Quantum 225 Dual screen upgrade installation",
+        "url": "https://support.digico.biz/hc/en-gb/article_attachments/47601781750929"
+      },
+      {
+        "label": "DiGiCo｜SD & Quantum Software Reference",
+        "url": "https://support.digico.biz/hc/en-gb/article_attachments/25229331250961"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-01",
     "date": "2026-12-26",
     "title": "機材ページを分離し、NETGEAR M4250-40G8F-PoE+ を追加",

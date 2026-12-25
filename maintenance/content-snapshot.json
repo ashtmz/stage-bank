@@ -8709,6 +8709,73 @@
     ]
   },
   {
+    "id": "audio-quantum225",
+    "name": "Quantum225",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "DiGiCoのデジタルミキシングコンソール。Quantumシリーズの中では小さめの卓で、上位機と同じ系統の音作りの機能をコンパクトな本体で使える。",
+    "hash": "9ba39f9d12cd638986aaf7d5271d946830dbd7fcf81f19f28b7341671db3b116",
+    "fields": {
+      "id": "d2d8487901066c731fd5522c08088e2be9ce71f484459071ea0e41ee0db16aa6",
+      "name": "2d7091123bb9f7ee528a1a21c8bcab5e8f463ad286c1038dba5fcd2a0b1f67de",
+      "reading": "e3f252d6088284a1a34753301df7052f68c403256012793025c3c162bfcd8e59",
+      "english": "6aa69ebc24a83af6995777ea6d863a9deb749ac7996813b76aae18a6320a3bb1",
+      "aliases": "b1c10dac59d1bf1755458ab526792b466a06cc0f4c63ec91c1965ffbe0b91d14",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "193ca7a284b081ad7741d18b92b1105899f499400cf6ba6bfe26b600a3e0669a",
+      "detail": "0fb289165c40e2ea9f75abd276132f9ddfa42a6f816d5bb1202211ee2a86ca72",
+      "usage": "e35a12f3becb30e7537c8d279575ab94b509ebc3f8125101c4e18cc0e9017716",
+      "examples": "8a5a397b04616c0624d47713e6a25554d66a5ac26fe20b8d82208c1a49cc3628",
+      "pitfalls": "e5438b5bfcb85cadd86fccc916dc7033de87ed147e07a02695f22b56bd736a53",
+      "japan": "c9a20118a6eb520be8ce1eb6f7f9676ae13b5571ec84cd21805f70f7ccc64c37",
+      "us": "5ba1af7daed2ef0a61a252ad6663472ef527fe04300a0be6fe6ec3d50a01c170",
+      "uk": "5ba1af7daed2ef0a61a252ad6663472ef527fe04300a0be6fe6ec3d50a01c170",
+      "note": "4eac8d78c896263fd8b401a42c6a4e483a2ca92b6493d0f22b7e4a26332174b2",
+      "related": "8850c57bdcd67ef88bcdcc5b419470d4a0b043ee124a3ae1f1a44c3b90ebbcfc",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "f66452909e289f7e9786a2016d08408e1e28aa1049df861c65ddb1563581c6dc",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "4b3e44dbc20e2953f3daa4d16b0f3487c42f0525a4dd2a258d16c69a5bd68766",
+      "specs": "e5ea21248ae4675b563b9227697b11b8f0e5d7bfc1dfe394feb1f7bea4260e20",
+      "genre": "f0ecfadcec82d58891c97bbe315b544287ac193781a1bb7fc626287524c1559d"
+    },
+    "sources": [
+      {
+        "label": "DiGiCo｜Quantum 225 製品ページ",
+        "url": "https://digico.biz/consoles/quantum225/"
+      },
+      {
+        "label": "DiGiCo｜Quantum 225 and Pulse Data Sheet",
+        "url": "https://digico.biz/wp-content/uploads/2026/03/DiGiCo-Quantum-225-and-Pulse-Data-Sheet.pdf"
+      },
+      {
+        "label": "DiGiCo｜Pulse Software Updates for Quantum338, Quantum338T and Quantum225",
+        "url": "https://digico.biz/digico-announces-pulse-software-updates-for-quantum338-quantum338t-and-quantum225-consoles"
+      },
+      {
+        "label": "DiGiCo Shop｜Quantum225 Pulse upgrade",
+        "url": "https://digico.biz/?p=19936"
+      },
+      {
+        "label": "DiGiCo｜Quantum 225DS",
+        "url": "https://digico.biz/consoles/quantum-225ds/"
+      },
+      {
+        "label": "DiGiCo｜Quantum 225T",
+        "url": "https://digico.biz/consoles/quantum225t/"
+      },
+      {
+        "label": "DiGiCo｜TN 722 Quantum 225 Dual screen upgrade installation",
+        "url": "https://support.digico.biz/hc/en-gb/article_attachments/47601781750929"
+      },
+      {
+        "label": "DiGiCo｜SD & Quantum Software Reference",
+        "url": "https://support.digico.biz/hc/en-gb/article_attachments/25229331250961"
+      }
+    ]
+  },
+  {
     "id": "audio-quantum852",
     "name": "Quantum852",
     "category": "audio",

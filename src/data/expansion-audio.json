@@ -6466,6 +6466,143 @@
     "genre": "ミキサー・コンソール"
   },
   {
+    "id": "audio-quantum225",
+    "name": "Quantum225",
+    "reading": "くあんたむにーにーご",
+    "english": "DiGiCo Quantum225",
+    "aliases": [
+      "Quantum 225",
+      "Q225",
+      "DiGiCo Quantum225 Pulse"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "DiGiCoのデジタルミキシングコンソール。Quantumシリーズの中では小さめの卓で、上位機と同じ系統の音作りの機能をコンパクトな本体で使える。",
+    "detail": "ひとことで言うと「Quantumの処理を、中規模の現場に持ち込める大きさにまとめた卓」。標準は72入力・36バスで、2024年に発表されたPulseのソフト更新で96入力・48バスに増える。本体の端子はアナログ8入力・8出力と少なく、ステージ側の入出力はMADI、Optocore、DMIカードでつなぐ前提。左右12本ずつのフェーダーと17インチのタッチ画面で操作し、演者に送っている音そのものをソロで聴けるTrue Solo、送りごとにEQやダイナミクスをかけるNodal Processing、真空管風の色付けなどをするMustard Processingを標準で使える。",
+    "usage": "中規模のライブや公演で、FOHやモニターの卓として使う。",
+    "examples": [
+      "初めてつなぐとき：入力の多くはステージ側のラックから来るので、MADI・Optocore・DMIのどれで届くかを先に確かめ、卓の入出力画面でチャンネルに割り当てる。本体のアナログ8系統は再生機やトークバックなど手元の機器に使う。",
+      "仕込みを事前に作るとき：パソコン用のQuantum Offline Softwareでセッションを作っておき、卓のファイルメニュー（Load Session）で読み込む。",
+      "モニター卓として使うとき：True Soloにすると、そのAUXにかけたEQやダイナミクスを通った音、つまり演者のイヤモニやウェッジと同じ音でソロを聴ける。送りごとの補正はNodal Processingで行う。",
+      "場面転換が多い公演のとき：スナップショットで場面ごとに記憶して呼び出す。マイクのゲインなど変えたくない部分はチャンネルのセーフで守り、呼び出す範囲はリコールスコープで決める。",
+      "録音やバーチャルサウンドチェックをするとき：USBのUB MADIで最大48chをパソコンへ録音し、そのまま再生して卓に戻せる。",
+      "止められない本番のとき：もう1台のQuantum225とミラーリングして予備にできる。電源は本体内で二重化されている。",
+      "手元に機器を足したいとき：左側のマウント（VESA 75/100mm）にノートPC、KLANG:kontroller、追加の画面を取り付けられる。"
+    ],
+    "pitfalls": [
+      "名前の似た機種がある。225は画面1枚、225DSは画面2枚、225Tは入力数を増やした別モデル。DS用のソフトは画面1枚の225では動かず、逆も同じ。",
+      "入力数は資料で72・96・120と違う。標準は72、Pulseの更新で96（2024年発表）、公式ショップの有償拡張では120と書かれている。借りる卓は、実機のソフトの版とライセンスで確かめる。",
+      "72や96は卓の中で処理できるチャンネル数で、本体のマイク入力は8つだけ。実際に使える入力はステージラックやカードの構成で決まる。",
+      "96kHzで動かすとMADIの系統数が半分になる（48kHzで4系統として使える端子が、96kHzでは2系統）。",
+      "本体だけで43kg、フライトケース込みで138kg。搬入の人数と経路を見込んでおく。"
+    ],
+    "japan": "製品名どおり「Quantum225」、略して「Q225」と書かれる。DiGiCo自身もQ225と略す。",
+    "us": "DiGiCo Quantum225。",
+    "uk": "DiGiCo Quantum225。",
+    "note": "仕様は資料確認日のDiGiCo公式資料による。入力数・バス数はソフトの版やライセンスで変わり、資料によって数字が違う。",
+    "related": [
+      "Quantum852",
+      "MADI",
+      "マトリクス",
+      "DCA・VCA",
+      "スナップショット",
+      "セーフ",
+      "Mustard Processing",
+      "Nodal Processing",
+      "バーチャルサウンドチェック"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "DiGiCo｜Quantum 225 製品ページ",
+        "url": "https://digico.biz/consoles/quantum225/"
+      },
+      {
+        "label": "DiGiCo｜Quantum 225 and Pulse Data Sheet",
+        "url": "https://digico.biz/wp-content/uploads/2026/03/DiGiCo-Quantum-225-and-Pulse-Data-Sheet.pdf"
+      },
+      {
+        "label": "DiGiCo｜Pulse Software Updates for Quantum338, Quantum338T and Quantum225",
+        "url": "https://digico.biz/digico-announces-pulse-software-updates-for-quantum338-quantum338t-and-quantum225-consoles"
+      },
+      {
+        "label": "DiGiCo Shop｜Quantum225 Pulse upgrade",
+        "url": "https://digico.biz/?p=19936"
+      },
+      {
+        "label": "DiGiCo｜Quantum 225DS",
+        "url": "https://digico.biz/consoles/quantum-225ds/"
+      },
+      {
+        "label": "DiGiCo｜Quantum 225T",
+        "url": "https://digico.biz/consoles/quantum225t/"
+      },
+      {
+        "label": "DiGiCo｜TN 722 Quantum 225 Dual screen upgrade installation",
+        "url": "https://support.digico.biz/hc/en-gb/article_attachments/47601781750929"
+      },
+      {
+        "label": "DiGiCo｜SD & Quantum Software Reference",
+        "url": "https://support.digico.biz/hc/en-gb/article_attachments/25229331250961"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-26",
+    "manufacturer": "DiGiCo",
+    "specs": [
+      {
+        "label": "入力処理",
+        "value": "72ch（Pulse更新で96ch）、48 / 96kHz"
+      },
+      {
+        "label": "バス",
+        "value": "AUX・サブグループ36（Pulse更新で48）＋LR/LCRマスター"
+      },
+      {
+        "label": "マトリクス・グループ",
+        "value": "マトリクス12×12、コントロールグループ12"
+      },
+      {
+        "label": "操作部",
+        "value": "100mmモーターフェーダー25本（12本×2バンク＋マスター）、17インチタッチ画面1枚"
+      },
+      {
+        "label": "本体の端子",
+        "value": "マイク/ライン入力8、ライン出力8、AES 2系統（4ch）、ワードクロック、MIDI、GPI/GPO各2"
+      },
+      {
+        "label": "拡張接続",
+        "value": "MADI（BNC、二重化）、DMIスロット2（各64×64）、UB MADI 48ch（USB）"
+      },
+      {
+        "label": "オプション",
+        "value": "Optocore（1ループ504ch）、Waves SoundGrid（64×64）"
+      },
+      {
+        "label": "内部処理",
+        "value": "Mustard 24（Pulseで36）、Nodal 32（Pulseで48）、Spice Rack 6モノ/3ステレオ、内蔵FX 12、GEQ 16"
+      },
+      {
+        "label": "処理遅延",
+        "value": "2ms（48kHz）、1ms（96kHz）"
+      },
+      {
+        "label": "電源",
+        "value": "内部電源2台で冗長、100–240V、300W"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "1,124 × 801 × 436 mm、43kg（フライトケース込み138kg）"
+      }
+    ],
+    "genre": "ミキサー・コンソール"
+  },
+  {
     "id": "audio-ds100m-engine",
     "name": "DS100M",
     "reading": "でぃーえすひゃくえむ",
