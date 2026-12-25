@@ -6179,21 +6179,43 @@
     "english": "Yamaha DM7",
     "aliases": [
       "ヤマハDM7",
-      "DM7シリーズ"
+      "DM7シリーズ",
+      "DM7 Compact",
+      "DM7コンパクト"
     ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "Yamahaのデジタルミキサー。DM7とDM7 Compactで入力処理数や本体入出力などが異なり、シリーズ内でも仕様を区別して扱う。",
-    "usage": "",
-    "japan": "日本の音響資料では「DM7」などの表記を使う。",
-    "us": "Yamaha DM7。技術・製品名の意味で使用。",
-    "uk": "Yamaha DM7。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "Yamahaのデジタルミキサー。大きいDM7と小さいDM7 Compactがあり、Danteで入出力を広げて中〜大規模のライブ、演劇、放送の卓として使う。",
+    "detail": "ひとことで言うと「タッチ画面が中心で、1台を2卓に分けても使えるDante卓」。DM7は120入力、DM7 Compactは72入力の処理を持ち、どちらも48MIX・12マトリクス。Split Modeで1台をFOHとモニター（または客席と配信）の2卓として使える。入力レベルから推奨ゲインを出すHA Assistなどの補助機能があり、有償のTheatre Package・Broadcast Packageで演劇や放送向けの機能を足せる。最大96kHzに対応。",
+    "usage": "中〜大規模のライブ、演劇、イベント、放送で、FOHやモニターの卓として使う。",
+    "examples": [
+      "初めてつなぐとき：本体のアナログ入力はDM7が32、Compactが16。足りない分はDanteのステージボックスを卓のDante画面でマウント（取り込み）して使う。",
+      "1台でFOHとモニターを兼ねたいとき：Split Modeで卓を2つに分け、それぞれ別の担当が操作する。",
+      "ゲインや名前を早く決めたいとき：HA Assistが推奨ゲインを、Naming Assistがチャンネル名を、Fader Assistがフェーダーの初期バランスを提案する。",
+      "演劇で使うとき：Theatre Package（有償）で、役者ごとのマイク設定を管理するActor Libraryや、場面ごとのDCA割り当てを表で組むDCA Scene Gridが使える。",
+      "放送・配信で使うとき：Broadcast Package（有償）でMix Minus、ラウドネスメーター、5.1サラウンドなどが使える。",
+      "事前に仕込むとき：パソコンのDM Editorで設定を作り、本体で読み込む。手元のサブ操作が欲しければ別売のDM7 Controlを足す。",
+      "端子を足したいとき：PYスロットにMADI（PY64-MD）、AES/EBU（PY8-AE）、Dante（PY64-D）などのカードを挿す。"
+    ],
+    "pitfalls": [
+      "DM7とDM7 Compactは、入力処理数（120 / 72）、本体アナログ入力（32 / 16）、フェーダー数、画面の枚数が違う。AES/EBUもDM7は入出力各4ch、Compactは出力2chだけ。",
+      "120や72は卓の中で処理できる数で、本体の端子の数ではない。実際の入力数はDanteやカードの構成で決まる。",
+      "Theatre・Broadcast Packageは有償ライセンスで、ファームウェアV1.5以降と、ライセンス管理のProVisionaire Cloudが必要。借りる卓に入っているか確かめる。",
+      "ファームウェアとDM Editorの版は合わせて使う。確認時点の公式掲載はV2.01（2026年10月15日公開の不具合修正版）。",
+      "DM5シリーズと操作は似ているが、バス数（DM5は24MIX）などが違う。"
+    ],
+    "japan": "「DM7」「DM7 Compact」と製品名で呼ぶ。",
+    "us": "Yamaha DM7 / DM7 Compact。",
+    "uk": "Yamaha DM7 / DM7 Compact。",
+    "note": "仕様は確認日のYamaha公式ページによる。本体に記載のない消費電力などは載せていない。",
     "related": [
       "DM7 Comp Assist",
       "DM7 Split Mode",
       "DM5シリーズ",
-      "DM Editor"
+      "DM Editor",
+      "Dante",
+      "DCA・VCA",
+      "シーン"
     ],
     "regions": [
       "JP",
@@ -6207,29 +6229,50 @@
         "url": "https://usa.yamaha.com/products/proaudio/mixers/dm7/specs.html"
       },
       {
+        "label": "Yamaha｜DM7 Series Overview",
+        "url": "https://usa.yamaha.com/products/proaudio/mixers/dm7/index.html"
+      },
+      {
         "label": "Yamaha｜DM7 Firmware Downloads",
         "url": "https://usa.yamaha.com/products/proaudio/mixers/dm7/downloads.html"
       }
     ],
     "kind": "equipment",
-    "detail": "Dante、シーン、複数バス、Split Modeなどを使い、客席・モニター・収録などの系統を構成する。公式の更新欄では確認時にV2.01が掲載されており、機能の有無は本体と関連ソフトの版も含めて確認する。入力処理数と本体アナログ入力数は別の仕様で、ネットワークや拡張を介して組み合わせる。コンソールファイルを渡す際は、本体の型と保存・読込の対応版を添える。",
-    "examples": [
-      "持込卓と会場の入出力・保存データの対応を確認する。"
-    ],
-    "pitfalls": [
-      "同じシリーズでもCompactと本体仕様は同一ではない。確認日を発売日と取り違えない。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Yamaha",
-    "version": "Firmware V2.01（公式掲載を確認）",
+    "version": "Firmware V2.01（2026-10-15公開、公式掲載を確認）",
     "specs": [
       {
         "label": "入力処理",
-        "value": "DM7: 120 mono / DM7 Compact: 72 mono"
+        "value": "DM7 120ch / Compact 72ch、最大96kHz"
       },
       {
-        "label": "MIXバス",
-        "value": "48"
+        "label": "バス",
+        "value": "MIX 48、マトリクス 12、ステレオ 2、モノ 1、キュー 2"
+      },
+      {
+        "label": "本体アナログ",
+        "value": "DM7 入力32・出力16 / Compact 入力16・出力16"
+      },
+      {
+        "label": "AES/EBU",
+        "value": "DM7 入出力各2系統（4ch）/ Compact 出力1系統（2ch）"
+      },
+      {
+        "label": "Dante",
+        "value": "144入力・144出力、プライマリ／セカンダリ、マウント24台"
+      },
+      {
+        "label": "拡張",
+        "value": "PYスロット1、USBオーディオ18入出力"
+      },
+      {
+        "label": "操作部",
+        "value": "DM7 フェーダー24+4・12.1インチ画面2＋7インチ / Compact 12+4・12.1インチ1＋7インチ"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "DM7 793×324×564mm・23.5kg / Compact 468×324×564mm・16.5kg"
       }
     ],
     "genre": "ミキサー・コンソール"
@@ -6241,19 +6284,43 @@
     "english": "Shure Axient Digital PSM",
     "aliases": [
       "AD PSM",
-      "ADPSM"
+      "ADPSM",
+      "AXT Digital PSM",
+      "ADTQ",
+      "ADTD",
+      "ADXR"
     ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "Shureのデジタルインイヤーモニターシステム。送信・受信と運用モードを組み合わせて、舞台上の出演者へ音声を届ける。",
-    "usage": "",
-    "japan": "日本の音響資料では「Axient Digital PSM」などの表記を使う。",
-    "us": "Shure Axient Digital PSM。技術・製品名の意味で使用。",
-    "uk": "Shure Axient Digital PSM。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "Shureのデジタル・インイヤーモニター（イヤモニ）システム。ラックの送信機から、演者が身に付ける受信機へモニターの音を無線で送る。",
+    "detail": "ひとことで言うと「1台の送信機で何人分ものイヤモニを送れる、Axient Digital系のIEM」。送信機はADTQ（4ch）とADTD（2ch）、受信機はADXR。電波の使い方を5つのモードから選び、WMASを使うマルチチャンネル広帯域モードでは1つの電波で複数のステレオミックスを送れる。ShowLinkでモニター卓の位置から受信機の音量や電池残量を見て遠隔で変えられ、CueModeで最大64のミックスを1台の受信機で聴き比べられる。",
+    "usage": "ライブや公演で、演者や演奏者にイヤモニの音を送る。",
+    "examples": [
+      "初めてつなぐとき：卓のモニター送りを送信機の入力（アナログ／AES3を切り替えられるコンボ端子8、またはDante／AES67）に入れ、ADXRを同じチャンネルに合わせる。",
+      "モードを選ぶとき：遠くまで届かせたいならナローバンド、遅延を最小にしたいならアナログFM、電波を節約して人数を増やしたいならマルチチャンネル広帯域（WMAS、認可された国・地域のみ）。",
+      "本数を増やしたいとき：1chまたは4chの永久ライセンスで足せる。ただし1台あたりのチャンネルを増やすほど1chあたりの最大送信出力が下がり、届く距離が短くなる。",
+      "本番中に演者の状態を見るとき：ShowLink（アクセスポイントAD610）で受信機の電池、音量、イヤホンの接続を確認し、遠隔で調整する。",
+      "モニターエンジニアが各ミックスを聴くとき：CueModeで、最大64の暗号化されたミックスを1台のADXRで切り替えて聴く。",
+      "アンテナをまとめたいとき：AD8Cなどのコンバイナーや、送信機のオプションの内蔵コンバイナーで、複数の送信機を少ないアンテナにまとめる。"
+    ],
+    "pitfalls": [
+      "マイク用のAxient Digital受信機（AD4Qなど）とは音の向きが逆で、こちらは「ラックから送る」側。機材表で送信機と受信機を取り違えない。",
+      "WMASの広帯域モードは認可された国・地域でしか使えない。Shure日本のサイトでは、日本は新しい技術基準の策定を検討している段階とされている。",
+      "送信機の帯域（G57、K54、X55など）は国ごとに違う。海外モデルをそのまま国内で使えるとは考えない。",
+      "遅延はShureの国内発表（2024年）で2.9ms以下とされるが、モードで変わる。",
+      "PSM1000など従来のアナログPSMとは別のシリーズ。"
+    ],
+    "japan": "Shure日本では「AXT Digital PSM」と表記される。現場では「ADPSM」とも書く。",
+    "us": "Shure Axient Digital PSM。",
+    "uk": "Shure Axient Digital PSM。",
+    "note": "国内での使用可否、国内向けの帯域・型番は確認日の公式資料では確認できなかった。ADXRの電池の持ち時間や重量も公式ページに記載がない。",
     "related": [
       "WMAS",
-      "アンテナコンバイナー"
+      "アンテナコンバイナー",
+      "インイヤーモニター",
+      "ボディーパック",
+      "Dante",
+      "AES3"
     ],
     "regions": [
       "JP",
@@ -6267,28 +6334,53 @@
         "url": "https://www.shure.com/en-US/products/in-ear-monitoring/adpsm"
       },
       {
+        "label": "Shure｜ADTQ",
+        "url": "https://shure.com/en-US/products/in-ear-monitoring/adpsm/adtq"
+      },
+      {
+        "label": "Shure Japan｜ADXR",
+        "url": "https://www.shure.com/ja-JP/products/in-ear-monitoring/adpsm/adxr"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital PSM 発表（2024-10-23）",
+        "url": "https://www.shure.com/ja-JP/newsroom/shure-digital-wireless-in-ear-monitoring-system-has-arrived-introducing-axt-digital-psm"
+      },
+      {
         "label": "Shure｜WMAS",
         "url": "https://www.shure.com/en-US/wmas"
       }
     ],
     "kind": "equipment",
-    "detail": "WMASを利用する広帯域モードを含む複数の伝送モードが公式に示されている。通常のマイク受信システムとは音声の方向が逆で、送信側の分配・アンテナ構成や受信パックを含めた互換性を確認する。マイクの電波を受ける受信機と、IEM音声を送り出す送信機では担当が逆になる。ラック側と装着側のどちらを記載しているか明確にして機材表を作る。",
-    "examples": [
-      "多人数のIEM系統を計画する際の方式を比較する。"
-    ],
-    "pitfalls": [
-      "使用可能なモード・帯域・機能は地域や製品条件で異なる。全地域で同じ構成を使えるとは限らない。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Shure",
     "specs": [
       {
-        "label": "用途",
-        "value": "インイヤーモニター"
+        "label": "構成",
+        "value": "送信機 ADTQ（4ch）/ ADTD（2ch）、受信機 ADXR"
       },
       {
-        "label": "方式",
-        "value": "複数のデジタル・アナログ伝送モード（地域条件あり）"
+        "label": "伝送モード",
+        "value": "マルチチャンネル広帯域（WMAS）、ナローバンド、SCナローバンド、アナログFM、AXT Digitalスタンダード"
+      },
+      {
+        "label": "送信機の入力",
+        "value": "アナログ／AES3切替コンボ8、Dante／AES67（Ethernet 4ポート）"
+      },
+      {
+        "label": "チャンネル",
+        "value": "広帯域モードで1無線あたり最大4ステレオ（ADTQ）、ナローバンドで6MHzあたり17ch"
+      },
+      {
+        "label": "遅延",
+        "value": "2.9ms以下（国内発表）"
+      },
+      {
+        "label": "受信機ADXR",
+        "value": "充電池SB910、トゥルー・デジタル・ダイバーシティ、CueMode最大64ミックス"
+      },
+      {
+        "label": "送信機の形",
+        "value": "1U、電源カスケード可、DCモジュールで冗長化"
       }
     ],
     "genre": "ワイヤレス・IEM"
@@ -6298,18 +6390,39 @@
     "name": "ANX4",
     "reading": "えーえぬえっくすふぉー",
     "english": "Shure ANX4",
-    "aliases": [],
+    "aliases": [
+      "Shure ANX4",
+      "ANX4LC"
+    ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "Shureの多チャンネル無線受信機。Axient DigitalまたはULX-Dの対応モードとチャンネルライセンスを使って、必要数を構成する。",
-    "usage": "",
-    "japan": "日本の音響資料では「ANX4」などの表記を使う。",
-    "us": "Shure ANX4。技術・製品名の意味で使用。",
-    "uk": "Shure ANX4。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "Shureのワイヤレスマイク用受信機。1Uの本体1台で、Axient Digitalなら最大16ch、ULX-Dなら最大24chを受けられる。",
+    "detail": "ひとことで言うと「受信機を何台も積む代わりに、必要な本数だけライセンスで開ける受信機」。買った時点では受信チャンネルが入っておらず、1chまたは4chの永久ライセンスをShureCloudで追加して使う。ライセンスは別のANX4へ移せる。Axient DigitalとULX-Dの両方に対応し、前面パネルで切り替える（同時には使えない）。出力はデジタル（Dante／AES67）だけで、アナログ出力はない。AD4Q 4台分やULXD4Q 6台分のチャンネルを1Uにまとめられる。2025年6月のInfoCommで発表、同年9月に出荷開始。",
+    "usage": "多数のワイヤレスマイクを使う公演やイベントで、受信ラックを小さくまとめる。",
+    "examples": [
+      "初めて使うとき：音はライセンスを入れるまで出ない。チャンネル名の設定、周波数スキャン、アンテナの確認はライセンスなしでもできるので、仕込みを先に進められる。",
+      "送信機を選ぶとき：手持ちがAxient Digital系かULX-D系かで本体のモードを決める。1台の中で両方は混ぜられない。",
+      "卓へ送るとき：Ethernetの4ポートからDanteで出し、卓やステージボックスへルーティングする。",
+      "本数が少ないときやアナログ出力が必要なとき：Shure自身もAD4D／AD4QやULX-Dの従来型受信機を勧めている。",
+      "アンテナ：入力は同軸4つ。多チャンネルでも別のアンテナ分配器なしで組める設計。",
+      "電源を二重にしたいとき：DCモジュール版で冗長電源にできる。"
+    ],
+    "pitfalls": [
+      "アナログ出力がない。Danteを受けられる卓やインターフェースが必要。",
+      "ライセンスなしでは音が出ない。借りる機材は何ch分のライセンスが入っているか確認する。",
+      "Axient Digitalモード（16ch）とULX-Dモード（24ch）は混在できない。",
+      "受信範囲は174MHz〜2GHzと広いが、使える帯域は国の制度で決まる。国内向けのモデル・帯域は確認日の公式資料では確認できなかった。",
+      "国内の1.2GHz帯（A型）モデルAD4QJ-Z16とは別の機種。"
+    ],
+    "japan": "製品名どおり「ANX4」。Shure日本のサイトにも製品の掲載がある。",
+    "us": "Shure ANX4。",
+    "uk": "Shure ANX4。",
+    "note": "重さはShureのブログ記事（2025-09-25）の値。消費電力、国内向けの型番・帯域は確認できなかった。",
     "related": [
       "ワイヤレスマイク",
-      "AES67"
+      "AES67",
+      "Dante",
+      "AD4QJ-Z16"
     ],
     "regions": [
       "JP",
@@ -6323,28 +6436,45 @@
         "url": "https://www.shure.com/en-US/products/wireless-systems/anx/anx4?variant=ANX4LC"
       },
       {
+        "label": "Shure｜ANX4: More of What You Want, Less of What You Don’t",
+        "url": "https://www.shure.com/en-US/insights/anx4-more-of-what-you-want-less-of-what-you-dont"
+      },
+      {
         "label": "Shure｜Axient Digital 1.6 Firmware Update",
         "url": "https://www.shure.com/en-US/insights/axient-digital-the-industry-standard-that-keeps-evolving"
       }
     ],
     "kind": "equipment",
-    "detail": "一ラックサイズに複数の受信チャンネルをまとめる設計で、音声の出力にはDanteやAES67などを利用する。保有する送信機のシリーズ、モード、ライセンス、出力先を分けて確認すると、単に端子数だけでは分からない構成条件を整理できる。ライセンスは物理入力の増設ではなく、利用する受信チャンネルの構成に関わる。購入・移転の管理と、現場の対応送信機やモードの確認は別の観点になる。",
-    "examples": [
-      "既存送信機を使う受信ラックの構成を検討する。"
-    ],
-    "pitfalls": [
-      "Axient DigitalとULX-Dの最大数は異なる。異なるモードを無条件に同時混在できるとは考えない。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Shure",
     "specs": [
       {
-        "label": "最大受信数",
-        "value": "Axient Digital: 16 / ULX-D: 24（ライセンス・モード条件あり）"
+        "label": "受信チャンネル",
+        "value": "Axient Digital 最大16 / ULX-D 最大24（ライセンス制）"
+      },
+      {
+        "label": "ライセンス",
+        "value": "1ch・4chの永久ライセンス、ShureCloudで管理・移動可"
+      },
+      {
+        "label": "受信範囲",
+        "value": "174MHz〜2GHz（ULX-Dの902MHz帯を除く）"
       },
       {
         "label": "音声出力",
-        "value": "Dante / AES67"
+        "value": "Dante／AES67（Ethernet 4ポート）、アナログ出力なし、前面ヘッドホン"
+      },
+      {
+        "label": "アンテナ入力",
+        "value": "同軸4"
+      },
+      {
+        "label": "大きさ・重さ",
+        "value": "1U、約3.9kg"
+      },
+      {
+        "label": "表示",
+        "value": "6.6インチカラー画面、5段のチャンネル品質メーター"
       }
     ],
     "genre": "ワイヤレス・IEM"
@@ -6487,19 +6617,41 @@
     "reading": "すぺくてら",
     "english": "Sennheiser Spectera",
     "aliases": [
-      "ゼンハイザーSpectera"
+      "ゼンハイザーSpectera",
+      "Spectera Base Station",
+      "SEK"
     ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "Sennheiserの広帯域・双方向のデジタルワイヤレスシステム。対応するベースステーション、アンテナ、送受信端末などで構成する。",
-    "usage": "",
-    "japan": "日本の音響資料では「Spectera」などの表記を使う。",
-    "us": "Sennheiser Spectera。技術・製品名の意味で使用。",
-    "uk": "Sennheiser Spectera。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "Sennheiserの双方向デジタルワイヤレスシステム。1台のベースステーションと広帯域の電波で、ワイヤレスマイクとイヤモニを同時に扱う。",
+    "detail": "ひとことで言うと「マイクとイヤモニを、1本の広い電波にまとめて送受信する仕組み」。従来のように1本の電波に1本のマイクを割り当てるのではなく、6MHzか8MHzの帯域（WMAS）の中に多数の音声をのせる。ベースステーション（1U）は入力32・出力32、電波は2つまで。ボディーパックSEKは、イヤモニの受信とマイク・楽器の送信を1台で同時にこなす。アンテナDADはRF部を内蔵しLANケーブル（PoE）でつなぐ。11種類のAudio Linkモードで、音質・遅延・本数・届く距離のバランスを選ぶ。",
+    "usage": "海外の公演や放送で、マイクとイヤモニをまとめて無線化する（国内では未発売）。",
+    "examples": [
+      "初めて組むとき：ベースステーション、DADアンテナ（Cat5e以上で最大100m）、SEKを用意し、ベースのDante（またはオプションのMADI）で卓とつなぐ。",
+      "演者にマイクとイヤモニを両方持たせるとき：SEK 1台でマイクの送信とイヤモニの受信を同時に行う。",
+      "遅延を詰めたいとき：低遅延のAudio Linkモードを選ぶ（最短0.7ms、ステレオIEM）。",
+      "本数や距離を優先したいとき：別のAudio Linkモードで、音質や遅延と引き換えにチャンネル数や届く距離を増やす。",
+      "広い会場や複数のエリアがあるとき：アンテナを最大4本つなぎ、冗長化、エリア分け、容量の追加に使う。",
+      "管理するとき：1システムはSpectera WebUI、複数システムはSoundBaseで管理する。"
+    ],
+    "pitfalls": [
+      "日本では使えない。Sennheiserの国内向け発表（2024年）では国内発売は未定とされ、確認した範囲では国内向けの発売情報はない。",
+      "帯域はUHF（470〜608 / 630〜698MHz）と1G4（1350〜1400 / 1435〜1525MHz）だが、どこまで使えるかは国ごとに違う。",
+      "「64ch」は入力と出力の合計（32＋32）で、マイク64本という意味ではない。",
+      "ShureのAxient Digital PSMなど、他社のWMAS製品とは互換性がない。",
+      "従来の「1波1ch」の周波数表とは数え方が違う。電波（キャリア）の数と音声の数を分けて計画する。"
+    ],
+    "japan": "日本では未発売のため、海外の事例や資料で「Spectera」と製品名で出てくる。",
+    "us": "Sennheiser Spectera。",
+    "uk": "Sennheiser Spectera。",
+    "note": "Audio Linkモードは仕様書では11種類とされるが、表の行数とは一致しない。SEKの電池時間（BA 70で最大約7時間）は発表資料の値。",
     "related": [
       "WMAS",
-      "ボディーパック"
+      "ボディーパック",
+      "インイヤーモニター",
+      "Dante",
+      "MADI",
+      "PoE"
     ],
     "regions": [
       "JP",
@@ -6513,28 +6665,54 @@
         "url": "https://www.sennheiser.com/en-us/product-families/spectera"
       },
       {
+        "label": "Sennheiser｜Spectera Base Station Product Specification v1.8",
+        "url": "https://www.sennheiser.com/globalassets/digizuite/49306-en-spectera_basestation_product_specification_v1.8_en.pdf"
+      },
+      {
+        "label": "Sennheiser｜Spectera 国内向けプレスリリース（2024-09-24）",
+        "url": "https://cdn.uc.assets.prezly.com/5659fb17-1977-4019-abc6-c61fa8a5e5c0/-/inline/no/SennheiserSpectera_JA.pdf"
+      },
+      {
         "label": "Shure｜WMAS",
         "url": "https://www.shure.com/en-US/wmas"
       }
     ],
     "kind": "equipment",
-    "detail": "SEKボディーパックはIEMの受信とマイク・ラインの送信を同時に扱う設計で、Audio Linkモードにより遅延や音声条件を選ぶ。従来の片方向マイク一波という数え方と、音声リンク・RFキャリアの数を区別して計画する。双方向では端末側からのマイク音声と端末へ送るIEM音声が共存する。系統図は音声の向きを矢印で分け、送受一体でもチャンネルの役割を混同しない。",
-    "examples": [
-      "マイクとIEMを一体的に管理する構成を理解する。"
-    ],
-    "pitfalls": [
-      "地域、ライセンス、ファームウェアで利用条件が変わる。WMAS製品同士の汎用互換を意味しない。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Sennheiser",
+    "version": "Base Station Firmware 1.6.0（公式掲載を確認）",
     "specs": [
       {
-        "label": "音声チャンネル",
-        "value": "最大32入力・32出力（システム条件による）"
+        "label": "ベースステーション",
+        "value": "1U、入力32・出力32、電波（RFキャリア）2"
       },
       {
-        "label": "SEK",
-        "value": "IEMとマイク／ラインを同時に扱う双方向パック"
+        "label": "電波の幅",
+        "value": "6MHzまたは8MHz（国の制度で決まる）"
+      },
+      {
+        "label": "周波数",
+        "value": "UHF 470〜608 / 630〜698MHz、1G4 1350〜1400 / 1435〜1525MHz（国により制限）"
+      },
+      {
+        "label": "遅延",
+        "value": "最短0.7ms（ステレオ、Live Ultra Low Latency）、モノ1.0ms"
+      },
+      {
+        "label": "音声接続",
+        "value": "Dante（プライマリ／セカンダリ）、MADI拡張スロット2（オプション）、ワードクロック入出力"
+      },
+      {
+        "label": "アンテナ・端末",
+        "value": "DAD最大4本（Cat5e以上で最大100m）、1電波あたり端末最大128台"
+      },
+      {
+        "label": "サンプリング周波数",
+        "value": "48 / 96kHz"
+      },
+      {
+        "label": "電源・重さ",
+        "value": "冗長電源内蔵 100〜240V・70W、約6.3kg"
       }
     ],
     "genre": "ワイヤレス・IEM"
@@ -6545,19 +6723,39 @@
     "reading": "くあんたむはちごに",
     "english": "DiGiCo Quantum852",
     "aliases": [
-      "Quantum 852"
+      "Quantum 852",
+      "Q852"
     ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "DiGiCoの大規模デジタルミキシングコンソール。Quantumの信号処理と多数の入力・バスを持ち、大規模ライブや上演の系統構成に使う。",
-    "usage": "",
-    "japan": "日本の音響資料では「Quantum852」などの表記を使う。",
-    "us": "DiGiCo Quantum852。技術・製品名の意味で使用。",
-    "uk": "DiGiCo Quantum852。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "DiGiCoの大型デジタルミキシングコンソール。Quantumシリーズの最上位で、大規模なツアーや大型公演の卓として使う。",
+    "detail": "ひとことで言うと「処理エンジンを2基積み、止まらないことを重視した大型卓」。384入力、192のAUX・サブグループ、64×64マトリクスを持つ。本体には取り外せる処理エンジンが2基あり、電源も2台でホットスワップ（動作中の交換）に対応する。フェーダーは52本、21.3インチのタッチ画面3枚を中心に多数の画面があり、1000nitで明るい野外でも見やすい。Mustard、Nodal、Spice Rackなど、Quantumの音作りの機能を大量に同時に使える。",
+    "usage": "大規模なツアー、フェス、大型ミュージカルなどで、FOHやモニターの卓として使う。",
+    "examples": [
+      "初めてつなぐとき：入力の大半はOptocore（標準1ループ、オプションで2ループ）、MADI、DMIカードで届く。本体のアナログ入出力は12ずつなので、手元の再生機やトークバック用と考える。",
+      "送りが多いとき：192バスはモノ・ステレオ・LCR・5.1を選んで組める。64×64のマトリクスは、客席エリアごとのスピーカー送りや配信送りに使う。",
+      "演者ごとに送りを作り込むとき：Nodal Processing（384）で送りごとにEQやダイナミクスをかける。",
+      "場面転換が多い公演のとき：スナップショットとセーフで場面を呼び出す。演劇向けのTheatre Specific Softwareはオプション。",
+      "搬入のとき：本体だけで120kg、幅1,767mm。搬入経路と人数を見込んでおく。"
+    ],
+    "pitfalls": [
+      "384入力は卓の中で処理できる数。本体のアナログ入力は12だけで、実際の入力数はステージラックとOptocore・MADIの構成で決まる。",
+      "DMIスロットはエンジンごとに2つ（2基で4つ）。製品ページの仕様欄には2と書かれた箇所があり、数え方に注意する。",
+      "処理遅延と消費電力は、確認したデータシートでは「TBC（未定）」のまま。",
+      "Quantum338やQuantum7など、名前の似た下位機とは入力数・バス数が大きく違う。"
+    ],
+    "japan": "製品名どおり「Quantum852」と書く。",
+    "us": "DiGiCo Quantum852。",
+    "uk": "DiGiCo Quantum852。",
+    "note": "仕様は確認日のDiGiCo製品ページとデータシートによる。処理遅延・消費電力・ケース込みの重さは公式資料で未定（TBC）。",
     "related": [
       "Mustard Processing",
-      "Nodal Processing"
+      "Nodal Processing",
+      "Quantum225",
+      "MADI",
+      "マトリクス",
+      "スナップショット",
+      "セーフ"
     ],
     "regions": [
       "JP",
@@ -6571,28 +6769,49 @@
         "url": "https://digico.biz/consoles/quantum852/"
       },
       {
+        "label": "DiGiCo｜Quantum 852 Data Sheet",
+        "url": "https://digico.biz/wp-content/uploads/2023/05/DiGiCo-Quantum-852-Data-Sheet-Web.pdf"
+      },
+      {
         "label": "DiGiCo｜SD & Quantum Software Reference",
         "url": "https://support.digico.biz/hc/en-gb/article_attachments/25229331250961"
       }
     ],
     "kind": "equipment",
-    "detail": "公式仕様には三百八十四入力、百九十二AUX・サブグループバスなどが示される。卓内部の処理数と、選ぶ接続方式・外部入出力の数は別なので、収録、モニター、客席の各経路を具体的に割り当てて構成を確認する。AUX・グループ、マトリクス、入力の追加処理はそれぞれ別の資源として示される。大きい入力数だけで、必要な送りや処理が全部成立するとは判断しない。",
-    "examples": [
-      "大規模公演の入力・バス構成の資料を読む。"
-    ],
-    "pitfalls": [
-      "数字は対応条件を持つ処理能力。物理端子が同数あるという意味ではない。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "DiGiCo",
     "specs": [
       {
         "label": "入力処理",
-        "value": "384チャンネル"
+        "value": "384ch、48 / 96kHz"
       },
       {
-        "label": "AUX・サブグループ",
-        "value": "192バス"
+        "label": "バス",
+        "value": "AUX・サブグループ192（モノ／ステレオ／LCR／5.1）、マトリクス64×64、コントロールグループ36"
+      },
+      {
+        "label": "操作部",
+        "value": "モーターフェーダー52本（100mm 40＋60mm 12）、21.3インチタッチ画面3、6.8インチ3、メーター用19.2インチ3"
+      },
+      {
+        "label": "本体の端子",
+        "value": "アナログ入出力各12、AES入出力12"
+      },
+      {
+        "label": "拡張接続",
+        "value": "Optocore 1ループ504ch（2ループ1,008chはオプション）、MADI（48kHzで8系統、96kHzで4系統）、DMIスロット（エンジンごとに2）、Waves標準"
+      },
+      {
+        "label": "内部処理",
+        "value": "Mustard 128、Nodal 384、Spice Rack 32モノ／16ステレオ、FX 64、GEQ 48"
+      },
+      {
+        "label": "エンジン・電源",
+        "value": "着脱できる処理エンジン2基、ホットスワップ電源2台"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "1,767 × 1,075 × 607 mm、120kg"
       }
     ],
     "genre": "ミキサー・コンソール"
@@ -6893,20 +7112,37 @@
     "reading": "でぃーえすひゃくえむ",
     "english": "d&b DS100M",
     "aliases": [
-      "DS100M Processing Engine"
+      "DS100M Processing Engine",
+      "d&b DS100M"
     ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "d&b Soundscapeで使う、MilanとMADIに対応した音声マトリクス・処理エンジン。オブジェクト位置と出力系統の計算に使う。",
-    "usage": "",
-    "japan": "日本の音響資料では「DS100M」などの表記を使う。",
-    "us": "d&b DS100M。技術・製品名の意味で使用。",
-    "uk": "d&b DS100M。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "d&b audiotechnikの音声処理エンジン。d&b Soundscapeの中心となる機器で、音源の位置に合わせて各スピーカーへの音量と遅延を計算する。",
+    "detail": "ひとことで言うと「舞台上の音の位置を、客席全体で再現するための計算機」。入力と出力のすべての交点に音量と遅延を持つマトリクスで、En-Sceneモードではその値を音源の位置から自動計算し、Matrixモードでは手で決める。音声はMilan（AVB）かMADIで受け渡す。I/OはS（64×24）、L（64×64）、XL（128×64）の3サイズ。音源定位のEn-Sceneは標準、響きを足すEn-Spaceは追加オプション。",
+    "usage": "空間音響（イマーシブ）の公演や設備で、音源の定位と多数のスピーカー送りを計算する。",
+    "examples": [
+      "初めて組むとき：ArrayCalcでスピーカー配置と系統を設計し、R1で本体を設定する。卓からはMilanかMADIで音を入れる。",
+      "音源を動かしたいとき：En-Sceneで各入力を「音のオブジェクト」として扱い、R1やOSCで位置を動かす。",
+      "外部の操作機器とつなぐとき：OSCで位置情報を受け取れる。複数の操作機器はEn-Bridgeでまとめる。",
+      "響きを足したいとき：En-Space（オプション）で、選んだ部屋の響きを付け加える。",
+      "普通のマトリクスとして使うとき：Matrixモードで、交点ごとの音量と遅延を手で決める。"
+    ],
+    "pitfalls": [
+      "従来のDS100はDante、DS100MはMilan・MADIで、音声のつなぎ方が違う。型番の末尾まで確認する。d&bはDS100の後継としてDS110も出している。",
+      "I/O数は選んだサイズとサンプリング周波数で変わる（詳しくは取扱説明書）。",
+      "En-Spaceは標準ではなく追加オプション。",
+      "音声のネットワーク（Milan）と制御のネットワーク（OCA／OSC）は別のポート。"
+    ],
+    "japan": "型番どおり「DS100M」。Soundscapeの機器として紹介される。",
+    "us": "d&b DS100M。",
+    "uk": "d&b DS100M。",
+    "note": "MADIのポート数と処理遅延は製品ページに記載がなく、載せていない。",
     "related": [
       "En-Scene",
       "En-Space",
-      "Milan"
+      "Milan",
+      "MADI",
+      "オブジェクトベース音響"
     ],
     "regions": [
       "JP",
@@ -6920,28 +7156,41 @@
         "url": "https://www.dbaudio.com/global/en/products/processing-and-matrix/ds100m/"
       },
       {
+        "label": "d&b audiotechnik｜DS100",
+        "url": "https://www.dbaudio.com/global/en/products/processing-and-matrix/ds100/"
+      },
+      {
         "label": "d&b audiotechnik｜Soundscape Guide Book",
         "url": "https://www.dbsoundscape.com/assets/products/downloads/ti/dbaudio-guidebook-soundscape-ti-501-en.pdf"
       }
     ],
     "kind": "equipment",
-    "detail": "公式には複数のI/Oサイズがあり、En-Sceneによる位置計算と、任意の交点レベル・遅延を設定するマトリクスとしての動作を扱う。元のDS100とDS100Mではネットワーク方式などが異なるため、末尾の型名まで確認する。音声入力の番号と音響オブジェクトの管理、出力と実スピーカーの対応は別の情報である。制御データと音声がどこで結び付くかを記録すると構成を共有しやすい。",
-    "examples": [
-      "空間音響プロセッサーと卓の接続方式を照合する。"
-    ],
-    "pitfalls": [
-      "入力数はI/Oサイズやレート等の条件による。En-Spaceは追加オプションとして示されている。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "d&b audiotechnik",
     "specs": [
       {
-        "label": "音声接続",
-        "value": "Milan / MADI"
+        "label": "I/Oサイズ",
+        "value": "S 64×24 / L 64×64 / XL 128×64（サンプリング周波数で変わる）"
       },
       {
-        "label": "I/Oサイズ",
-        "value": "64×24 / 64×64 / 128×64（条件あり）"
+        "label": "音声接続",
+        "value": "Milan（プライマリ／セカンダリ）、MADI"
+      },
+      {
+        "label": "処理",
+        "value": "全交点に音量・遅延、入力8バンドPEQ、出力16バンドPEQ、遅延最大500ms"
+      },
+      {
+        "label": "サンプリング周波数",
+        "value": "48 / 96kHz"
+      },
+      {
+        "label": "制御",
+        "value": "OCA/AES70（R1、Create.Control）、OSC、Ethernet 1ポート"
+      },
+      {
+        "label": "大きさ・重さ",
+        "value": "3U、11kg、100〜240V"
       }
     ],
     "genre": "スピーカー・音響処理"
@@ -6952,19 +7201,36 @@
     "reading": "えるあこーすてぃっくすえるわん",
     "english": "L-Acoustics L1 System",
     "aliases": [
-      "L1 System"
+      "L1 System",
+      "L1D"
     ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "L-Acousticsの大規模公演向けラインソースシステム。PULS技術と、対応するアンプリファイドコントローラーによる制御を組み合わせる。",
-    "usage": "",
-    "japan": "日本の音響資料では「L-Acoustics L1」などの表記を使う。",
-    "us": "L-Acoustics L1 System。技術・製品名の意味で使用。",
-    "uk": "L-Acoustics L1 System。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "L-Acousticsの大規模公演用ラインソース（吊りスピーカー）システム。遠くを受け持つL1と、最下段で近くまで届かせるL1Dを組み合わせる。",
+    "detail": "ひとことで言うと「1台が大きく重い代わりに、少ない台数で遠くまで届く吊りスピーカー」。PULS（Progressive Ultra-Dense Line Source）という設計で、箱の前面ほぼ全体から音を出す。L1 1台を、16chのアンプ内蔵コントローラーLA7.16 1台で駆動する。L1とL1Dは音響的には同じで、縦方向の曲がり方だけが違う。Panflexで水平の広がりを変えられ、後ろへの音漏れを抑えるプリセットもある。",
+    "usage": "スタジアムやアリーナのツアー、大型フェスでメインスピーカーとして使う。",
+    "examples": [
+      "設計するとき：Soundvisionで配置と台数を決める。スタジアムやフェス向けの設計ファイルも公開されている。",
+      "吊るとき：吊り枠L1-BUMPで最大10台まで。典型的な10台構成はL1 9台＋最下段L1D 1台。",
+      "水平の広がりを変えるとき：PanflexでL1は70°／90°／80°非対称、L1Dは70°／110°／90°を選ぶ。",
+      "後ろへの漏れを抑えたいとき：カーディオイド、スーパーカーディオイドなどのプリセットを選ぶ。",
+      "アンプを用意するとき：L1 1台にLA7.16 1台。ほかのアンプは推奨されていない。"
+    ],
+    "pitfalls": [
+      "1台が非常に重い（L1 256kg、L1D 239kg）。吊り点の荷重や吊り方は、用語解説ではなくメーカーの資料と設計データで確認する。",
+      "L1DはL1の別名ではない。最下段用で曲がり方が違う。",
+      "手持ちのアンプでは鳴らせない。LA7.16が前提。",
+      "Boseなど他社の「L1」とは別物。",
+      "「設置が最大3倍早い」「K1より約30%短いアレイ」はメーカーの主張。"
+    ],
+    "japan": "「L-Acoustics L1」と書き、他社のL1と区別する。",
+    "us": "L-Acoustics L1。",
+    "uk": "L-Acoustics L1。",
+    "note": "発表の正確な日付は公式ページで確認できなかった。",
     "related": [
       "ラインアレイ",
-      "ビームステアリング（音響）"
+      "ビームステアリング（音響）",
+      "カーディオイド"
     ],
     "regions": [
       "JP",
@@ -6976,34 +7242,39 @@
       {
         "label": "L-Acoustics｜L1 System",
         "url": "https://l-acoustics.com/products/l1-system/"
-      },
-      {
-        "label": "CODA Audio｜Cardioid Deployments",
-        "url": "https://codaaudio.com/knowledge-base/cardioid-systems/"
       }
     ],
     "kind": "equipment",
-    "detail": "公式のL1システムは、遠方を受け持つL1と、アレイの末端で近方までカバーするL1Dを組み合わせる。両者は基本となる音響構成を共有し、縦方向の曲率が異なるため、L1Dは単なる別名ではない。L1とLA7.16は一対一の構成で、音響素子ごとに増幅とDSP制御を行う。筐体単体の名称だけで既存アンプと置き換え可能とは考えず、対応する設計データとシステム構成を確認する。",
-    "examples": [
-      "スタジアム用システムの機材表を読む。"
-    ],
-    "pitfalls": [
-      "製品名が似た別社のL1とは異なる。吊り・組立の手順は用語解説ではなく正式資料による。"
-    ],
-    "verifiedAt": "2026-11-04",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "L-Acoustics",
     "specs": [
       {
-        "label": "技術",
-        "value": "Progressive Ultra-Dense Line Source（PULS）"
+        "label": "構成",
+        "value": "L1（遠距離用）、L1D（最下段・近距離用）"
       },
       {
-        "label": "増幅・制御",
-        "value": "LA7.16と一対一のシステム構成"
+        "label": "最大音圧",
+        "value": "L1 160dB、L1D 155dB"
       },
       {
-        "label": "構成機種",
-        "value": "L1：遠方用／L1D：近方を補う末端用。縦方向の曲率が異なる"
+        "label": "再生帯域",
+        "value": "35Hz〜20kHz"
+      },
+      {
+        "label": "増幅",
+        "value": "L1 1台にLA7.16 1台（16ch）"
+      },
+      {
+        "label": "水平の広がり",
+        "value": "L1 70°／90°／80°非対称、L1D 70°／110°／90°（Panflex）"
+      },
+      {
+        "label": "吊り",
+        "value": "L1-BUMPで最大10台"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "L1 1,500×1,005×750mm・256kg / L1D 1,500×1,167×750mm・239kg"
       }
     ],
     "genre": "スピーカー・音響処理"
@@ -7014,16 +7285,29 @@
     "reading": "なでぃあ",
     "english": "Meyer Sound NADIA",
     "aliases": [
-      "NADIA Digital Audio Platform"
+      "NADIA Digital Audio Platform",
+      "NADIA-CP"
     ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "Meyer SoundのConstellation向けネットワーク音声処理・分配基盤。アクティブな室内音響と空間音響の処理経路を扱う。",
-    "usage": "",
-    "japan": "日本の音響資料では「NADIA」などの表記を使う。",
-    "us": "Meyer Sound NADIA。技術・製品名の意味で使用。",
-    "uk": "Meyer Sound NADIA。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "Meyer Soundのネットワーク型の音声処理・分配の基盤。ホールの響きを変えるConstellationと、PAの音を空間に配置するSpacemap Goの処理をまとめて受け持つ。",
+    "detail": "ひとことで言うと「ホールの響きの制御と、音像の配置を1つの仕組みで動かす処理装置」。中心のNADIA-CP（必須）が96kHzで最大224入力・128出力を処理し、マイク入力のNADIA-AI12やアナログ出力のNADIA-AO16を組み合わせる。処理経路は2つで、1つはConstellation（VRASのアルゴリズムで響きを足す）、もう1つは拡声用。拡声用は入力マトリクス（Spacemap Goで操作）と出力マトリクスの二段構え。通信はMilan（AVB）、外部制御はOSC、操作ソフトはCueStation 8。",
+    "usage": "響きを変えられるホールや、空間音響を使う公演・設備で使う。",
+    "examples": [
+      "響きを変えられるホールの資料を読むとき：天井などのマイクがAI12に入り、NADIA-CPで響きを計算してスピーカーへ出す、という流れで読む。",
+      "音像を動かしたいとき：Spacemap Goで入力マトリクスを操作する。",
+      "出力を増やすとき：モジュールを足すと出力が128系統ずつ増える。",
+      "止められない設備のとき：信号経路の冗長化と、予備の処理装置への自動切り替えがある。"
+    ],
+    "pitfalls": [
+      "単体のリバーブ機やプラグインとは違う。部屋のマイクとスピーカーを含めた設計が前提。",
+      "ライセンスに標準とliteがあり、使えるVRAS処理の数が違う。",
+      "機器の大きさや消費電力は公式ページに書かれていない。"
+    ],
+    "japan": "製品名どおり「NADIA」。",
+    "us": "Meyer Sound NADIA。",
+    "uk": "Meyer Sound NADIA。",
+    "note": "従来のD-Mitriとの関係やAES67対応は、確認日の公式ページでは確認できなかった。",
     "related": [
       "オブジェクトベース音響",
       "残響時間",
@@ -7039,30 +7323,35 @@
       {
         "label": "Meyer Sound｜NADIA",
         "url": "https://meyersound.com/product/nadia/"
-      },
-      {
-        "label": "Yamaha｜Spatial Audio Technology",
-        "url": "https://www.yamaha.com/en/tech-design/research/technologies/vireal/"
       }
     ],
     "kind": "equipment",
-    "detail": "公式にはConstellation用と増幅音響用の二つの処理経路、Spacemap Goとの連携、MilanとOSCの対応が示される。部屋へ残響を付加する設計と、音源の空間位置を扱う設計の役割を分けて理解すると系統を把握しやすい。室内音響の調整と増幅された音源の空間表現は、目的が異なる処理として整理できる。入力マトリクスと出力マトリクスの役割を分けると、制御対象を理解しやすい。",
-    "examples": [
-      "可変音響を備えるホールのシステム構成を読む。"
-    ],
-    "pitfalls": [
-      "単独のリバーブプラグインと同じ用途範囲ではない。設置系全体の設計が必要となる。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Meyer Sound",
     "specs": [
       {
-        "label": "対応",
-        "value": "Constellation / Spacemap Go"
+        "label": "中核",
+        "value": "NADIA-CP、96kHz・64bit浮動小数点、最大224入力・128出力"
+      },
+      {
+        "label": "入出力モジュール",
+        "value": "NADIA-AI12（マイクプリ付きアナログ入力12）、NADIA-AO16（アナログ出力16）"
+      },
+      {
+        "label": "処理経路",
+        "value": "Constellation用、拡声用（入力・出力の二重マトリクス）"
       },
       {
         "label": "ネットワーク・制御",
-        "value": "Milan / OSC"
+        "value": "Milan（AVB）、OSC、CueStation 8"
+      },
+      {
+        "label": "冗長",
+        "value": "信号経路の冗長化、予備処理装置への自動切り替え"
+      },
+      {
+        "label": "ライセンス",
+        "value": "標準 / lite（VRAS処理の数が違う）"
       }
     ],
     "genre": "スピーカー・音響処理"
@@ -7073,20 +7362,38 @@
     "reading": "だんてばーちゃるさうんどかーどぷろ",
     "english": "Dante Virtual Soundcard PRO",
     "aliases": [
-      "DVS PRO"
+      "DVS PRO",
+      "DVS Pro"
     ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "コンピューターの有線ネットワークをDanteの音声入出力として使うソフトウェアのPRO版。OSの音声方式を介してDAWなどと接続する。",
-    "usage": "",
-    "japan": "日本の音響資料では「Dante Virtual Soundcard PRO」などの表記を使う。",
-    "us": "Dante Virtual Soundcard PRO。技術・製品名の意味で使用。",
-    "uk": "Dante Virtual Soundcard PRO。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "パソコンをDante機器にするAudinateのソフトのPRO版。有線LANからDanteの音を受けて、DAWなどで録音・再生できる。",
+    "detail": "ひとことで言うと「オーディオインターフェースなしでパソコンをDanteにつなぐソフトの、多チャンネル版」。通常版との違いは、チャンネル数（96kHzでも128×128）、フロー数（最大64）、遅延の選択肢（最大40ms）、仮想マシンでの利用、ユニキャストのクロック。WindowsではASIO／WDM、MacではCore Audioのデバイスとして見える。ライセンスは年額のサブスクリプションで、パソコンを入れ替えたときに移せる。",
+    "usage": "Danteの卓やステージボックスから、パソコンへ多チャンネルで録音・再生する。",
+    "examples": [
+      "初めて使うとき：ソフトを入れても、どの機器の音を受けるかはDante Controllerで決める。DAW側でも入力の割り当てをする。",
+      "多チャンネルを録るとき：44.1〜96kHzなら最大128ch。176.4／192kHzでは16chに減る。",
+      "録音が途切れるとき：遅延（バッファー）を4／6／10／20／40msから大きめに変える。",
+      "仮想マシンで使うとき：PROだけが対応する。クラウドはPROでも非対応で、Dante Connectを使う。",
+      "パソコンを選ぶとき：64chを超えるならMac mini（M1以降）やデスクトップ機が推奨。MacBook Proは多チャンネルの録音だけ向きで、録音と再生の同時は推奨されていない。"
+    ],
+    "pitfalls": [
+      "Wi-Fiでは使えない。1Gbpsの有線LAN（またはCDC-NCM対応のUSB 3.0 LANアダプター）が必要。",
+      "通常版（96kHzで32×32、遅延10msまで、永久ライセンス）と取り違えない。",
+      "PROはクロックのリーダーになれるが、「優先リーダー（Preferred Leader）」には設定できない。",
+      "Windowsは Intel機が推奨で、AMD機は推奨されていない。"
+    ],
+    "japan": "「DVS PRO」「Dante Virtual Soundcard PRO」と書く。",
+    "us": "Dante Virtual Soundcard PRO。",
+    "uk": "Dante Virtual Soundcard PRO。",
+    "note": "対応OSの版はAudinateのリリースノートで確認する。価格は確認日の米国希望小売価格。",
     "related": [
       "Danteフロー",
       "ASIO",
-      "Core Audio"
+      "Core Audio",
+      "Dante",
+      "DAW",
+      "Dante Connect"
     ],
     "regions": [
       "JP",
@@ -7105,27 +7412,32 @@
       }
     ],
     "kind": "equipment",
-    "detail": "公式比較表では通常版とPRO版でチャンネル数、フロー数、バッファーや利用環境の対応が異なる。ソフトのライセンスだけでなく、レート、コンピューター負荷、ネットワーク機器、アプリのチャンネル設定まで含めて収録経路を確認する。OSの音声デバイスとして見えることと、ネットワーク内の送受信先が指定済みであることは別になる。DAW側の割り当てとDanteのサブスクリプションを一組で確認する。",
-    "examples": [
-      "Danteネットワークの多数の入力をDAWへ収録する。"
-    ],
-    "pitfalls": [
-      "PROと通常版を取り違えない。公式資料ではWi-FiによるEthernet接続は非対応とされる。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Audinate",
     "specs": [
       {
-        "label": "44.1/48/88.2/96kHz時",
-        "value": "最大128×128チャンネル"
+        "label": "チャンネル",
+        "value": "44.1〜96kHzで128×128、176.4／192kHzで16×16"
       },
       {
-        "label": "176.4/192kHz時",
-        "value": "最大16×16チャンネル"
-      },
-      {
-        "label": "PROのフロー",
+        "label": "フロー",
         "value": "最大64"
+      },
+      {
+        "label": "遅延の設定",
+        "value": "4 / 6 / 10 / 20 / 40ms"
+      },
+      {
+        "label": "対応OS・ドライバ",
+        "value": "Windows（ASIO / WDM）、macOS（Core Audio）"
+      },
+      {
+        "label": "ネットワーク",
+        "value": "1Gbps有線Ethernet（Wi-Fi不可）"
+      },
+      {
+        "label": "ライセンス",
+        "value": "年額サブスクリプション（移行可）、米国希望小売価格 124.99ドル／年"
       }
     ],
     "genre": "ソフトウェア・サービス"
@@ -7141,12 +7453,24 @@
     ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "複数のDante機器や拠点を、クラウドを使って監視・管理するAudinateのサービス。論理的なグループ、権限、状態の確認などを扱う。",
-    "usage": "",
-    "japan": "日本の音響資料では「Dante Director」などの表記を使う。",
-    "us": "Dante Director。技術・製品名の意味で使用。",
-    "uk": "Dante Director。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "Audinateのクラウド型のDante管理サービス。ブラウザから、離れた場所のDante機器をまとめて見守り、設定できる。",
+    "detail": "ひとことで言うと「サーバーを立てずに使える、Dante機器の遠隔管理と見守り」。機器を部屋や拠点ごとの論理グループに分け、利用者ごとに権限を付け、トラブルを通知し、最大30日分の詳しい記録を残す。離れた場所からDante Controllerで操作でき、サブネットをまたいだルーティングもできる。自前のサーバーで動かすDante Domain Managerに対し、こちらは中小規模向けのクラウド版。StandardとProfessionalの2プランで、台数ごとの月額料金。",
+    "usage": "複数のホールや拠点のDante機器を、まとめて遠隔で管理・監視する。",
+    "examples": [
+      "複数のホールの機器をまとめて見たいとき：拠点や部屋ごとにグループを作り、ダッシュボードで状態を見る。",
+      "機器のトラブルに早く気づきたいとき：イベント通知を設定する。",
+      "外部のスタッフに一部だけ触らせたいとき：ユーザーの役割で、操作できる範囲を分ける。",
+      "試すとき：Standardは30日、Professionalは60日の無料体験がある。"
+    ],
+    "pitfalls": [
+      "音声をクラウドへ送るサービスではない。管理するのは機器で、音声の経路はこれまでどおり現地のネットワーク。音声をクラウドで扱うのはDante Connect。",
+      "遠隔で操作できても、遠距離で低遅延に音を送れるわけではない。",
+      "どの機能がどちらのプランに入るかは、公式の比較表で確認する。"
+    ],
+    "japan": "製品名どおり「Dante Director」。",
+    "us": "Dante Director。",
+    "uk": "Dante Director。",
+    "note": "料金は確認日の米国の公式表示。",
     "related": [
       "Dante",
       "Dante Connect"
@@ -7168,23 +7492,24 @@
       }
     ],
     "kind": "equipment",
-    "detail": "公式には遠隔のDante Controller利用、イベント記録、論理グループやサブネット越しのルーティングなどが示される。音声をクラウドへ送ることと、機器の管理をクラウドから行うことを区別し、契約階層と対応機器を確認する。サービスへ登録した機器の管理権限と、実際の音声の信号経路は分けて読む。拠点や部屋の論理グループを、物理的な配線区画と同じものと決めつけない。",
-    "examples": [
-      "複数ホールの音声機器の状態を遠隔で把握する。"
-    ],
-    "pitfalls": [
-      "DirectorとDante Connectは役割が異なる。遠隔管理できることが音声の遠距離低遅延を保証しない。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Audinate",
     "specs": [
       {
         "label": "提供方式",
-        "value": "クラウド管理サービス"
+        "value": "クラウド（SaaS）、ブラウザのダッシュボード"
       },
       {
-        "label": "区分",
-        "value": "Standard / Professional"
+        "label": "プラン",
+        "value": "Standard 月20ドル（20台、追加1台1ドル）/ Professional 月100ドル（50台、追加1台2ドル）"
+      },
+      {
+        "label": "主な機能",
+        "value": "論理グループ、ユーザー権限、イベント通知、最大30日のログ、遠隔のDante Controller、サブネット越えのルーティング、API"
+      },
+      {
+        "label": "無料体験",
+        "value": "Standard 30日、Professional 60日"
       }
     ],
     "genre": "ソフトウェア・サービス"
@@ -7197,15 +7522,28 @@
     "aliases": [],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "Danteネットワークとクラウド制作環境を結ぶためのAudinateのソリューション群。会場の音声を離れた制作処理へ受け渡す構成で使う。",
-    "usage": "",
-    "japan": "日本の音響資料では「Dante Connect」などの表記を使う。",
-    "us": "Dante Connect。技術・製品名の意味で使用。",
-    "uk": "Dante Connect。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "Audinateの、現地のDante機器とクラウド上の音声制作をつなぐ仕組み。会場の音をクラウドへ送り、離れた場所でミックスや配信の制作をする。",
+    "detail": "ひとことで言うと「Danteの音を、会場の外のクラウドへ持ち出すための仕組み」。Dante Domain Manager、仮想サウンドカード、ゲートウェイを中心に組み、クラウド上の制作環境は用意されたスクリプトで数分で立ち上げられる。対応クラウドはAWSとGoogle Cloud。ゲートウェイは長めの遅延を許容して信号を送る。ライセンスはイベント単位で、必要なときだけクラウドを用意できる。スポーツ中継のリモート制作や、多言語の音声配信などの事例がある。",
+    "usage": "中継や配信で、会場の音をクラウドへ送り、遠隔でミックス・配信を制作する。",
+    "examples": [
+      "中継のミックスを遠隔で行うとき：現地のDante機器からクラウドへ音を送り、クラウド上のミキサーで仕上げる。",
+      "遠隔の解説者を入れるとき：特別な機器なしにブラウザから参加できる（低帯域のリモート参加機能）。",
+      "クラウドでソフトを使うとき：Waves、SSL、Sienna、LAMAなどの連携が案内されている。"
+    ],
+    "pitfalls": [
+      "普通のDante機器をインターネットにつなぐだけでは同じことはできない。ゲートウェイと管理の仕組みが要る。",
+      "会場の中のDanteとは遅延の考え方が違う。演者のモニターの返しは会場内で完結させるなど、どこまで現地に残すかを分けて考える。",
+      "価格は公開されておらず、販売店への問い合わせになる。",
+      "機器の管理だけならDante Director。"
+    ],
+    "japan": "製品名どおり「Dante Connect」。",
+    "us": "Dante Connect。",
+    "uk": "Dante Connect。",
+    "note": "チャンネル数や遅延の数値は公式ページに記載がない。",
     "related": [
       "Dante Director",
-      "レイテンシー"
+      "レイテンシー",
+      "Dante"
     ],
     "regions": [
       "JP",
@@ -7224,19 +7562,24 @@
       }
     ],
     "kind": "equipment",
-    "detail": "現地の音声機器、ゲートウェイ、管理、クラウド側の仮想環境などを組み合わせる。LAN内のDante接続とWAN経由の制作は遅延や回復の条件が違うため、音声を送る経路と機器を管理する経路を分けて把握する。現地の入力処理を残すか遠隔で行うかによって、モニターの返り方と障害の影響範囲が変わる。構成図では会場内で完結する部分と外部へ依存する部分を分ける。",
-    "examples": [
-      "公演音声を遠隔の配信制作拠点へ送る構成を読む。"
-    ],
-    "pitfalls": [
-      "通常のDante機器をインターネットへ接続するだけで同じ動作になるわけではない。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Audinate",
     "specs": [
       {
-        "label": "用途",
-        "value": "現地Danteとクラウド制作間の音声接続"
+        "label": "主な構成",
+        "value": "Dante Domain Manager、仮想サウンドカード、ゲートウェイ"
+      },
+      {
+        "label": "対応クラウド",
+        "value": "AWS、Google Cloud（AWS Direct Connectは検証済み）"
+      },
+      {
+        "label": "ライセンス",
+        "value": "イベント単位"
+      },
+      {
+        "label": "開発者向け",
+        "value": "Dante SDK Connect Edition"
       }
     ],
     "genre": "ソフトウェア・サービス"
@@ -7247,20 +7590,39 @@
     "reading": "すまーとすいーと",
     "english": "Smaart Suite",
     "aliases": [
-      "Smaart"
+      "Smaart",
+      "Smaart v9"
     ],
     "category": "audio",
     "subcategory": "機材・ソフト",
-    "definition": "Rational Acousticsの音響測定ソフトウェア。スペクトル、伝達関数、インパルス応答、音圧ログなどを用いてシステムや空間を調べる。",
-    "usage": "",
-    "japan": "日本の音響資料では「Smaart Suite」などの表記を使う。",
-    "us": "Smaart Suite。技術・製品名の意味で使用。",
-    "uk": "Smaart Suite。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "Rational Acousticsの音響測定ソフト。マイクとオーディオインターフェースで、スピーカーや客席の周波数特性、位相、響き、音圧を測る。",
+    "detail": "ひとことで言うと「PAの調整で『いま何が起きているか』をグラフで見る定番ソフトの、全部入り版」。1つの入力を見るRTAとスペクトログラフ、基準信号とマイクの2つを比べる伝達関数（振幅・位相・コヒーレンス）、インパルス応答（残響時間や明瞭度）、音圧の記録を1つにまとめている。現在の版はv9（2022年9月公開）。エディションはSuiteのほかRT、LE、SPLがあり、Suiteが最も機能が多い。",
+    "usage": "PAの調整（チューニング）や、客席・ホールの音響の測定に使う。",
+    "examples": [
+      "初めて測るとき：測定マイクとオーディオインターフェースを用意し、卓の出力（基準）とマイクの2つを入れて伝達関数を見る。",
+      "基準と測定の時間のずれを合わせるとき：ディレイファインダーで遅れを測り、自動で追いかけさせる。",
+      "スピーカーを調整するとき：位相とコヒーレンスを見て、メインとサブ、ディレイスピーカーのタイミングや補正を決める。",
+      "響きを測るとき：インパルス応答モードで残響時間（RT60）や明瞭度（STI）を出す。",
+      "音量を記録するとき：SPLのログでLeqなどを残す。クラス1／2の測定には10EaZyなど対応機器と組み合わせる。",
+      "買うとき：永久ライセンスと年額サブスクリプションがある（Suiteは永久1,299ドル、年399ドル）。"
+    ],
+    "pitfalls": [
+      "ソフトだけでは正しい値は出ない。マイク、インターフェース、校正、測る位置で結果が変わる。",
+      "RTA（1入力）と伝達関数（2入力）は分かることが違う。補正を決めるときは伝達関数を使う。",
+      "RT、LE、SPLはSuiteより機能が少ない。エディション名を確認する。",
+      "永久ライセンスをサブスクリプションに切り替えることはできない（別に新規購入になる）。"
+    ],
+    "japan": "「Smaart（スマート）」と呼ばれる。",
+    "us": "Smaart。",
+    "uk": "Smaart。",
+    "note": "価格は確認日の公式の米ドル表示。1ライセンスで使えるパソコンの台数は価格ページでは確認できなかった。",
     "related": [
       "伝達関数",
       "コヒーレンス",
-      "RTA"
+      "RTA",
+      "インパルス応答",
+      "測定マイク",
+      "残響時間"
     ],
     "regions": [
       "JP",
@@ -7274,24 +7636,46 @@
         "url": "https://www.rationalacoustics.com/pages/smaart-suite-features"
       },
       {
+        "label": "Rational Acoustics｜Smaart v9 Pricing",
+        "url": "https://rationalacoustics.com/pages/smaart-v9-pricing"
+      },
+      {
+        "label": "Rational Acoustics｜Smaart v9 Release Notes / FAQ",
+        "url": "https://rationalacoustics.com/smaart-release-notes"
+      },
+      {
         "label": "Rational Acoustics｜About Smaart",
         "url": "https://www.rationalacoustics.com/pages/about-smaart"
       }
     ],
     "kind": "equipment",
-    "detail": "一入力のスペクトル表示と、参照・測定の二入力を比べる伝達関数では分かることが違う。測定マイク、音声インターフェース、校正、分析条件を含む一式で成立し、グラフが出たことと正しく測定できたことは分けて評価する。同じグラフでも、電気的な入出力を比べる測定とマイクで空間を含める測定では対象が違う。基準信号と測定点を明記すると、補正すべき経路を判断しやすい。",
-    "examples": [
-      "PAの周波数応答・位相と客席の音圧を確認する。"
-    ],
-    "pitfalls": [
-      "ソフト単体で絶対音圧や正確な特性が保証されるわけではない。入力系と校正を確認する。"
-    ],
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Rational Acoustics",
+    "version": "v9（2022-09-27公開）",
     "specs": [
       {
-        "label": "分析",
-        "value": "スペクトル・伝達関数・インパルス応答・SPL"
+        "label": "測定",
+        "value": "RTA（最大1/48オクターブ）、スペクトログラフ、伝達関数、インパルス応答、SPLログ、信号発生器"
+      },
+      {
+        "label": "同時測定",
+        "value": "RTA・伝達関数・IR・SPLとも数の上限なし（公式表記）"
+      },
+      {
+        "label": "解析",
+        "value": "RT60／EDT、STI、STIPA、Leq・L10／L50／L90"
+      },
+      {
+        "label": "対応ドライバ",
+        "value": "ASIO、Core Audio"
+      },
+      {
+        "label": "動作環境",
+        "value": "Windows・Mac（64bit）、MacはApple Silicon対応"
+      },
+      {
+        "label": "ライセンス（Suite）",
+        "value": "永久 1,299ドル / 年額 399ドル"
       }
     ],
     "genre": "ソフトウェア・サービス"
@@ -7726,22 +8110,6 @@
     ]
   },
   {
-    "category": "audio",
-    "subcategory": "機材・ソフト",
-    "kind": "equipment",
-    "manufacturer": "Yamaha",
-    "usage": "",
-    "japan": "型番・製品名で呼ぶ。",
-    "us": "Official product name used in audio system documents.",
-    "uk": "Official product name used in audio system documents.",
-    "note": "",
-    "regions": [
-      "JP",
-      "US",
-      "UK",
-      "EU"
-    ],
-    "verifiedAt": "2026-11-04",
     "id": "audio-dm5-series",
     "name": "DM5シリーズ",
     "reading": "でぃーえむふぁいぶしりーず",
@@ -7751,35 +8119,42 @@
       "DM5 Compact",
       "DM5コンパクト"
     ],
-    "definition": "Yamahaが二〇二六年九月に発表したデジタルミキサー群。DM5とDM5 Compactがあり、入力処理数や本体アナログ入力などが異なる。",
-    "detail": "DM5は六十、Compactは四十八のモノ入力処理を持ち、両機とも二十四MIXと十二マトリクスを備える。本体端子の入力数は処理数より少ないため、現場の入力表ではDanteや拡張を含む構成を分けて数える。DM Editorでの事前設定やシーンの管理にも対応し、使用する卓の型とソフトの対応版をセットで扱う。上位機と操作が似ていても、バス数や利用できる処理資源まで同じと考えず、必要な客席・返し・収録の系統が成立するかを確認する。",
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "Yamahaのデジタルミキサー（2026年9月発表）。DM5とDM5 Compactの2機種で、DM7より一回り小さい規模のライブ、イベント、設備に使う。",
+    "detail": "ひとことで言うと「DM7の操作感を、中規模の現場と予算に合わせた卓」。DM5は60入力、Compactは48入力の処理で、どちらも24MIX・12マトリクス・12DCA。Danteは96kHzで64入出力、USBは18入出力で、Bluetoothの再生もできる。Dugan自動ミキサーは標準12chで、有償ライセンスで増やせる。DM7と同じくTheatre・Broadcastの追加パッケージに対応し、ライセンスはPV Portalアプリで卓の間を移せる。",
+    "usage": "中規模のライブ、イベント、会議、設備で、FOHや兼用の卓として使う。",
     "examples": [
-      "客席と出演者の返しを一台で担当するイベントで、必要な入力と送りの数を仕様へ照合する。"
+      "初めてつなぐとき：本体のアナログ入力はDM5が32、Compactが16。足りない分はRUio1608SB-DなどのDanteステージボックスを足す。",
+      "会議やトークのイベントのとき：Dugan自動ミキサーで、話している人のマイクを自動で上げ下げする（標準12ch、ライセンスでCompact 40ch／DM5 60chまで）。",
+      "事前に仕込むとき：DM Editorで設定を作り、本体で読み込む。",
+      "エフェクトを足したいとき：16スロットのエフェクトラックに加え、PY-DSPカードでPremium Effectsを32個追加できる。",
+      "演劇・放送で使うとき：Theatre・Broadcastパッケージ（有償）を入れる。1つのライセンスは同時に1台でだけ使える。"
     ],
     "pitfalls": [
-      "DM5とDM5 Compactでは本体アナログ入力も異なる。シリーズ名だけで端子数や入力処理数を確定しない。"
+      "DM5とCompactは、入力処理数（60 / 48）、本体アナログ入力（32 / 16）、フェーダー（26 / 13）、画面の数が違う。",
+      "DM7とはバス数が違う（DM5は24MIX、DM7は48MIX）。DM7の設定がそのまま入るとは考えない。",
+      "処理数は本体の端子数とは別。入力表はDanteやカードの分も含めて数える。",
+      "発売時期と価格は発表資料に書かれていない。"
     ],
+    "japan": "「DM5」「DM5 Compact」と製品名で呼ぶ。",
+    "us": "Yamaha DM5 / DM5 Compact。",
+    "uk": "Yamaha DM5 / DM5 Compact。",
+    "note": "仕様は確認日のYamaha公式ページと発表資料による。サンプリング周波数の上限、消費電力は仕様ページに記載がない。",
     "related": [
       "DM7",
       "DM Editor",
       "Dante",
-      "マトリクス"
+      "マトリクス",
+      "RUio16FLX-D",
+      "DCA・VCA"
     ],
-    "specs": [
-      {
-        "label": "入力処理",
-        "value": "DM5: 60 mono / DM5 Compact: 48 mono"
-      },
-      {
-        "label": "本体アナログ入力",
-        "value": "DM5: 32 / DM5 Compact: 16"
-      },
-      {
-        "label": "MIX・マトリクス",
-        "value": "24 MIX / 12 Matrix"
-      }
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
     ],
-    "announcedAt": "2026-09-10",
     "sources": [
       {
         "label": "Yamaha｜DM5 Specifications",
@@ -7794,25 +8169,43 @@
         "url": "https://www.yamaha.com/en/news_release/2026/26091001/"
       }
     ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-26",
+    "manufacturer": "Yamaha",
+    "announcedAt": "2026-09-10",
+    "specs": [
+      {
+        "label": "入力処理",
+        "value": "DM5 60ch / Compact 48ch"
+      },
+      {
+        "label": "バス",
+        "value": "MIX 24、マトリクス 12、ステレオ 2、DCA 12"
+      },
+      {
+        "label": "本体アナログ",
+        "value": "DM5 入力32・出力16 / Compact 入力16・出力16"
+      },
+      {
+        "label": "Dante",
+        "value": "64入出力（96kHz）"
+      },
+      {
+        "label": "USB・拡張",
+        "value": "USBオーディオ18入出力、Bluetooth再生、PYスロット1"
+      },
+      {
+        "label": "操作部",
+        "value": "DM5 フェーダー26・13.3インチ画面2＋4.3インチ2 / Compact フェーダー13・各1枚"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "DM5 826×235×441mm・21.5kg / Compact 446×235×441mm・13.3kg"
+      }
+    ],
     "genre": "ミキサー・コンソール"
   },
   {
-    "category": "audio",
-    "subcategory": "機材・ソフト",
-    "kind": "equipment",
-    "manufacturer": "Yamaha",
-    "usage": "",
-    "japan": "型番・製品名で呼ぶ。",
-    "us": "Official product name used in audio system documents.",
-    "uk": "Official product name used in audio system documents.",
-    "note": "",
-    "regions": [
-      "JP",
-      "US",
-      "UK",
-      "EU"
-    ],
-    "verifiedAt": "2026-11-04",
     "id": "audio-ruio16flx-d",
     "name": "RUio16FLX-D",
     "reading": "あーるゆーあいおーじゅうろくふれっくすでぃー",
@@ -7820,35 +8213,41 @@
     "aliases": [
       "RUio16FLX"
     ],
-    "definition": "Danteに対応したYamahaのフレキシブルI/Oラック。十六チャンネルをアナログ入力、アナログ出力、AES/EBU出力の構成に割り当てる。",
-    "detail": "二チャンネルの組を単位としてソースや入出力の構成を選べるため、固定の入力専用・出力専用箱とは機材計画の考え方が異なる。公式仕様ではDanteの送受信がそれぞれ十六チャンネルとなり、現地側はEuroblock接続を使う。ラックの総数と、ある設定で使えるアナログ入力・出力・デジタル出力の内訳を分けて記録すると、会場ごとに役割を変更する際にも対応を把握しやすい。音声のDante接続と、設定を制御するネットワークの役割も別々に資料で読む。",
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "YamahaのDante対応I/Oラック（1U）。16chの端子を、2chずつアナログ入力・アナログ出力・AES/EBU出力のどれにするか選べる。",
+    "detail": "ひとことで言うと「入力箱にも出力箱にもなる、使い道を後から決められるI/O」。入力専用や出力専用のラックと違い、2chの組ごとに役割を切り替えるので、1台にマイク入力・アナログ出力・AES出力の3種類を同時に持たせられる。端子はユーロブロック。Danteは送受信各16chで、冗長用のセカンダリポートがある。制御用のネットワークポートはDanteと別にあり、本体の小さな画面とキーでも設定できる。",
+    "usage": "設備や仮設で、入出力の数や種類が現場ごとに変わる場所に置くI/Oとして使う。",
     "examples": [
-      "設備の追加出力と一時的なマイク入力を、現場ごとの要件に合わせて構成するラックとして機材表へ記す。"
+      "初めて設定するとき：本体のPort Configメニューか、つないだ卓から、2chの組ごとに入力・出力・AES出力を決める。",
+      "卓とつなぐとき：Yamahaの卓からDante経由でゲインやファンタム電源を遠隔操作できる。対応はYamahaの互換表で確認する。",
+      "卓なしで録音するとき：R Remoteアプリでゲインなどを操作する。",
+      "設備でプロセッサーと組むとき：ProVisionaire Designで設定する。",
+      "仮設で使うとき：端子がユーロブロックなので、XLRの変換パネルなどを用意する。"
     ],
     "pitfalls": [
-      "「各方式が十六チャンネル」と読んで、すべてを同時に独立した十六入出力ずつ使えると合計しない。設定した構成を確認する。"
+      "合計は16ch。「入力16＋出力16＋AES16」を同時に使えるわけではない。組ごとに割り振った内訳を記録する。",
+      "AESは出力だけで、AES入力には使えない。",
+      "端子はユーロブロックで、XLRではない。",
+      "名前の似たRUio1608SB-D（ステージボックス、入力16・出力8）やRUio0804-D（入力8・出力4）とは別機種。"
     ],
+    "japan": "型番どおり「RUio16FLX-D」。",
+    "us": "Yamaha RUio16FLX-D。",
+    "uk": "Yamaha RUio16FLX-D。",
+    "note": "遅延はYamahaがDM5とのDante接続で測った値。",
     "related": [
       "Dante",
       "AES3",
       "ステージボックス",
-      "DM5シリーズ"
+      "DM5シリーズ",
+      "ファンタム電源"
     ],
-    "specs": [
-      {
-        "label": "フレキシブルI/O",
-        "value": "16チャンネル（アナログ入力／アナログ出力／AES/EBU出力）"
-      },
-      {
-        "label": "選択単位",
-        "value": "2チャンネルの組"
-      },
-      {
-        "label": "Dante",
-        "value": "16 TX / 16 RX"
-      }
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
     ],
-    "announcedAt": "2026-09-10",
     "sources": [
       {
         "label": "Yamaha｜RUio16FLX-D Overview",
@@ -7863,69 +8262,118 @@
         "url": "https://www.yamaha.com/en/news_release/2026/26091001/"
       }
     ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-26",
+    "manufacturer": "Yamaha",
+    "announcedAt": "2026-09-10",
+    "specs": [
+      {
+        "label": "フレキシブルI/O",
+        "value": "16ch（2chの組ごとにアナログ入力／アナログ出力／AES/EBU出力）"
+      },
+      {
+        "label": "端子",
+        "value": "ユーロブロック（3.5mmピッチ）"
+      },
+      {
+        "label": "Dante",
+        "value": "送受信各16ch、プライマリ／セカンダリ（etherCON）、制御用LAN 1"
+      },
+      {
+        "label": "マイクプリ",
+        "value": "+64dB / 0dB切替、+48Vファンタム（ソフトでch単位）"
+      },
+      {
+        "label": "サンプリング周波数",
+        "value": "44.1 / 48 / 88.2 / 96kHz"
+      },
+      {
+        "label": "遅延",
+        "value": "96kHzで1.7ms未満、48kHzで2.0ms（DM5とのDante経由）"
+      },
+      {
+        "label": "電源・大きさ",
+        "value": "100〜240V・45W、1U（480×44×369mm）、4.0kg"
+      }
+    ],
     "genre": "I/O・インターフェース"
   },
   {
-    "category": "audio",
-    "subcategory": "機材・ソフト",
-    "kind": "equipment",
-    "manufacturer": "Yamaha",
-    "usage": "",
-    "japan": "型番・製品名で呼ぶ。",
-    "us": "Official product name used in audio system documents.",
-    "uk": "Official product name used in audio system documents.",
-    "note": "",
-    "regions": [
-      "JP",
-      "US",
-      "UK",
-      "EU"
-    ],
-    "verifiedAt": "2026-11-04",
     "id": "audio-dm-editor",
     "name": "DM Editor",
     "reading": "でぃーえむえでぃたー",
     "english": "Yamaha DM Editor",
     "aliases": [
-      "DMエディター"
+      "DMエディター",
+      "DM7 Editor"
     ],
-    "definition": "DM7とDM5シリーズのオンライン操作とオフライン設定に対応するYamahaのWindows・Mac用アプリ。旧DM7 Editorとの名称の違いにも注意する。",
-    "detail": "卓の画面に対応する操作環境で、チャンネル設定、シーン、パッチ一覧、名称などを事前に編集できる。オフラインで保存した設定を本体へ渡す工程と、接続中の本体を操作する工程では影響範囲が異なるため、作業状態を区別する。公式資料はDM7についてV2.0以降への対応を示し、Mac版V2.0.1の更新情報ではDM7・DM5 Firmware V2.01の対応を記載している。共有アプリになっても、ファイルの読み込み範囲や各卓の機能差が無条件に解消するわけではなく、互換表を参照して準備する。",
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "YamahaのDM7・DM5シリーズ用の設定ソフト（Windows・Mac）。パソコンで卓の設定を事前に作ったり、つないだ卓を操作したりする。",
+    "detail": "ひとことで言うと「卓の画面をパソコンに出して、仕込みと遠隔操作をするソフト」。卓につながずに作業するオフライン編集と、ネットワークでつないで本体を直接動かすオンライン操作の2つの使い方がある。もとはDM7 Editorという名前で、2026年9月のDM5発表に合わせて、DM7とDM5の両方に対応するDM Editorになった。Mac版の最新はV2.0.1で、DM7／DM5のファームウェアV2.01に対応する。",
+    "usage": "DM7・DM5の仕込み（オフライン編集）と、本番中の遠隔操作に使う。",
     "examples": [
-      "レンタル卓を受け取る前に入力名称やシーンを整理し、会場では対応する本体の版を確認して設定を読み込む。"
+      "現場の前に仕込むとき：オフラインで入力名、パッチ、シーンを作って保存し、現場で卓に読み込む。",
+      "客席側から卓を触りたいとき：オンラインでつなぎ、パソコンから操作する。",
+      "版を合わせるとき：卓のファームウェアに合う版のEditorを使う（公式の互換表がある）。",
+      "Macでつながらないとき：macOS 15・26では再起動後につながらないことがある。「ローカルネットワーク」のプライバシー設定でEditorを一度オフにしてオンに戻し、Editorを再起動する。"
     ],
     "pitfalls": [
-      "ソフトと本体の対応版を確認する。オンラインの操作が本体へ作用することと、オフラインの編集ファイルを作ることを混同しない。"
+      "オンラインでつないでいると、パソコンの操作がそのまま卓の音に反映される。仕込みのつもりで本番の卓を変えないよう、どちらの状態かを確かめる。",
+      "卓のファームウェアとEditorの版が合わない組み合わせは、動作が保証されない。",
+      "DM7とDM5ではバス数などが違うので、ファイルをそのまま入れ替えられるとは限らない。",
+      "RIVAGE PM EditorやDM3 Editorなど、名前の似た別ソフトと取り違えない。"
     ],
+    "japan": "「DM Editor」。旧名の「DM7 Editor」で呼ばれることもある。",
+    "us": "Yamaha DM Editor。",
+    "uk": "Yamaha DM Editor。",
+    "note": "公開日は更新ページに記載がない。Windows版の版と対応OSは確認していない。",
     "related": [
       "DM5シリーズ",
       "DM7",
       "シーン",
       "パッチ"
     ],
-    "version": "V2.0.1（Mac版の公式更新情報を確認）",
-    "specs": [
-      {
-        "label": "対応シリーズ",
-        "value": "DM7 / DM5"
-      },
-      {
-        "label": "用途",
-        "value": "オンライン操作・オフライン設定／編集"
-      },
-      {
-        "label": "DM7側の条件",
-        "value": "Firmware V2.0以降（詳細は公式互換表）"
-      }
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
     ],
     "sources": [
       {
-        "label": "Yamaha｜DM Editor Overview",
-        "url": "https://usa.yamaha.com/products/proaudio/software/dm-editor/index.html"
-      },
-      {
         "label": "Yamaha｜DM Editor V2.0.1 for Mac",
         "url": "https://usa.yamaha.com/support/updates/dm_editor_mac.html"
+      },
+      {
+        "label": "Yamaha｜DM5 and R Series Utility I/O Announcement",
+        "url": "https://www.yamaha.com/en/news_release/2026/26091001/"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-26",
+    "manufacturer": "Yamaha",
+    "version": "V2.0.1（Mac版の公式更新情報を確認）",
+    "specs": [
+      {
+        "label": "対応機種",
+        "value": "DM7シリーズ、DM5シリーズ"
+      },
+      {
+        "label": "使い方",
+        "value": "オンライン操作、オフライン編集"
+      },
+      {
+        "label": "対応OS（Mac版）",
+        "value": "macOS 26 / 15 / 14（Intel・Apple silicon）"
+      },
+      {
+        "label": "接続",
+        "value": "Ethernet（1000BASE-T / 100BASE-TX）"
+      },
+      {
+        "label": "対応ファームウェア",
+        "value": "V2.0.1でDM7／DM5 V2.01、V2.0.0でV2.00"
       }
     ],
     "genre": "ソフトウェア・サービス"

@@ -1,5 +1,504 @@
 [
   {
+    "id": "2026-12-26-05",
+    "date": "2026-12-26",
+    "title": "音響の機材15件を新しい書き方に更新",
+    "summary": "音響の機材15件を、特徴・主な仕様・使い方・注意点の順に整理し直し、メーカーの公式資料で仕様を確認・修正しました。",
+    "type": "update",
+    "total": 1232,
+    "contentHash": "be21bf8281b708f895b696fb36c7d1c340bbb9b0be0b0fd3414ffcb586500c7c",
+    "added": [],
+    "changed": [
+      {
+        "id": "audio-adpsm-equipment",
+        "name": "Axient Digital PSM",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Shureのデジタル・インイヤーモニター（イヤモニ）システム。ラックの送信機から、演者が身に付ける受信機へモニターの音を無線で送る。",
+        "previousName": "Axient Digital PSM",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-anx4-receiver",
+        "name": "ANX4",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Shureのワイヤレスマイク用受信機。1Uの本体1台で、Axient Digitalなら最大16ch、ULX-Dなら最大24chを受けられる。",
+        "previousName": "ANX4",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-dante-connect",
+        "name": "Dante Connect",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Audinateの、現地のDante機器とクラウド上の音声制作をつなぐ仕組み。会場の音をクラウドへ送り、離れた場所でミックスや配信の制作をする。",
+        "previousName": "Dante Connect",
+        "fields": [
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-dante-director",
+        "name": "Dante Director",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Audinateのクラウド型のDante管理サービス。ブラウザから、離れた場所のDante機器をまとめて見守り、設定できる。",
+        "previousName": "Dante Director",
+        "fields": [
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-dm-editor",
+        "name": "DM Editor",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "YamahaのDM7・DM5シリーズ用の設定ソフト（Windows・Mac）。パソコンで卓の設定を事前に作ったり、つないだ卓を操作したりする。",
+        "previousName": "DM Editor",
+        "fields": [
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "aliases",
+          "definition",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs",
+          "sources"
+        ]
+      },
+      {
+        "id": "audio-dm5-series",
+        "name": "DM5シリーズ",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Yamahaのデジタルミキサー（2026年9月発表）。DM5とDM5 Compactの2機種で、DM7より一回り小さい規模のライブ、イベント、設備に使う。",
+        "previousName": "DM5シリーズ",
+        "fields": [
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "definition",
+          "detail",
+          "examples",
+          "pitfalls",
+          "related",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-dm7-console",
+        "name": "DM7",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Yamahaのデジタルミキサー。大きいDM7と小さいDM7 Compactがあり、Danteで入出力を広げて中〜大規模のライブ、演劇、放送の卓として使う。",
+        "previousName": "DM7",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "version",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-ds100m-engine",
+        "name": "DS100M",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "d&b audiotechnikの音声処理エンジン。d&b Soundscapeの中心となる機器で、音源の位置に合わせて各スピーカーへの音量と遅延を計算する。",
+        "previousName": "DS100M",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-dvs-pro",
+        "name": "Dante Virtual Soundcard PRO",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "パソコンをDante機器にするAudinateのソフトのPRO版。有線LANからDanteの音を受けて、DAWなどで録音・再生できる。",
+        "previousName": "Dante Virtual Soundcard PRO",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-l1-system",
+        "name": "L-Acoustics L1",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "L-Acousticsの大規模公演用ラインソース（吊りスピーカー）システム。遠くを受け持つL1と、最下段で近くまで届かせるL1Dを組み合わせる。",
+        "previousName": "L-Acoustics L1",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-nadia-platform",
+        "name": "NADIA",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Meyer Soundのネットワーク型の音声処理・分配の基盤。ホールの響きを変えるConstellationと、PAの音を空間に配置するSpacemap Goの処理をまとめて受け持つ。",
+        "previousName": "NADIA",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-quantum852",
+        "name": "Quantum852",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "DiGiCoの大型デジタルミキシングコンソール。Quantumシリーズの最上位で、大規模なツアーや大型公演の卓として使う。",
+        "previousName": "Quantum852",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-ruio16flx-d",
+        "name": "RUio16FLX-D",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "YamahaのDante対応I/Oラック（1U）。16chの端子を、2chずつアナログ入力・アナログ出力・AES/EBU出力のどれにするか選べる。",
+        "previousName": "RUio16FLX-D",
+        "fields": [
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "definition",
+          "detail",
+          "examples",
+          "pitfalls",
+          "related",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-smaart-suite",
+        "name": "Smaart Suite",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Rational Acousticsの音響測定ソフト。マイクとオーディオインターフェースで、スピーカーや客席の周波数特性、位相、響き、音圧を測る。",
+        "previousName": "Smaart Suite",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs",
+          "version"
+        ]
+      },
+      {
+        "id": "audio-spectera-equipment",
+        "name": "Spectera",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Sennheiserの双方向デジタルワイヤレスシステム。1台のベースステーションと広帯域の電波で、ワイヤレスマイクとイヤモニを同時に扱う。",
+        "previousName": "Spectera",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs",
+          "version"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Yamaha｜DM7 Specifications",
+        "url": "https://usa.yamaha.com/products/proaudio/mixers/dm7/specs.html"
+      },
+      {
+        "label": "Yamaha｜DM7 Series Overview",
+        "url": "https://usa.yamaha.com/products/proaudio/mixers/dm7/index.html"
+      },
+      {
+        "label": "Yamaha｜DM7 Firmware Downloads",
+        "url": "https://usa.yamaha.com/products/proaudio/mixers/dm7/downloads.html"
+      },
+      {
+        "label": "Shure｜Axient Digital PSM",
+        "url": "https://www.shure.com/en-US/products/in-ear-monitoring/adpsm"
+      },
+      {
+        "label": "Shure｜ADTQ",
+        "url": "https://shure.com/en-US/products/in-ear-monitoring/adpsm/adtq"
+      },
+      {
+        "label": "Shure Japan｜ADXR",
+        "url": "https://www.shure.com/ja-JP/products/in-ear-monitoring/adpsm/adxr"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital PSM 発表（2024-10-23）",
+        "url": "https://www.shure.com/ja-JP/newsroom/shure-digital-wireless-in-ear-monitoring-system-has-arrived-introducing-axt-digital-psm"
+      },
+      {
+        "label": "Shure｜WMAS",
+        "url": "https://www.shure.com/en-US/wmas"
+      },
+      {
+        "label": "Shure｜ANX4",
+        "url": "https://www.shure.com/en-US/products/wireless-systems/anx/anx4?variant=ANX4LC"
+      },
+      {
+        "label": "Shure｜ANX4: More of What You Want, Less of What You Don’t",
+        "url": "https://www.shure.com/en-US/insights/anx4-more-of-what-you-want-less-of-what-you-dont"
+      },
+      {
+        "label": "Shure｜Axient Digital 1.6 Firmware Update",
+        "url": "https://www.shure.com/en-US/insights/axient-digital-the-industry-standard-that-keeps-evolving"
+      },
+      {
+        "label": "Sennheiser｜Spectera",
+        "url": "https://www.sennheiser.com/en-us/product-families/spectera"
+      },
+      {
+        "label": "Sennheiser｜Spectera Base Station Product Specification v1.8",
+        "url": "https://www.sennheiser.com/globalassets/digizuite/49306-en-spectera_basestation_product_specification_v1.8_en.pdf"
+      },
+      {
+        "label": "Sennheiser｜Spectera 国内向けプレスリリース（2024-09-24）",
+        "url": "https://cdn.uc.assets.prezly.com/5659fb17-1977-4019-abc6-c61fa8a5e5c0/-/inline/no/SennheiserSpectera_JA.pdf"
+      },
+      {
+        "label": "DiGiCo｜Quantum852",
+        "url": "https://digico.biz/consoles/quantum852/"
+      },
+      {
+        "label": "DiGiCo｜Quantum 852 Data Sheet",
+        "url": "https://digico.biz/wp-content/uploads/2023/05/DiGiCo-Quantum-852-Data-Sheet-Web.pdf"
+      },
+      {
+        "label": "DiGiCo｜SD & Quantum Software Reference",
+        "url": "https://support.digico.biz/hc/en-gb/article_attachments/25229331250961"
+      },
+      {
+        "label": "d&b audiotechnik｜DS100M",
+        "url": "https://www.dbaudio.com/global/en/products/processing-and-matrix/ds100m/"
+      },
+      {
+        "label": "d&b audiotechnik｜DS100",
+        "url": "https://www.dbaudio.com/global/en/products/processing-and-matrix/ds100/"
+      },
+      {
+        "label": "d&b audiotechnik｜Soundscape Guide Book",
+        "url": "https://www.dbsoundscape.com/assets/products/downloads/ti/dbaudio-guidebook-soundscape-ti-501-en.pdf"
+      },
+      {
+        "label": "L-Acoustics｜L1 System",
+        "url": "https://l-acoustics.com/products/l1-system/"
+      },
+      {
+        "label": "Meyer Sound｜NADIA",
+        "url": "https://meyersound.com/product/nadia/"
+      },
+      {
+        "label": "Audinate｜Dante Virtual Soundcard Datasheet",
+        "url": "https://www.getdante.com/docs/dante-virtual-soundcard-datasheet"
+      },
+      {
+        "label": "Audinate｜Dante Virtual Soundcard",
+        "url": "https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/"
+      },
+      {
+        "label": "Audinate｜Dante Director",
+        "url": "https://www.getdante.com/products/network-management/dante-director/"
+      },
+      {
+        "label": "Dante｜Information for Network Administrators",
+        "url": "https://www.getdante.com/wp-content/uploads/2025/12/Information-for-Network-Admins-v6.pdf"
+      },
+      {
+        "label": "Audinate｜Dante Connect",
+        "url": "https://www.getdante.com/products/network-management/dante-connect/"
+      },
+      {
+        "label": "Rational Acoustics｜Smaart Suite Features",
+        "url": "https://www.rationalacoustics.com/pages/smaart-suite-features"
+      },
+      {
+        "label": "Rational Acoustics｜Smaart v9 Pricing",
+        "url": "https://rationalacoustics.com/pages/smaart-v9-pricing"
+      },
+      {
+        "label": "Rational Acoustics｜Smaart v9 Release Notes / FAQ",
+        "url": "https://rationalacoustics.com/smaart-release-notes"
+      },
+      {
+        "label": "Rational Acoustics｜About Smaart",
+        "url": "https://www.rationalacoustics.com/pages/about-smaart"
+      },
+      {
+        "label": "Yamaha｜DM5 Specifications",
+        "url": "https://usa.yamaha.com/products/proaudio/mixers/dm5/specs.html"
+      },
+      {
+        "label": "Yamaha｜DM5 Overview",
+        "url": "https://usa.yamaha.com/products/proaudio/mixers/dm5/index.html"
+      },
+      {
+        "label": "Yamaha｜DM5 and R Series Utility I/O Announcement",
+        "url": "https://www.yamaha.com/en/news_release/2026/26091001/"
+      },
+      {
+        "label": "Yamaha｜RUio16FLX-D Overview",
+        "url": "https://usa.yamaha.com/products/proaudio/interfaces/ruio16flx-d/index.html"
+      },
+      {
+        "label": "Yamaha｜RUio16FLX-D Specifications",
+        "url": "https://uk.yamaha.com/en/audio/portable-pa/products/mixers/ruio16flx-d/specs.html"
+      },
+      {
+        "label": "Yamaha｜DM Editor V2.0.1 for Mac",
+        "url": "https://usa.yamaha.com/support/updates/dm_editor_mac.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-04",
     "date": "2026-12-26",
     "title": "Allen & Heath SQ-5 を追加",
