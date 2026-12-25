@@ -6861,27 +6861,38 @@
     "english": "ETC Source Four LED Series 3 Lustr X8",
     "aliases": [
       "Lustr X8",
-      "ETC S4 LED Series 3"
+      "ETC S4 LED Series 3",
+      "S4 LED Series 3"
     ],
     "category": "lighting",
     "subcategory": "機材・ソフト",
-    "definition": "ETCの8色LEDエンジンを用いるプロファイル系灯体。Series 3には別の白色向け構成もあるため型式を分ける。",
-    "detail": "ETCの8色LEDエンジンを用いるプロファイル系灯体。Series 3には別の白色向け構成もあるため型式を分ける。Lustr X8は深い赤を含む多色構成で色を作り、対応レンズやアクセサリーと組み合わせて使う。公式にはMultiverseの無線DMX/RDMやNFC設定が掲載されている。色数だけで他灯体より同じ場面を明るくできると決めず、必要なレンズ角、発色、調光、制御モードを確認する。確認日は発売日ではなく参照した日の記録。",
-    "usage": "舞台用LEDプロファイルの発色と制御構成を比較する。",
+    "definition": "ETCの舞台用LEDプロファイル（エリプソイダル）。おなじみのSource Fourの形のまま光源をLEDにしたもので、Lustr X8は8色のLEDでフルカラーを作る版。",
+    "detail": "ひとことで言うと「Source Fourのレンズ筒が使える、色を自由に作れるLEDのプロファイル」。Lustr X8は赤・深い赤・ライム・アンバー・緑・シアン・青・インディゴの8色で、肌の色や深い赤まで出しやすい。同じSeries 3には白の色温度を変えるDaylight HDRもある。新しいXDLTレンズ筒のほか、手持ちのレンズ筒も使える。無線DMX/RDM（City TheatricalのMultiverse）を内蔵し、電源を入れなくてもスマホのNFCで設定できる。",
+    "usage": "劇場の前明かりやエリア、色を使う明かりのプロファイルとして使う。",
     "examples": [
-      "舞台用LEDプロファイルの発色と制御構成を比較する。"
+      "初めてつなぐとき：電源はpowerCON TRUE1 TOPで、最大4台まで送り（Power Thru）できる。制御は5ピンDMXか、内蔵のMultiverse無線。",
+      "色を決めるとき：8色を混ぜて作る。3200K〜5600Kあたりの白でも演色性（CRI）は90台が出る。",
+      "照射角を決めるとき：レンズ筒を替えて5°〜90°。XDLTレンズ筒（5°〜70°）はXDLT用のシャッター付き鏡筒が要る。従来のEDLTや標準のレンズ筒は従来の鏡筒を使う。",
+      "仕込み前に設定したいとき：電源を入れずに、Set LightアプリでNFCから設定を書き込む。",
+      "静かな芝居で使うとき：ファンを制御でき、平均34dBA（1m）。",
+      "更新やバックアップのとき：USBポートからソフト更新と設定の保存ができる。"
     ],
     "pitfalls": [
-      "Series 2やDaylight HDRと同じ光源構成だと扱わない。"
+      "同じSeries 3でもLustr X8（フルカラー）とDaylight HDR（白の調整向け）は別物。明るさもDaylight HDRの方が上（最大約14,200lm対10,900lm）。",
+      "Series 2（Lustr+など）とは光源の色構成が違い、深い赤の追加や無線DMXの内蔵はSeries 3から。",
+      "レンズ筒によって使う鏡筒（シャッター部）が違う。XDLTとEDLT・標準を混同しない。",
+      "1台約300Wで、昔のハロゲン（575W）より少ないが、回路の容量は台数分で確かめる。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「ソースフォーLED」「S4 LED シリーズ3」などと呼ぶ。",
+    "us": "ETC Source Four LED Series 3 / Lustr X8。",
+    "uk": "ETC Source Four LED Series 3 / Lustr X8。",
+    "note": "数値は2021年3月版の仕様書（Rev A）による。仕様書内で重さが2通り（鏡筒付き8.87kg / 8.71kg）書かれている。",
     "related": [
       "プロファイルスポット",
       "分光分布",
-      "LEDエンジン"
+      "LEDエンジン",
+      "RDM",
+      "powerCON"
     ],
     "regions": [
       "JP",
@@ -6893,19 +6904,43 @@
       {
         "label": "ETC｜Source Four LED Series 3 Features",
         "url": "https://www.etcconnect.com/Products/Lighting-Fixtures/Source-Four-LED-Series-3/Features.aspx"
+      },
+      {
+        "label": "ETC｜Source Four LED Series 3 Spec Sheet（Rev A 2021-03、販売店掲載のETC資料）",
+        "url": "https://goknight.com/content/documentation/S4LEDS3LS%20Spec%20Sheet.pdf"
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "ETC",
     "specs": [
       {
         "label": "光源",
-        "value": "Lustr X8：8色LED"
+        "value": "Lustr X8：8色LED（赤・深赤・ライム・アンバー・緑・シアン・青・インディゴ）"
       },
       {
-        "label": "通信",
-        "value": "Multiverse無線DMX/RDM、NFC設定"
+        "label": "明るさ",
+        "value": "最大10,889lm（Lustr X8）"
+      },
+      {
+        "label": "演色性",
+        "value": "Ra 93（3200K）/ 94（4500K）/ 98（5600K）、色温度1900〜10450K"
+      },
+      {
+        "label": "照射角",
+        "value": "レンズ筒交換で5°〜90°、ズーム15°〜30° / 25°〜50°"
+      },
+      {
+        "label": "制御",
+        "value": "DMX512（5ピン）、RDM、Multiverse無線、NFC"
+      },
+      {
+        "label": "電源",
+        "value": "100〜240V、約307W（120V）、powerCON TRUE1 TOP（送り最大4台）"
+      },
+      {
+        "label": "重さ・騒音",
+        "value": "鏡筒付き約8.7〜8.9kg、平均34dBA（1m）"
       }
     ],
     "genre": "照明器具"
@@ -6916,26 +6951,37 @@
     "reading": "はるしおんごーるど",
     "english": "High End Systems Halcyon Gold",
     "aliases": [
-      "HES Halcyon Gold"
+      "HES Halcyon Gold",
+      "Halcyon"
     ],
     "category": "lighting",
     "subcategory": "機材・ソフト",
-    "definition": "ETCのHigh End Systemsブランドのフレーミング型ムービング。Halcyonシリーズの一機種として公式資料を確認できる。",
-    "detail": "ETCのHigh End Systemsブランドのフレーミング型ムービング。Halcyonシリーズの一機種として公式資料を確認できる。シリーズは色混合、フレーミング、ゴボ、Trifusion、アニメーションなどの機能を持つ。機種間で光量や大きさ、光源の構成が違うため、Goldという型式まで指定する。既設機器を再利用する場合もファームウェアやDMXモードを記録し、一般的なムービング機能とこのシリーズ固有の機能名を区別して理解する。",
-    "usage": "舞台用ムービングの光学効果とフレーミングを検討する。",
+    "definition": "ETCのHigh End SystemsブランドのLEDムービングライト。4枚羽のフレーミング（シャッター）を持つプロファイル型で、Halcyonシリーズの中位機。",
+    "detail": "ひとことで言うと「劇場向けに、シャッターで形を切れるLEDムービング」。430WのLEDで、明るさ重視のUltra-Bright（最大31,000lm）と、演色性重視のHigh Fidelity（Ra 93）の2版がある。CMYとCTO、カラーホイール、回転・固定のゴボ、アニメーション、2種類のプリズムを持ち、フロストは1つのチャンネルで薄い〜濃いまで連続で変わるTrifusion。ズームは6°〜57°。",
+    "usage": "劇場、オペラ、レンタル公演で、エリアを形に切って当てるムービングとして使う。",
     "examples": [
-      "舞台用ムービングの光学効果とフレーミングを検討する。"
+      "初めてつなぐとき：5ピンDMXか、EthernetでArt-Net／sACNを入れる。Ethernetの送りや、Ethernetから DMXへの変換も内蔵している。",
+      "版を選ぶとき：ショーやコンサートで明るさが欲しいならUltra-Bright、芝居や映像収録で肌の色を大事にするならHigh Fidelity。",
+      "舞台の形に合わせて切るとき：4枚の羽をそれぞれ動かし、シャッター部全体を180°回せる。",
+      "ソフトな光にしたいとき：Trifusionで、くっきりした投影から濃いウォッシュまで1つのチャンネルで変える。",
+      "静かな場面のとき：ファンをStudioモードなどに切り替える。"
     ],
     "pitfalls": [
-      "シリーズ全体の紹介を全機種で同じ数値性能と読み替えない。"
+      "同じHalcyonでもGold、Titanium、Platinum、Silentで明るさや大きさが違う。数値はGoldの資料で確かめる。",
+      "Ultra-Brightは演色性が低め（Ra 71）。肌の色が大事な場面ではHigh Fidelityを選ぶ。",
+      "消費電力は684W（標準）、起動時の突入電流は230Vで87Aと大きい。同じ回路に一度に何台入れるかに注意する。",
+      "本体は約28kgで、屋外向けの防水ではない（IP20）。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「ハルシオン」と呼ばれる。メーカー名は「ETC」または「HES（ハイエンドシステムズ）」と書く。",
+    "us": "High End Systems Halcyon Gold。",
+    "uk": "High End Systems Halcyon Gold。",
+    "note": "数値は2022年11月版のデータシート（Rev A）による。騒音の数値はデータシートに記載がない。",
     "related": [
       "フレーミングシャッター",
-      "ムービングライト"
+      "ムービングライト",
+      "ゴボ",
+      "Art-Net",
+      "sACN"
     ],
     "regions": [
       "JP",
@@ -6947,19 +6993,43 @@
       {
         "label": "ETC｜Halcyon Features",
         "url": "https://www.etcconnect.com/Products/Automated-Lighting/Halcyon/Features.aspx"
+      },
+      {
+        "label": "ETC / High End Systems｜Halcyon Gold Datasheet（Rev A 2022-11、販売店掲載のETC資料）",
+        "url": "https://goknight.com/content/documentation/84185-HalcyonGoldDatasheet%20(1).pdf"
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "ETC / High End Systems",
     "specs": [
       {
-        "label": "系列",
-        "value": "Halcyon / Gold"
+        "label": "光源",
+        "value": "430W LED、Ultra-Bright 最大31,000lm（6500K）/ High Fidelity 最大19,000lm（6000K）"
       },
       {
-        "label": "光学",
-        "value": "フレーミング、Trifusion"
+        "label": "演色性",
+        "value": "Ultra-Bright Ra 71 / High Fidelity Ra 93・TLCI 94"
+      },
+      {
+        "label": "ズーム・アイリス",
+        "value": "6°〜57°、16枚羽アイリス"
+      },
+      {
+        "label": "フレーミング",
+        "value": "4枚羽、シャッター部180°回転"
+      },
+      {
+        "label": "色・効果",
+        "value": "CMY＋CTO（3000Kまで）、カラーホイール7色、回転ゴボ7＋固定ゴボ8、アニメーション、プリズム2、Trifusionフロスト"
+      },
+      {
+        "label": "制御",
+        "value": "DMX（5ピン）、Art-Net、sACN、RDM、Ethernet送り、標準57ch"
+      },
+      {
+        "label": "電源・大きさ",
+        "value": "684W（標準）、670×424×294mm、28.1kg、IP20"
       }
     ],
     "genre": "照明器具"
@@ -7137,23 +7207,33 @@
     ],
     "category": "lighting",
     "subcategory": "機材・ソフト",
-    "definition": "ChamSysのStadiumシリーズ照明卓。公式製品ページには外部処理器なしの400ユニバース対応などが記載される。",
-    "detail": "ChamSysのStadiumシリーズ照明卓。公式製品ページには外部処理器なしの400ユニバース対応などが記載される。モーター式フェーダー、エンコーダー再生部、内蔵視覚化などを備える。論理的なユニバース容量と本体の物理DMXポート数は別で、大規模な出力にはネットワークやノードを含む設計が必要になる。MQ500やMQ500Mと名前が似ているため、型式のプラス記号まで明記し、ハードと対応ソフトを組にして確認する。",
-    "usage": "多数の灯体を扱う公演の卓と出力系統を検討する。",
+    "definition": "ChamSysの大型照明卓（Stadiumシリーズ）。外付けの処理装置なしで、本体だけで400ユニバースを出力できる。",
+    "detail": "ひとことで言うと「本体だけで大規模な照明を回せる、MagicQの最上位クラスの卓」。15インチのタッチ画面2枚、モーター付きのプレイバックフェーダー15本、プレイバックエンコーダー15個を持つ。M+はMQ500Mに外部モニター端子2つ、Wi-Fi、4ポートのギガビットスイッチを足した版。3Dビジュアライザー（MagicVis）を内蔵し、タイムコード・MIDI・音声入力にも対応する。ショーファイルは他のMagicQ卓と共通。",
+    "usage": "大規模なコンサート、フェス、劇場で、多数の灯体を1台の卓で操作する。",
     "examples": [
-      "多数の灯体を扱う公演の卓と出力系統を検討する。"
+      "初めてつなぐとき：本体のDMX端子は4つだけ。それ以上はEthernetからsACN／Art-Net／Pathportでノードへ送る。",
+      "画面を増やしたいとき：外部モニターを2台、ネットワーク経由のタッチモニターを最大4台まで足せる（Stadium Wingを足すとさらに1画面）。",
+      "客席で調整したいとき：内蔵Wi-FiでRemote Focusアプリを使う。",
+      "音楽に合わせるとき：LTCタイムコード、MIDI、音声入力（7バンド分析）で操作のきっかけを取る。",
+      "仕込み前に確認したいとき：内蔵のMagicVisで灯体の動きやゴボを3Dで見る。",
+      "停電に備えるとき：内蔵のUPS（12V鉛電池）がある。"
     ],
     "pitfalls": [
-      "400ユニバースを400本の物理DMX端子の意味と取らない。"
+      "400ユニバースは「ネットワークで出せる量」。物理のDMX端子が400あるわけではなく、ノードやスイッチの設計が要る。",
+      "MQ500、MQ500M、MQ500M+は名前が似ている。M+はモニター端子・Wi-Fi・内蔵スイッチが追加された版。",
+      "本体だけで32kg、ケース込みで55kg。",
+      "ショーファイルは共通でも、卓によって画面やフェーダーの数が違うので、配置は確認し直す。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「マジックQ」「MQ500M+（プラス）」と呼ぶ。",
+    "us": "ChamSys MagicQ MQ500M+。",
+    "uk": "ChamSys MagicQ MQ500M+。",
+    "note": "画面の解像度はページ内でHDとフルHDの両方の表記がある。ソフトの版は製品ページに記載がない。",
     "related": [
       "照明卓",
       "ユニバース",
-      "DMXノード"
+      "DMXノード",
+      "sACN",
+      "Art-Net"
     ],
     "regions": [
       "JP",
@@ -7168,20 +7248,36 @@
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "ChamSys",
     "specs": [
       {
-        "label": "容量",
-        "value": "400ユニバース、外部処理器不要"
-      },
-      {
-        "label": "物理DMX",
-        "value": "4ポート"
+        "label": "出力",
+        "value": "400ユニバース（外部処理装置なし）、sACN / Art-Net / Pathport、本体DMX 4"
       },
       {
         "label": "再生部",
-        "value": "15モーターフェーダー、15エンコーダー再生部"
+        "value": "モーターフェーダー15、プレイバックエンコーダー15、キー12（計42プレイバック）"
+      },
+      {
+        "label": "画面",
+        "value": "15インチタッチ2、外部モニター（DisplayPort++）2、ネットワークのタッチモニター最大4"
+      },
+      {
+        "label": "ネットワーク",
+        "value": "ギガビット4ポート（内蔵スイッチ）、Wi-Fi"
+      },
+      {
+        "label": "入出力",
+        "value": "LTC入出力、MIDI入出力、音声入出力、リモート入力"
+      },
+      {
+        "label": "電源",
+        "value": "powerCON TRUE1、110〜240V、最大456W、内蔵UPS"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "860×585mm、高さ90〜175mm、32kg（ケース込み55kg）"
       }
     ],
     "genre": "照明卓・制御"
@@ -7250,27 +7346,37 @@
     "reading": "あいふぉるてえるてぃーえっくすだぶりゅーびー",
     "english": "Robe iFORTE LTX WB",
     "aliases": [
-      "Robe iFORTE LTX WB"
+      "Robe iFORTE LTX WB",
+      "iFORTE LTX"
     ],
     "category": "lighting",
     "subcategory": "機材・ソフト",
-    "definition": "RobeのIP65対応ムービングライト。確認時の旧iFORTE LTXページはLTX WBの公式ページへ転送される。",
-    "detail": "RobeのIP65対応ムービングライト。確認時の旧iFORTE LTXページはLTX WBの公式ページへ転送される。公式には交換可能なTE光源、遠距離向けの光学、フレーミングや効果に関係する機能などが掲載される。旧表記と現行の正式名称を混在させず、注文やパッチでは実機の型式、光源、DMXモードを確認する。IP65という表記だけで設置や保守条件を決めず、具体的な機種の説明書と使用条件を照合する。",
-    "usage": "大きな会場で遠距離の照射に必要な器種を調べる。",
+    "definition": "Robeの屋外でも使える（IP65）大型LEDムービングライト。遠くまで届く細いビームから広いスポットまで1台でこなすハイブリッド型。",
+    "detail": "ひとことで言うと「スタジアムの遠い距離でも届く、雨に強い大型ムービング」。1,000WのLEDエンジン（XPは約55,000lm、高演色のHCFは約37,000lm）を積み、エンジンは数分で交換できる。ズームは3.5°〜52°で、ロングスロー用の構成では0.7°〜2°まで細くなる。4枚羽のフレーミング（Plano4）、CMYとCTO、ゴボ、プリズム、アイリスを持つ。WBはRoboSpot用のカメラ（camFIT）を後から付けられるよう配線済み。",
+    "usage": "スタジアム、アリーナ、野外フェスで、遠距離のスポットやフォローの灯体として使う。",
     "examples": [
-      "大きな会場で遠距離の照射に必要な器種を調べる。"
+      "初めてつなぐとき：DMX／RDM、Art-Net、sACN、MA-Netのほか、無線のCRMXにも対応する。",
+      "エンジンを選ぶとき：明るさ重視ならXP（CRI 70、フィルターで80・90）、肌の色を大事にするならHCF（CRI 96）。",
+      "とても遠くへ当てたいとき：ロングスロー構成で0.7°〜2°の細いビームにする。",
+      "フォロースポットにしたいとき：camFITキットでカメラを付け、RoboSpotから操作する。最初からカメラ付きの版はLTX FS。",
+      "ソフトにしたいとき：マグネット式のフロスト（MagFrost）を付け替える（標準は1°と5°）。"
     ],
     "pitfalls": [
-      "LTXという略称から別型式の光量や仕様をそのまま転記しない。"
+      "LTX WBとLTX FSは別の型。FSはRoboSpotのカメラが最初から付いた版。",
+      "iFORTE（LTXなし）とは明るさや大きさが違う。LTXの数値をそのまま転記しない。",
+      "本体49kg、最大1,250W。吊り荷重と電源容量を見込む。",
+      "IP65は防水の等級。屋外での設置や保守の条件は取扱説明書で確かめる。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「アイフォルテ LTX」と呼ばれる。",
+    "us": "Robe iFORTE LTX WB。",
+    "uk": "Robe iFORTE LTX WB。",
+    "note": "数値はRobeのiFORTE LTXリーフレットによる。製品ページの技術仕様欄は値が表示されず確認できなかった。",
     "related": [
       "LEDエンジン",
       "投射距離",
-      "ムービングライト"
+      "ムービングライト",
+      "Robe RoboSpot",
+      "フレーミングシャッター"
     ],
     "regions": [
       "JP",
@@ -7282,19 +7388,39 @@
       {
         "label": "Robe｜iFORTE LTX WB",
         "url": "https://www.robe.cz/iforte-ltx-wb"
+      },
+      {
+        "label": "Robe｜iFORTE LTX leaflet",
+        "url": "https://www.robe.cz/res/downloads/catalogues/ROBE_iFORTE_LTX_leaflet_online_version.pdf"
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Robe lighting",
     "specs": [
       {
-        "label": "保護等級",
-        "value": "IP65"
+        "label": "光源",
+        "value": "1,000W LEDエンジン（交換式）、XP 約55,000lm / HCF 約37,000lm"
       },
       {
-        "label": "発光部",
-        "value": "TE交換式LEDエンジン"
+        "label": "演色性",
+        "value": "XP CRI 70（フィルターで80・90）、HCF CRI 96・TLCI 97"
+      },
+      {
+        "label": "ズーム",
+        "value": "3.5°〜52°（アイリス併用2°〜）、ロングスロー0.7°〜2°"
+      },
+      {
+        "label": "効果",
+        "value": "Plano4フレーミング、CMY・CTO、カラーホイール2、回転ゴボ、プリズム2、アニメーション2、アイリス"
+      },
+      {
+        "label": "制御",
+        "value": "DMX512、RDM、Art-Net、sACN、MA-Net、CRMX無線、Ethernet送り"
+      },
+      {
+        "label": "電源・大きさ",
+        "value": "最大1,250W、100〜240V、IP65、904×480×335mm、49kg"
       }
     ],
     "genre": "照明器具"
@@ -7305,26 +7431,36 @@
     "reading": "ろーぶろぼすぽっと",
     "english": "Robe RoboSpot followspot system",
     "aliases": [
-      "RoboSpot"
+      "RoboSpot",
+      "RoboSpot BaseStation"
     ],
     "category": "lighting",
     "subcategory": "機材・ソフト",
-    "definition": "対応するムービングなどを離れた場所から追尾操作するRobeのシステム。カメラ画像と操作部を組み合わせて使う。",
-    "detail": "対応するムービングなどを離れた場所から追尾操作するRobeのシステム。カメラ画像と操作部を組み合わせて使う。一人の操作で複数灯体を扱うMulti Device Controlの公式紹介もある。灯体の位置、操作できる属性、照明卓との分担はシステム構成によって決める必要がある。一般の自動追跡と同じものだと考えず、操作方式、対応灯体、制御の所有関係、映像と動きの遅延を本番条件で確認して運用する。",
-    "usage": "高所にある灯体の追尾操作を別の操作位置へ集約する。",
+    "definition": "Robeの遠隔フォロースポットシステム。灯体に付けたカメラの映像を見ながら、離れた場所の操作台でムービングライトを動かして演者を追う。",
+    "detail": "ひとことで言うと「ピンスポットの操作員を、高い所から床の操作台へ下ろすための仕組み」。操作台BaseStationには15.6インチのタッチ画面とハンドルがあり、カメラの映像（演者を真正面から見た画）を見ながらパン・チルトを手で操作し、2本のフェーダーで調光やアイリス（フォーカス、ズームなどに割り当ても可）を動かす。カメラは灯体に付く（FS型）か、別置きのMotionCameraを使う。Multi Device Controlで1人が最大12台を同時に動かせる。",
+    "usage": "スタジアム、アリーナ、劇場、テレビで、フォロースポットを床の操作位置から扱う。",
     "examples": [
-      "高所にある灯体の追尾操作を別の操作位置へ集約する。"
+      "灯体を選ぶとき：カメラ付きのFS型（BMFL FollowSpot、FORTE FS、iFORTE LTX FS、T1 Profile FSなど）ならそのまま使える。それ以外の対応灯体は、MotionCameraかFS型と組み合わせる。",
+      "つなぐとき：DMX／RDM（XLR）かEthernetでつなぐ。カメラの映像はEthernetで送る。",
+      "1人で何台も動かしたいとき：Multi Device Controlで最大12台を同時に、同じ演者に追わせる。",
+      "操作をしやすくするとき：プリセットボタン10個やジョグで、よく使う設定をすぐ呼び出す。",
+      "照明卓と分担するとき：RoboSpotが受け持つ属性（位置、調光など）と、卓に残す属性を事前に決める。"
     ],
     "pitfalls": [
-      "RoboSpotと演者の位置を自動検出する方式を同義としない。"
+      "演者を自動で追いかける仕組みではない。人がカメラ映像を見て操作する。",
+      "どの灯体でも使えるわけではない。対応灯体の一覧で確かめる。",
+      "カメラの映像には遅れがある（メーカーは「最小限」とするが数値は非公表）。速い動きは本番の条件で試す。",
+      "照明卓とRoboSpotのどちらが優先されるかを決めておかないと、操作がぶつかる。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「ロボスポット」と呼ばれる。",
+    "us": "Robe RoboSpot。",
+    "uk": "Robe RoboSpot。",
+    "note": "構成機器と接続はRobeのRoboSpotリーフレットによる。映像の遅延の数値は公式資料に記載がない。",
     "related": [
       "フォロースポット",
-      "出力優先順位"
+      "出力優先順位",
+      "ピンスポット",
+      "ムービングライト"
     ],
     "regions": [
       "JP",
@@ -7336,19 +7472,43 @@
       {
         "label": "Robe｜RoboSpot",
         "url": "https://www.robe.cz/robospot"
+      },
+      {
+        "label": "Robe｜RoboSpot leaflet",
+        "url": "https://www.robe.cz/res/downloads/catalogues/ROBE_RoboSpot_leaflet_online_version.pdf"
+      },
+      {
+        "label": "Robe｜RoboSpot User Manual",
+        "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_RoboSpot.pdf"
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Robe lighting",
     "specs": [
       {
-        "label": "方式",
-        "value": "遠隔フォロースポット操作"
+        "label": "構成",
+        "value": "操作台BaseStation、カメラ（FS型灯体内蔵 / MotionCamera / iMotionCamera）"
       },
       {
-        "label": "MDC",
-        "value": "公式紹介：最大12灯体同時制御"
+        "label": "操作台",
+        "value": "15.6インチHDタッチ画面、ハンドル、フェーダー2、ジョグ4、プリセット10"
+      },
+      {
+        "label": "同時操作",
+        "value": "Multi Device Controlで最大12台"
+      },
+      {
+        "label": "接続",
+        "value": "DMX／RDM（3・5ピンXLR）、Ethernet（映像・RDMnet）"
+      },
+      {
+        "label": "カメラ",
+        "value": "フルHD、MotionCameraは最低照度0.3lx"
+      },
+      {
+        "label": "電源",
+        "value": "BaseStation 100〜240V・15W（powerCON TRUE1）"
       }
     ],
     "genre": "照明卓・制御"
@@ -7359,27 +7519,39 @@
     "reading": "えあとんりばーれぷろふぁいる",
     "english": "Ayrton Rivale Profile",
     "aliases": [
-      "Rivale Profile"
+      "Rivale Profile",
+      "Rivale Profile S",
+      "Rivale Profile TC"
     ],
     "category": "lighting",
     "subcategory": "機材・ソフト",
-    "definition": "AyrtonのUltimateシリーズに属するプロファイル型ムービング。連続パン／チルトやフレーミングなどを備える。",
-    "detail": "AyrtonのUltimateシリーズに属するプロファイル型ムービング。連続パン／チルトやフレーミングなどを備える。公式仕様は430Wの白色LEDモジュール、4〜52度のズーム、CMYと可変CTO、CRI調整などを示す。機能数だけで選ばず、必要な光学範囲、カメラへの発色、動き、騒音、制御モードを比較する。白色光源をフィルターで変える方式なので、多色LEDを加法混色する灯体と制御や光量の関係を区別して理解する。",
-    "usage": "狭いビームと広いフレーミングを一つの灯体で使う案を検討する。",
+    "definition": "Ayrtonの屋外でも使える（IP65）LEDプロファイル型ムービング。フレーミングとズームを持ち、パン・チルトがどちらにも止まらずに回り続けられる。",
+    "detail": "ひとことで言うと「狭いビームから広いフレーミングまで1台でこなす、雨に強いプロファイル」。430WのLEDモジュールで、明るさ重視のS（エンジン35,000lm、演色性を70〜86で可変）と、高演色のTC（エンジン24,000lm、CRI 95超）の2版がある。ズームは4°〜52°（13倍）。4枚羽のフレーミング、CMY、CTO・CTPの可変補正、7色のカラーホイール、回転・固定のゴボ、2つのプリズムを持つ。",
+    "usage": "コンサート、野外イベント、テレビで、スポットとビームを兼ねるムービングとして使う。",
     "examples": [
-      "狭いビームと広いフレーミングを一つの灯体で使う案を検討する。"
+      "初めてつなぐとき：DMX512、RDM、Art-Net、sACNのほか、LumenRadioのCRMX無線を内蔵している。DMXモードは42chと65chの2つ。",
+      "版を選ぶとき：コンサートで明るさが欲しいならS、テレビや芝居で肌の色を大事にするならTC。",
+      "演色性を変えたいとき：Sは演色性を70〜86の間で変えられる（明るさとの引き換え）。",
+      "回り続ける動きを使うとき：パン・チルトを止まらずに回す演出ができる。",
+      "雨の野外で使うとき：IP65で、動作温度は−20〜45℃。"
     ],
     "pitfalls": [
-      "可変CRIとCMYの値を同じ発色補正機能として扱わない。"
+      "白色LEDに色フィルターをかける方式。多色LEDを混ぜて作る灯体とは、色を濃くしたときの明るさの落ち方が違う。",
+      "可変CRIとCMYは別の機能。可変CRIは白の質を変えるもの。",
+      "SとTCで明るさが大きく違う。型番の末尾まで確かめる。",
+      "本体30.8kg、最大700W。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「エアトン リヴァーレ」と呼ばれる。",
+    "us": "Ayrton Rivale Profile。",
+    "uk": "Ayrton Rivale Profile。",
+    "note": "固定ゴボの数は仕様表（9＋オープン）と本文（8）が食い違う。騒音の数値は公式ページに記載がない。",
     "related": [
       "連続パン／チルト",
       "可変CRI",
-      "CMY減法混色"
+      "CMY減法混色",
+      "フレーミングシャッター",
+      "Art-Net",
+      "sACN"
     ],
     "regions": [
       "JP",
@@ -7394,20 +7566,36 @@
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Ayrton",
     "specs": [
       {
         "label": "光源",
-        "value": "430W白色LEDモジュール"
+        "value": "430W LED、S エンジン35,000lm（6500K）/ TC 24,000lm（6000K）"
       },
       {
-        "label": "ズーム",
-        "value": "4°〜52°"
+        "label": "演色性",
+        "value": "S CRI 70〜86可変 / TC CRI 95超"
+      },
+      {
+        "label": "ズーム・アイリス",
+        "value": "4°〜52°（13倍）、前玉160mm、アイリス"
+      },
+      {
+        "label": "効果",
+        "value": "4枚羽フレーミング（±90°回転）、CMY、可変CTO・CTP、カラーホイール7色、回転ゴボ7、固定ゴボ、アニメーション、プリズム2、フロスト2"
       },
       {
         "label": "動作",
-        "value": "連続パン／チルト"
+        "value": "パン・チルト連続回転"
+      },
+      {
+        "label": "制御",
+        "value": "DMX512、RDM、Art-Net、sACN、CRMX無線、42ch / 65chモード"
+      },
+      {
+        "label": "電源・大きさ",
+        "value": "最大700W、100〜240V、IP65、360×676×316mm、30.8kg"
       }
     ],
     "genre": "照明器具"
@@ -7576,27 +7764,39 @@
     "reading": "えーてむよんえむいーこんすてれーしょんよんけーぷらす",
     "english": "ATEM 4 M/E Constellation 4K Plus",
     "aliases": [
-      "ATEM Constellation 4K Plus"
+      "ATEM Constellation 4K Plus",
+      "ATEM 4 M/E 4K Plus"
     ],
     "category": "video",
     "subcategory": "機材・ソフト",
-    "definition": "Blackmagic DesignのUHD映像スイッチャー。公式ページに80系統の12G-SDI入力などが示されるPlus型式。",
-    "detail": "Blackmagic DesignのUHD映像スイッチャー。公式ページに80系統の12G-SDI入力などが示されるPlus型式。同名シリーズにはHD、4K、8Kや規模の違う機種があるため、4M/E、4K、Plusまでを区別する。入力の規格変換、専用出力、キーやSuperSourceなどの処理資源を公演の要件と照合する。入力数が多いことと、全入力を独立した合成画面で同時に扱えることは別なので、M/Eとキーの構成も合わせて確認する。",
-    "usage": "多数カメラと資料映像を会場・配信へ分配する構成を検討する。",
+    "definition": "Blackmagic Designの大型ライブ映像スイッチャー。4段のM/Eで、80系統の12G-SDI入力を持つ、ATEM Constellation 4Kシリーズの最大機。",
+    "detail": "ひとことで言うと「たくさんのカメラや素材を、4つの画面づくりに同時に使える4Kスイッチャー」。全80入力にフォーマット変換とフレームレート変換が付き、方式の違う信号をそのまま入れられる。M/Eは4段、キーヤーは各段4つ（計16）、SuperSource 2つ、マルチビュー出力4つ。Fairlightの音声ミキサーを内蔵し、MADI入出力も持つ。同じ4 M/E 4KのPlusなし版は入力40・出力24で、Plusはその倍の構成。",
+    "usage": "大規模な中継、イベント、配信で、多数のカメラと素材を切り替え・合成する。",
     "examples": [
-      "多数カメラと資料映像を会場・配信へ分配する構成を検討する。"
+      "初めてつなぐとき：カメラや素材を12G-SDIで入れる。方式が混ざっていても各入力の変換で揃えられる。同期はTri-Syncかブラックバースト。",
+      "会場と配信で別の画を出したいとき：M/Eを分けて、会場スクリーン用と配信用の画を同時に作る。",
+      "確認用の画面を作るとき：マルチビュー4系統（1画面最大16分割）を使う。",
+      "音声も扱うとき：内蔵のFairlightミキサーを使い、MADI（入力2・出力4、各64ch）で音響卓とやり取りする。",
+      "操作するとき：無料のATEM Software Controlか、別売のハードウェアパネルで操作する。本体前面には緊急用の切り替えボタンがある。"
     ],
     "pitfalls": [
-      "Plusなしの4Kモデルの仕様をこの機種へ転記しない。"
+      "Plusなしの4 M/E 4Kとは入出力の数が倍違う。型番の「Plus」まで確かめる。",
+      "出力は合計52系統で、そのうちAUX出力が48。",
+      "DVE（画面の縮小・移動）の数は、技術仕様では4、製品紹介では12と書かれていて食い違う。必要数は実機で確かめる。",
+      "音声ミキサーのチャンネル数も、技術仕様（298）と説明文（156）で食い違う。",
+      "入力が多いことと、すべてを同時に合成できることは別。M/Eとキーヤーの数で決まる。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「ATEM（エーテム）コンステレーション」と呼ばれる。",
+    "us": "Blackmagic Design ATEM 4 M/E Constellation 4K Plus。",
+    "uk": "Blackmagic Design ATEM 4 M/E Constellation 4K Plus。",
+    "note": "公式の技術仕様と製品紹介で、DVE数と音声チャンネル数が食い違うため両方を記した。重さは公式ページに記載がない。",
     "related": [
       "M/E",
       "映像スイッチャー",
-      "アップストリームキーヤー"
+      "アップストリームキーヤー",
+      "SDI",
+      "マルチビュー",
+      "MADI"
     ],
     "regions": [
       "JP",
@@ -7608,23 +7808,43 @@
       {
         "label": "Blackmagic Design｜ATEM Constellation",
         "url": "https://www.blackmagicdesign.com/products/atemconstellation"
+      },
+      {
+        "label": "Blackmagic Design｜ATEM 4 M/E Constellation 4K Plus 技術仕様",
+        "url": "https://www.blackmagicdesign.com/products/atemconstellation/techspecs/W-APS-45"
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Blackmagic Design",
     "specs": [
       {
         "label": "入力",
-        "value": "80系統 12G-SDI（規格変換対応）"
+        "value": "12G-SDI 80系統（全入力にフォーマット・フレームレート変換）"
       },
       {
         "label": "出力",
-        "value": "48系統 12G-SDI"
+        "value": "SDI 52系統（うちAUX 48）、マルチビュー4"
       },
       {
-        "label": "処理段",
-        "value": "4 M/E"
+        "label": "映像処理",
+        "value": "4 M/E、アップストリームキーヤー16、ダウンストリームキーヤー4、SuperSource 2、メディアプレーヤー4"
+      },
+      {
+        "label": "方式",
+        "value": "720p / 1080i / 1080p / 2160p（最大2160p60）"
+      },
+      {
+        "label": "音声",
+        "value": "Fairlightミキサー内蔵、MADI入力2・出力4（各64ch）"
+      },
+      {
+        "label": "大きさ・電源",
+        "value": "4U、最大400W"
+      },
+      {
+        "label": "価格",
+        "value": "米国希望小売価格 14,589ドル"
       }
     ],
     "genre": "映像スイッチャー・処理"
@@ -7639,23 +7859,32 @@
     ],
     "category": "video",
     "subcategory": "機材・ソフト",
-    "definition": "Blackmagic DesignのPCIe映像入出力カード。4系統の双方向12G-SDIとHDMI 2.1などを備える。",
-    "detail": "Blackmagic DesignのPCIe映像入出力カード。4系統の双方向12G-SDIとHDMI 2.1などを備える。専用SDKや対応アプリで収録・送出を行い、PC画面の通常の表示出力とは扱いが違う。最大解像度、同時ストリーム数、色差やビット深度は選んだ構成と形式による。G2と旧世代、Miniなどの名称を区別し、PCのPCIe条件、ドライバー、使用アプリ、必要なコネクターと信号規格を照合する。",
-    "usage": "PCからSDIの送出・入力を複数系統扱う。",
+    "definition": "Blackmagic Designのパソコン用映像入出力カード（PCIe）。12G-SDI 4系統とHDMI 2.1を持ち、パソコンで8Kまでの映像を取り込んだり送り出したりする。",
+    "detail": "ひとことで言うと「パソコンを、SDIの収録機や送出機にするカード」。4つのSDI端子はそれぞれ入力にも出力にもでき、4K DCI 60pまでなら4本の映像を同時に、向きも方式もばらばらに扱える。8K（60pまで）は複数の端子を束ねて使う。HDMI 2.1の入出力も付属のサブカードで持つ。対応アプリ（DaVinci Resolveなど）や無料のSDKを使うもので、パソコンの普通の画面出力とは別物。",
+    "usage": "映像の収録・送出用のパソコンで、SDIやHDMIの入出力を複数系統扱う。",
     "examples": [
-      "PCからSDIの送出・入力を複数系統扱う。"
+      "初めて付けるとき：PCIe Gen 3の8レーン以上のスロットに挿す。2スロット分の場所を取り、パソコンの電源から給電する。",
+      "複数の素材を同時に送り出すとき：SDKで、4K DCI 60pまでの映像を4本同時に扱える。",
+      "8Kを扱うとき：複数のSDIを束ねる（デュアル／クアッドリンク）。8Kは60pまで。",
+      "HDRを扱うとき：HLGとPQに対応する。",
+      "タイミングを合わせるとき：Tri-Syncかブラックバーストの同期入力を使う。"
     ],
     "pitfalls": [
-      "SDI端子数と全ての最大形式を同時に扱える数は同じではない。"
+      "4系統は「端子の数」。8Kを使うときは端子を束ねるので、同時に扱える本数は減る。",
+      "旧型のDeckLink 8K Pro（G2なし）やDeckLink Mini系とは端子や性能が違う。",
+      "パソコンの画面出力（ディスプレイ）としては使えない。対応アプリが必要。",
+      "スロットの空きとパソコンの電源からの給電線を確かめる。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「デックリンク」と呼ばれる。",
+    "us": "Blackmagic Design DeckLink 8K Pro G2。",
+    "uk": "Blackmagic Design DeckLink 8K Pro G2。",
+    "note": "対応OSは確認日の公式仕様による。ドライバー（Desktop Video）の版番号は記載がない。",
     "related": [
       "SDI",
       "ハードウェアデコード",
-      "映像ビット深度"
+      "映像ビット深度",
+      "HDMI",
+      "HDR"
     ],
     "regions": [
       "JP",
@@ -7670,20 +7899,36 @@
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Blackmagic Design",
     "specs": [
       {
-        "label": "接続",
-        "value": "PCIe"
-      },
-      {
         "label": "SDI",
-        "value": "4系統 双方向12G-SDI"
+        "value": "12G-SDI 4系統（各入出力切替）、シングル／デュアル／クアッドリンク"
       },
       {
         "label": "HDMI",
-        "value": "HDMI 2.1"
+        "value": "HDMI 2.1 入力1・出力1（付属サブカード）"
+      },
+      {
+        "label": "方式",
+        "value": "8K（4320p）60pまで、HD・4Kは120pまで、HLG / PQ"
+      },
+      {
+        "label": "同時処理",
+        "value": "4K DCI 60pまでの映像を4本（SDK使用時）"
+      },
+      {
+        "label": "色",
+        "value": "YUV 4:2:2（8・10bit）、RGB 4:4:4（10・12bit）"
+      },
+      {
+        "label": "接続",
+        "value": "PCIe Gen 3 ×8、2スロット占有、30W"
+      },
+      {
+        "label": "対応OS",
+        "value": "macOS 15・26以降、Windows 10（64bit）・11、Linux"
       }
     ],
     "genre": "I/O・インターフェース"
@@ -7694,27 +7939,37 @@
     "reading": "くりすてぃーぐりふぃんよんけーごじゅうあーるじーびー",
     "english": "Christie Griffyn 4K50-RGB",
     "aliases": [
-      "Griffyn 4K50-RGB"
+      "Griffyn 4K50-RGB",
+      "Griffyn"
     ],
     "category": "video",
     "subcategory": "機材・ソフト",
-    "definition": "ChristieのRGBレーザー・3DLP投写機。公式製品ページは50,000ルーメン、ネイティブ4Kの機種として紹介する。",
-    "detail": "ChristieのRGBレーザー・3DLP投写機。公式製品ページは50,000ルーメン、ネイティブ4Kの機種として紹介する。大規模投写で明るさと色域を検討する際の参照になる。標準の4K60Hzと、Mirageなどのオプションによる高フレームレート機能は区別する。実際の投影ではレンズ、距離、スクリーンの性質、モード、ブレンディングなどで結果が変わるため、公称光量だけで設置条件を決めず、機種・レンズ・有効化機能をまとめて確認する。",
-    "usage": "大面積の舞台背景投影に必要な光量とレンズを検討する。",
+    "definition": "Christieの大型レーザープロジェクター。赤・緑・青のレーザーを光源にした3DLP方式で、50,000ルーメンの明るさとネイティブ4Kの解像度を持つ。",
+    "detail": "ひとことで言うと「とても明るく、色の範囲も広い、大型会場向けのRGBレーザープロジェクター」。光源がRGBの純粋なレーザーなので、Rec.2020の最大98%という広い色を出せる。ネイティブ4K（4096×2160）で、標準は24〜60Hz。オプションのMirageで4K 120Hzや3D、Mirage Proで2Kの240〜480Hzに対応する。12G-SDI、HDMI 2.1、DisplayPort、SDVoE、Christie Link（光ファイバー）と入力が多い。",
+    "usage": "大型の舞台背景投影、プロジェクションマッピング、大会場のスクリーンに使う。",
     "examples": [
-      "大面積の舞台背景投影に必要な光量とレンズを検討する。"
+      "初めて組むとき：投影距離と画面の大きさから、ILS4の4K用レンズ（0.38:1の超短焦点から長焦点まで）を選ぶ。",
+      "つなぐとき：4K信号は12G-SDI、HDMI 2.1、DisplayPort 1.4などで入れる。離れた場所からはChristie Link（光）やSDVoEで送る。",
+      "複数台をつなげて大きく映すとき：エッジブレンディングで重なりを目立たなくする。",
+      "静かな会場で使うとき：静音のファンモード（44dBA）を使う。標準は55dBA。",
+      "電源を用意するとき：200〜240Vの単相で、標準2,800W・最大3,800W。"
     ],
     "pitfalls": [
-      "オプション機能を全出荷構成で標準搭載とみなさない。"
+      "4K 120Hzや3Dは標準ではなくオプション（Mirage）が必要。",
+      "公称50,000ルーメンはISOの値で、ANSIでは44,500ルーメン。比べるときは同じ基準で比べる。",
+      "本体だけで約89kg。設置台や吊りの荷重を見込む。",
+      "レーザーのリスクグループは3。設置の条件と法令はメーカーの資料と販売店で確かめる。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「グリフィン」と呼ばれる。",
+    "us": "Christie Griffyn 4K50-RGB。",
+    "uk": "Christie Griffyn 4K50-RGB。",
+    "note": "騒音はページの説明文（約47dBA）と仕様表（44 / 55dBA）が食い違うため、仕様表の値を載せた。",
     "related": [
       "プロジェクター",
       "投写比",
-      "エッジブレンディング"
+      "エッジブレンディング",
+      "プロジェクションマッピング",
+      "ルーメン"
     ],
     "regions": [
       "JP",
@@ -7729,20 +7984,36 @@
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Christie",
     "specs": [
       {
-        "label": "公式光量",
-        "value": "50,000ルーメン"
+        "label": "明るさ",
+        "value": "50,000 ISOルーメン / 44,500 ANSIルーメン"
       },
       {
-        "label": "光源・方式",
-        "value": "RGBレーザー、3DLP"
+        "label": "解像度・方式",
+        "value": "ネイティブ4K（4096×2160）、3DLP（1.38インチ）"
       },
       {
-        "label": "標準",
-        "value": "4K / 60Hz。高レートはオプション条件あり"
+        "label": "光源・色",
+        "value": "RGB純レーザー（25,000時間）、Rec.2020の最大98%"
+      },
+      {
+        "label": "フレームレート",
+        "value": "標準24〜60Hz、Mirageで4K 120Hz・3D、Mirage Proで2K 240〜480Hz"
+      },
+      {
+        "label": "入力",
+        "value": "12G-SDI 4、HDMI 2.1 1、HDMI 2.0 2、DisplayPort 4、SDVoE、Christie Link"
+      },
+      {
+        "label": "電源",
+        "value": "200〜240V、標準2,800W・最大3,800W"
+      },
+      {
+        "label": "大きさ・重さ",
+        "value": "922×635×380mm（レンズ除く）、89.3kg、液冷"
       }
     ],
     "genre": "プロジェクター"
@@ -7757,23 +8028,32 @@
     ],
     "category": "video",
     "subcategory": "機材・ソフト",
-    "definition": "Barco Pulse処理基盤を用いる3チップDLPの大規模会場向け投写機。公式仕様はネイティブ画素と4K UHD処理を分けて記載する。",
-    "detail": "Barco Pulse処理基盤を用いる3チップDLPの大規模会場向け投写機。公式仕様はネイティブ画素と4K UHD処理を分けて記載する。ワープ、スケール、ブレンド、光量維持などの機能を構成に応じて使う。光量にはANSI、中心、ISOなどの表記が並ぶため、同じ測定基準で比較する。ネイティブの2,560×1,600と表示処理の3,840×2,400という仕様を混同せず、レンズと入力形式、機能オプションも含めて導入資料を確認する。",
-    "usage": "既存の投写機と新しい素材の対応条件を照合する。",
+    "definition": "Barcoの大型レーザー蛍光体プロジェクター。3チップDLPで、明るさは25,000 ANSIルーメン、大きな会場やイベントの投影に使う。",
+    "detail": "ひとことで言うと「4K素材を受けて映せる、2万5千ルーメン級の3チップ投写機」。ネイティブの画素は2,560×1,600（WQXGA）で、これに画素をずらして重ねる処理で3,840×2,400（4K UHD）相当を表示する。Barco Pulseの映像処理で、ワープ（ゆがみ補正）とエッジブレンディングを本体だけでできる。入力はHDBaseT／HDMI 2.0、DisplayPort 1.2、12G-SDI 4系統など。",
+    "usage": "イベント、展示、舞台背景で、大きな画面を明るく映す。",
     "examples": [
-      "既存の投写機と新しい素材の対応条件を照合する。"
+      "初めて組むとき：投影距離と画面の大きさから、TLD+レンズ（0.37:1〜11.5:1）を選ぶ。",
+      "つなぐとき：SDIは12G-SDIまでの4系統。遠くからはHDBaseTで送る。",
+      "複数台で大きく映すとき：本体のScenergiXでエッジブレンディング、WARPでゆがみを補正する。",
+      "黒を締めたいとき：DynaBlackで動的コントラストが20,000:1になる。",
+      "電源を用意するとき：200〜240Vなら1,900W（標準）。120Vでも動くが、明るさは最大70%に下がる。"
     ],
     "pitfalls": [
-      "4K対応という語だけでDMDのネイティブ画素数を推測しない。"
+      "「4K対応」でもネイティブの画素は2,560×1,600。4Kネイティブ機と比べるときは区別する。",
+      "明るさはANSI 25,000、センター25,500、ISO 27,000と表記が並ぶ。比べるときは同じ基準で比べる。",
+      "120V電源では明るさが最大70%に制限される。",
+      "本体48kg、騒音49dB(A)。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「UDM（ユーディーエム）」と呼ばれる。",
+    "us": "Barco UDM-4K30。",
+    "uk": "Barco UDM-4K30。",
+    "note": "公式ページでは販売・サポート終了の扱いになっていない（確認日時点）。",
     "related": [
       "プロジェクター",
       "解像度",
-      "レンズシフト"
+      "レンズシフト",
+      "エッジブレンディング",
+      "ルーメン"
     ],
     "regions": [
       "JP",
@@ -7788,20 +8068,36 @@
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Barco",
     "specs": [
       {
-        "label": "ネイティブ画素",
-        "value": "2,560×1,600"
+        "label": "明るさ",
+        "value": "25,000 ANSI / 25,500センター / 27,000 ISOルーメン"
       },
       {
-        "label": "4K UHD処理",
-        "value": "3,840×2,400"
+        "label": "解像度",
+        "value": "ネイティブ2,560×1,600、4K UHD表示3,840×2,400"
       },
       {
-        "label": "公式光量",
-        "value": "25,000 ANSI lm / 27,000 ISO lm"
+        "label": "方式・光源",
+        "value": "3チップDLP（0.9インチ）、レーザー蛍光体"
+      },
+      {
+        "label": "コントラスト",
+        "value": "2,000:1、DynaBlackで20,000:1"
+      },
+      {
+        "label": "入力",
+        "value": "HDBaseT / HDMI 2.0、DisplayPort 1.2、12G-SDI 4、BarcoLink ULTRA"
+      },
+      {
+        "label": "電源",
+        "value": "200〜240V 1,900W（標準）、120Vは明るさ最大70%"
+      },
+      {
+        "label": "大きさ・重さ",
+        "value": "540×725×339mm、48kg、49dB(A)"
       }
     ],
     "genre": "プロジェクター"
@@ -7816,23 +8112,31 @@
     ],
     "category": "video",
     "subcategory": "機材・ソフト",
-    "definition": "MegapixelのLED映像処理基盤。公式にモジュール型入力、複数利用者の操作、APIや冗長化などの構成が示される。",
-    "detail": "MegapixelのLED映像処理基盤。公式にモジュール型入力、複数利用者の操作、APIや冗長化などの構成が示される。8K映像パイプラインと8系統の10G光出力が掲載され、入力はカードやスロットの構成により異なる。ST 2110やベースバンドの対応も、必要な入力モジュールとソフトの条件を照合する。最大の宣伝値だけで画面の幅やレートを自由に選べるとは考えず、パネル、配線、色と同期の条件を構成表へまとめて確認する。",
-    "usage": "大規模LED画面とIP映像入力の構成を検討する。",
+    "definition": "MegapixelのLEDディスプレイ用の映像処理装置（LEDプロセッサー）。映像を受けて、LEDパネルへ光ファイバーで送り出す。",
+    "detail": "ひとことで言うと「大きなLED画面に映像を配る司令塔」。1Uの本体に入力を差し替えられるスロットがあり、ST 2110・IPMXの100G光、HDMI・DisplayPort、12G-SDI・10G ST 2110などを必要に応じて組む。出力は10Gの光ファイバー8系統。8Kの映像処理系を持ち、出力は二重化して切れ目なく切り替えられる。複数の人がブラウザから同時に操作でき、APIで外部システムともつなげる。カメラ収録向けの機能（NanoSync、カメラごとに別映像を出すCamera+）もある。",
+    "usage": "コンサート、放送、バーチャルプロダクションの大型LED画面を動かす。",
     "examples": [
-      "大規模LED画面とIP映像入力の構成を検討する。"
+      "初めて組むとき：入力の種類（SDI、HDMI、DisplayPort、ST 2110）に合わせて入力モジュールを選ぶ。",
+      "LEDパネルへ送るとき：10Gの光出力8系統から、パネル側の受信部へ配線する。",
+      "止められない本番のとき：二重の経路を組み、片方が切れても切り替わるようにする。",
+      "カメラで撮るとき：NanoSyncでカメラとのちらつきを抑え、Camera+で複数の映像を時間をずらして出す（パネルによって上限あり）。",
+      "外部のシステムから操作したいとき：APIを使う。"
     ],
     "pitfalls": [
-      "本体名だけで搭載される入力カードや全オプションを確定しない。"
+      "本体名だけでは入力の種類が決まらない。どの入力モジュールが入っているか確かめる。",
+      "使えるLEDパネル（受信部）には条件がある。パネルのメーカーの資料で確認する。",
+      "「8K」「32K」は宣伝の数字。画面の大きさやフレームレートは、パネル、配線、同期の条件で決まる。",
+      "電源の仕様は公式ページに書かれていない。"
     ],
-    "japan": "",
-    "us": "",
-    "uk": "",
-    "note": "",
+    "japan": "「ヘリオス」と呼ばれる。",
+    "us": "Megapixel HELIOS。",
+    "uk": "Megapixel HELIOS。",
+    "note": "最大画素数、フレームレート、消費電力は公式ページに数値がない。",
     "related": [
       "LEDプロセッサー",
       "SMPTE ST 2110",
-      "受信カード"
+      "受信カード",
+      "SDI"
     ],
     "regions": [
       "JP",
@@ -7847,20 +8151,32 @@
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Megapixel",
     "specs": [
       {
-        "label": "映像系",
-        "value": "8K video pipeline"
+        "label": "大きさ",
+        "value": "1U"
       },
       {
-        "label": "光出力",
-        "value": "8×10G"
+        "label": "入力スロット",
+        "value": "100G QSFP（ST 2110・IPMX）1、ベースバンド（HDMI・DisplayPort）2、SFP（12G-SDI・10G ST 2110）4"
       },
       {
-        "label": "入力",
-        "value": "モジュール構成に依存"
+        "label": "出力",
+        "value": "10G光ファイバー 8系統"
+      },
+      {
+        "label": "映像処理",
+        "value": "8K映像パイプライン"
+      },
+      {
+        "label": "冗長",
+        "value": "二重経路、切れ目のない切り替え"
+      },
+      {
+        "label": "操作",
+        "value": "複数人の同時操作、API"
       }
     ],
     "genre": "映像スイッチャー・処理"

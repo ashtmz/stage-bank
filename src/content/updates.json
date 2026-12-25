@@ -1,5 +1,331 @@
 [
   {
+    "id": "2026-12-26-06",
+    "date": "2026-12-26",
+    "title": "照明・映像の機材11件を新しい書き方に更新",
+    "summary": "照明・映像の機材11件を、特徴・主な仕様・使い方・注意点の順に整理し直し、メーカーの公式資料で仕様を確認・修正しました。",
+    "type": "update",
+    "total": 1232,
+    "contentHash": "dde3967dde0856ef1f3b8765ba04abca1ad50dc1a6a0bf09d9fd6cc36a35e1a2",
+    "added": [],
+    "changed": [
+      {
+        "id": "lighting-ayrton-rivale",
+        "name": "Ayrton Rivale Profile",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "Ayrtonの屋外でも使える（IP65）LEDプロファイル型ムービング。フレーミングとズームを持ち、パン・チルトがどちらにも止まらずに回り続けられる。",
+        "previousName": "Ayrton Rivale Profile",
+        "fields": [
+          "aliases",
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "specs"
+        ]
+      },
+      {
+        "id": "lighting-etc-halcyon",
+        "name": "Halcyon Gold",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "ETCのHigh End SystemsブランドのLEDムービングライト。4枚羽のフレーミング（シャッター）を持つプロファイル型で、Halcyonシリーズの中位機。",
+        "previousName": "Halcyon Gold",
+        "fields": [
+          "aliases",
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "specs"
+        ]
+      },
+      {
+        "id": "lighting-etc-s4s3",
+        "name": "Source Four LED Series 3 Lustr X8",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "ETCの舞台用LEDプロファイル（エリプソイダル）。おなじみのSource Fourの形のまま光源をLEDにしたもので、Lustr X8は8色のLEDでフルカラーを作る版。",
+        "previousName": "Source Four LED Series 3 Lustr X8",
+        "fields": [
+          "aliases",
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "specs"
+        ]
+      },
+      {
+        "id": "lighting-mq500mplus",
+        "name": "MagicQ MQ500M+",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "ChamSysの大型照明卓（Stadiumシリーズ）。外付けの処理装置なしで、本体だけで400ユニバースを出力できる。",
+        "previousName": "MagicQ MQ500M+",
+        "fields": [
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "specs"
+        ]
+      },
+      {
+        "id": "lighting-robe-iforte",
+        "name": "iFORTE LTX WB",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "Robeの屋外でも使える（IP65）大型LEDムービングライト。遠くまで届く細いビームから広いスポットまで1台でこなすハイブリッド型。",
+        "previousName": "iFORTE LTX WB",
+        "fields": [
+          "aliases",
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "specs"
+        ]
+      },
+      {
+        "id": "lighting-robe-robospot",
+        "name": "Robe RoboSpot",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "Robeの遠隔フォロースポットシステム。灯体に付けたカメラの映像を見ながら、離れた場所の操作台でムービングライトを動かして演者を追う。",
+        "previousName": "Robe RoboSpot",
+        "fields": [
+          "aliases",
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "specs"
+        ]
+      },
+      {
+        "id": "video-atme4kplus",
+        "name": "ATEM 4 M/E Constellation 4K Plus",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "Blackmagic Designの大型ライブ映像スイッチャー。4段のM/Eで、80系統の12G-SDI入力を持つ、ATEM Constellation 4Kシリーズの最大機。",
+        "previousName": "ATEM 4 M/E Constellation 4K Plus",
+        "fields": [
+          "aliases",
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "specs"
+        ]
+      },
+      {
+        "id": "video-barco-udm",
+        "name": "Barco UDM-4K30",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "Barcoの大型レーザー蛍光体プロジェクター。3チップDLPで、明るさは25,000 ANSIルーメン、大きな会場やイベントの投影に使う。",
+        "previousName": "Barco UDM-4K30",
+        "fields": [
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "specs"
+        ]
+      },
+      {
+        "id": "video-decklink8kg2",
+        "name": "DeckLink 8K Pro G2",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "Blackmagic Designのパソコン用映像入出力カード（PCIe）。12G-SDI 4系統とHDMI 2.1を持ち、パソコンで8Kまでの映像を取り込んだり送り出したりする。",
+        "previousName": "DeckLink 8K Pro G2",
+        "fields": [
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "specs"
+        ]
+      },
+      {
+        "id": "video-griffyn4k50",
+        "name": "Christie Griffyn 4K50-RGB",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "Christieの大型レーザープロジェクター。赤・緑・青のレーザーを光源にした3DLP方式で、50,000ルーメンの明るさとネイティブ4Kの解像度を持つ。",
+        "previousName": "Christie Griffyn 4K50-RGB",
+        "fields": [
+          "aliases",
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "specs"
+        ]
+      },
+      {
+        "id": "video-megapixel-helios",
+        "name": "Megapixel HELIOS",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "MegapixelのLEDディスプレイ用の映像処理装置（LEDプロセッサー）。映像を受けて、LEDパネルへ光ファイバーで送り出す。",
+        "previousName": "Megapixel HELIOS",
+        "fields": [
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "specs"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "ETC｜Source Four LED Series 3 Features",
+        "url": "https://www.etcconnect.com/Products/Lighting-Fixtures/Source-Four-LED-Series-3/Features.aspx"
+      },
+      {
+        "label": "ETC｜Source Four LED Series 3 Spec Sheet（Rev A 2021-03、販売店掲載のETC資料）",
+        "url": "https://goknight.com/content/documentation/S4LEDS3LS%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "ETC｜Halcyon Features",
+        "url": "https://www.etcconnect.com/Products/Automated-Lighting/Halcyon/Features.aspx"
+      },
+      {
+        "label": "ETC / High End Systems｜Halcyon Gold Datasheet（Rev A 2022-11、販売店掲載のETC資料）",
+        "url": "https://goknight.com/content/documentation/84185-HalcyonGoldDatasheet%20(1).pdf"
+      },
+      {
+        "label": "ChamSys｜MagicQ MQ500M+ Stadium Console",
+        "url": "https://chamsyslighting.com/product/magicq-mq500mplus-stadium-console/"
+      },
+      {
+        "label": "Robe｜iFORTE LTX WB",
+        "url": "https://www.robe.cz/iforte-ltx-wb"
+      },
+      {
+        "label": "Robe｜iFORTE LTX leaflet",
+        "url": "https://www.robe.cz/res/downloads/catalogues/ROBE_iFORTE_LTX_leaflet_online_version.pdf"
+      },
+      {
+        "label": "Robe｜RoboSpot",
+        "url": "https://www.robe.cz/robospot"
+      },
+      {
+        "label": "Robe｜RoboSpot leaflet",
+        "url": "https://www.robe.cz/res/downloads/catalogues/ROBE_RoboSpot_leaflet_online_version.pdf"
+      },
+      {
+        "label": "Robe｜RoboSpot User Manual",
+        "url": "https://www.robe.cz/res/downloads/user_manuals/User_manual_RoboSpot.pdf"
+      },
+      {
+        "label": "Ayrton｜Rivale Profile",
+        "url": "https://www.ayrton.eu/produit/rivale-profile/"
+      },
+      {
+        "label": "Blackmagic Design｜ATEM Constellation",
+        "url": "https://www.blackmagicdesign.com/products/atemconstellation"
+      },
+      {
+        "label": "Blackmagic Design｜ATEM 4 M/E Constellation 4K Plus 技術仕様",
+        "url": "https://www.blackmagicdesign.com/products/atemconstellation/techspecs/W-APS-45"
+      },
+      {
+        "label": "Blackmagic Design｜DeckLink 8K Pro G2 specifications",
+        "url": "https://www.blackmagicdesign.com/products/decklink/techspecs/W-DLK-45"
+      },
+      {
+        "label": "Christie｜Griffyn 4K50-RGB",
+        "url": "https://www.christiedigital.com/products/projectors/all-projectors/griffyn-series/griffyn-4k50-rgb/"
+      },
+      {
+        "label": "Barco｜UDM-4K30",
+        "url": "https://www.barco.com/en/product/udm-4k30"
+      },
+      {
+        "label": "Megapixel｜HELIOS",
+        "url": "https://megapixelvr.com/helios/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-05",
     "date": "2026-12-26",
     "title": "音響の機材15件を新しい書き方に更新",
