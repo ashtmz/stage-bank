@@ -891,25 +891,33 @@
     "reading": "ぱわこんとぅるーわんとっぷ",
     "english": "powerCON TRUE1 TOP",
     "aliases": [
-      "TRUE1 TOP"
+      "TRUE1 TOP",
+      "NAC3FX-W-TOP",
+      "NAC3MX-W-TOP"
     ],
     "category": "network",
     "subcategory": "配線・接続",
-    "definition": "Neutrik のロック付き電源コネクター系列。屋外用途を意識した構造を持ち、従来系列とは仕様が異なる。",
-    "detail": "公式資料では接続状態などの条件を伴って屋外保護性能を示している。規格上の特性と、公演現場で実際に使用できる条件は別々に読む必要がある。系列名が同じでも機器側、ケーブル側、保護部品の構成を含めて確認するための、製品固有の項目である。",
-    "usage": "屋外用灯体の接続仕様に記載された TRUE1 TOP の構成を確認する。",
+    "definition": "Neutrikのロック付き電源コネクターpowerCON TRUE1の、屋外向けのシリーズ。雨やほこりに強い作りで、屋外の灯体や機器の電源に使う。",
+    "detail": "ひとことで言うと「つないだまま雨に当てても大丈夫な、ロック付きの電源コネクター」。ふつうのTRUE1と同じく回してロックし、負荷がかかった状態でも抜き差しできる遮断能力（CBC）を持つ。ケーブル側の旧型NAC3FX-W-TOP（電源の入力側）とNAC3MX-W-TOP（電源の出力側）はすでに生産終了で、後継はNAC3F-TRUE1-SとNAC3M-TRUE1-S。後継はつないだ状態か、キャップを閉めた状態でIP65／IP67。",
+    "usage": "屋外の灯体、LED、音響機器などで、雨やほこりがかかる場所の電源接続に使う。",
     "examples": [
-      "屋外用灯体の接続仕様に記載された TRUE1 TOP の構成を確認する。"
+      "ケーブルを作るとき：適合ケーブル径は6〜12mm、電線は1.5〜2.5mm²（後継品）。",
+      "入力と出力を見分けるとき：F（メス側）は機器へ電源を入れる側、M（オス側）は機器から次へ送る側。キーの形が違うので逆には挿さらない。",
+      "抜いたまま屋外に置くとき：キャップ（旧型はゴムカバーSCNAC-FX）を閉める。開いたままでは防水にならない。",
+      "部品を発注するとき：旧型はPHASE OUT（生産終了）。新しく買うなら後継のTRUE1-Sを選ぶ。"
     ],
     "pitfalls": [
-      "屋外対応の表記を、未接続の端子や任意の組合せにまで広げない。"
+      "防水（IP65／IP67）は「つないだ状態」か「キャップを閉めた状態」での話。抜いて端子がむき出しの状態は含まない。",
+      "旧型のTOPケーブルコネクターは生産終了。古い型番で注文しない。",
+      "定格は16A／250V（欧州）、20A／250V（米国の規格）。日本の100V・15A回路でも、回路側の容量はブレーカーとケーブルで決まる。"
     ],
-    "japan": "「powerCON TRUE1 TOP」または英語表記で使用。",
+    "japan": "「パワコン TRUE1（トゥルーワン）」と呼ばれ、屋外版は「TRUE1 TOP」と書く。",
     "us": "powerCON TRUE1 TOP。",
     "uk": "powerCON TRUE1 TOP。",
-    "note": "",
+    "note": "「TOP」の意味は確認したNeutrikの製品ページに書かれていない。旧型と後継品をそのまま組み合わせられるかは公式ページで確認できなかった。",
     "related": [
-      "etherCON Mini NE8MRC"
+      "etherCON Mini NE8MRC",
+      "powerCON"
     ],
     "regions": [
       "JP",
@@ -920,11 +928,45 @@
       {
         "label": "Neutrik｜NAC3FX-W-TOP",
         "url": "https://www.neutrik.com/en/product/nac3fx-w-top"
+      },
+      {
+        "label": "Neutrik｜NAC3MX-W-TOP",
+        "url": "https://www.neutrik.com/en/product/nac3mx-w-top.pdf"
+      },
+      {
+        "label": "Neutrik｜NAC3F-TRUE1-S",
+        "url": "https://www.neutrik.com/product/nac3f-true1-s"
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Neutrik",
+    "specs": [
+      {
+        "label": "定格",
+        "value": "16A／250V AC（EN）、20A／250V AC（UL）"
+      },
+      {
+        "label": "遮断能力",
+        "value": "CBC：負荷がかかった状態で抜き差し可"
+      },
+      {
+        "label": "防水・防じん",
+        "value": "後継TRUE1-Sはつないだ状態・キャップ付きでIP65／IP67"
+      },
+      {
+        "label": "ケーブル",
+        "value": "外径6〜12mm、電線1.5〜2.5mm²（後継品）"
+      },
+      {
+        "label": "使用温度",
+        "value": "−30〜+80℃"
+      },
+      {
+        "label": "状況",
+        "value": "旧型NAC3FX-W-TOP・NAC3MX-W-TOPは生産終了、後継はNAC3F-TRUE1-S・NAC3M-TRUE1-S"
+      }
+    ],
     "genre": "コネクター・ケーブル"
   },
   {
@@ -933,25 +975,32 @@
     "reading": "いーさこんみにえぬいーはちえむあーるしー",
     "english": "etherCON Mini RJ45 Carrier NE8MRC",
     "aliases": [
-      "NE8MRC"
+      "NE8MRC",
+      "etherCON Mini"
     ],
     "category": "network",
     "subcategory": "配線・接続",
-    "definition": "標準的な RJ45 プラグに機械的な保護を追加する Neutrik の小型キャリア製品。",
-    "detail": "公式データシートではストレインリリーフとロック爪の保護を特徴としている。RJ45 プラグ自体を含む完成したネットワーク機器ではなく、適合するプラグとの組合せを確認する部品である。大きな etherCON 外装が使いにくい場所で、どの部分を保護したいかを考える際の例になる。",
-    "usage": "狭い機器パネルで使う RJ45 接続部の保護部品を比較する。",
+    "definition": "Neutrikの、ふつうのRJ45（LAN）プラグにかぶせて守る小さなカバー部品。ケーブルの付け根の補強と、ツメが折れるのを防ぐ。",
+    "detail": "ひとことで言うと「LANケーブルのツメ折れ防止カバーの、丈夫な版」。RJ45プラグそのものは付いておらず、手持ちのLANケーブルのプラグにかぶせて使う。大きなetherCONの外装が入らない狭い場所で、プラグの付け根（ストレインリリーフ）とロックのツメを守る。防水ではない（IP20）。",
+    "usage": "機器のLAN端子が狭い場所で、LANケーブルの抜け・ツメ折れ・付け根の断線を防ぐ。",
     "examples": [
-      "狭い機器パネルで使う RJ45 接続部の保護部品を比較する。"
+      "付けるとき：ケーブル外径5.5〜8.0mmのLANケーブルに使う。プラグの形によっては合わないので、使うケーブルで試してから数をそろえる。",
+      "仮設でよく抜き差しするとき：ツメが守られるので、ツメ折れでロックが効かなくなるのを防げる（抜き差し1,000回以上）。",
+      "防水が要る場所のとき：この部品ではなく、防水のetherCON製品を選ぶ。"
     ],
     "pitfalls": [
-      "Mini の名称を、通常の etherCON 全系列や屋外保護性能との互換保証として扱わない。"
+      "RJ45プラグは付属しない。ケーブル側は自分で用意する。",
+      "ロックの付いたetherCON（大きいXLR形の外装）とは別物。etherCONの端子に入れてもetherCONのロックにはならない。",
+      "IP20で、防水・防じんではない。",
+      "カテゴリー（Cat6Aなど）の性能はケーブルとプラグで決まる。この部品自体に性能の表記はない。"
     ],
-    "japan": "「etherCON Mini NE8MRC」または英語表記で使用。",
+    "japan": "「イーサコン・ミニ」「NE8MRC」と型番で呼ばれる。",
     "us": "etherCON Mini RJ45 Carrier NE8MRC。",
     "uk": "etherCON Mini RJ45 Carrier NE8MRC。",
-    "note": "",
+    "note": "大きさの数値はデータシートに記載がなく、図面ファイルで確認する。",
     "related": [
-      "powerCON TRUE1 TOP"
+      "powerCON TRUE1 TOP",
+      "etherCON"
     ],
     "regions": [
       "JP",
@@ -965,16 +1014,32 @@
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Neutrik",
     "specs": [
       {
         "label": "種類",
-        "value": "RJ45プラグ用キャリア。RJ45プラグは付属しない。"
+        "value": "RJ45プラグ用のカバー（キャリア）。プラグは付属しない"
+      },
+      {
+        "label": "適合ケーブル",
+        "value": "外径5.5〜8.0mm"
       },
       {
         "label": "保護",
-        "value": "データシートの保護等級は IP20。"
+        "value": "ストレインリリーフ、ロックのツメの保護、IP20"
+      },
+      {
+        "label": "耐久",
+        "value": "抜き差し1,000回以上"
+      },
+      {
+        "label": "使用温度",
+        "value": "−30〜+70℃"
+      },
+      {
+        "label": "材質",
+        "value": "ガラス繊維入りポリアミド、ポリケトン、ハロゲンフリー"
       }
     ],
     "genre": "コネクター・ケーブル"
@@ -1325,25 +1390,39 @@
     "english": "Yamaha SWP2 series",
     "aliases": [
       "SWP2-10SMF",
-      "SWP2-10MMF"
+      "SWP2-10MMF",
+      "SWP2-10SMFL2",
+      "SWP2-10MMFL2"
     ],
     "category": "network",
     "subcategory": "通信機器・管理",
-    "definition": "Dante 用の設定や光幹線の接続を考慮した Yamaha の L2 スイッチ製品群。",
-    "detail": "公式ページでは 10G の光アップリンクや Dante 向け設定、LAN Monitor との組合せを案内している。SMF と MMF のモデルでは光接続の方式が異なるため、製品群全体の説明と個別機種の仕様を分けて読む。ここでは資料確認日に公式掲載されている機材の例として扱い、新発売を意味しない。",
-    "usage": "常設とツアー間の光幹線を設計する際に、機種別の光方式を比較する。",
+    "definition": "Yamahaの、Dante向けのネットワークスイッチ。etherCON 10ポートと10Gの光ポート2つを持ち、ステージと客席の間を光ファイバーで結ぶのに使う。",
+    "detail": "ひとことで言うと「DIPスイッチ1つでDante向けの設定になる、仮設に強い光対応スイッチ」。ポートはすべてetherCONとopticalCONで、ケーブルが抜けにくい。DIPスイッチでDanteに合った設定や、あらかじめ用意されたVLANの組み方を呼び出せる。光は10Gなので96kHzのDanteにも余裕がある。光の種類でモデルが分かれ、SMF（シングルモード、最大10km）とMMF（マルチモード、最大300m）がある。",
+    "usage": "ステージと客席の卓の間、建物どうしの間を光で結ぶDanteネットワークに使う。",
     "examples": [
-      "常設とツアー間の光幹線を設計する際に、機種別の光方式を比較する。"
+      "初めて使うとき：DIPスイッチでDante向けの設定を呼び出す。細かい設定を覚えていなくても使い始められる。",
+      "モデルを選ぶとき：距離と既存の光ケーブルで選ぶ。長い距離や建物間ならSMF（最大10km）、会場内ならMMF（最大300m）。",
+      "音声と制御を分けたいとき：DIPスイッチでVLANのプリセットを選ぶ。独自の組み方はUSERモードで作る。",
+      "経路を二重にしたいとき：スパニングツリー（MSTP）で、つなぎ方に冗長を持たせる。",
+      "状態を見たいとき：Yamaha LAN Monitorでネットワーク全体を1画面で見て、変化を警告させる。そこからDante Controllerも開ける。",
+      "電源を二重にしたいとき：AC入力に加え、4ピンXLRのDC24V入力（PA-700ACなど）で予備電源を入れる。"
     ],
     "pitfalls": [
-      "MMF と SMF は単なる外装違いではなく、対応する光方式を確認する。"
+      "SMFとMMFは光ファイバーの種類が違い、互いのケーブルでは使えない。手持ちの光ケーブルと型番を合わせる。",
+      "ポートはetherCONとopticalCONだけ。SFPを差し替える汎用スイッチとは違う。",
+      "PoEには対応していない。",
+      "Dante向け設定の中身（QoSなど）は、製品ページには一覧がない。細かく確かめたいときは取扱説明書を見る。"
     ],
-    "japan": "「Yamaha SWP2シリーズ」または英語表記で使用。",
+    "japan": "「SWP2（エスダブリューピーツー）」と呼ばれる。",
     "us": "Yamaha SWP2 series。",
     "uk": "Yamaha SWP2 series。",
-    "note": "",
+    "note": "確認日の公式ページに載っているモデルはSWP2-10SMFL2とSWP2-10MMFL2の2つ。発売時期や現行品かどうかは確認していない。",
     "related": [
-      "Yamaha LAN Monitor"
+      "Yamaha LAN Monitor",
+      "Dante",
+      "VLAN",
+      "光ファイバー",
+      "etherCON"
     ],
     "regions": [
       "JP",
@@ -1357,16 +1436,32 @@
       }
     ],
     "kind": "equipment",
-    "verifiedAt": "2026-11-03",
+    "verifiedAt": "2026-12-26",
     "manufacturer": "Yamaha",
     "specs": [
       {
-        "label": "区分",
-        "value": "L2 ネットワークスイッチ"
+        "label": "ポート",
+        "value": "etherCON 10（前面4・背面6）、opticalCON 10G光 2（前面）"
       },
       {
-        "label": "幹線",
-        "value": "10G 光アップリンク。SMF / MMF は機種別。"
+        "label": "光の距離",
+        "value": "SMF 最大10km / MMF 最大300m"
+      },
+      {
+        "label": "設定",
+        "value": "DIPスイッチでDante向け設定、VLANプリセット3＋USER"
+      },
+      {
+        "label": "冗長",
+        "value": "スパニングツリー（MSTP）、DC24V予備電源入力"
+      },
+      {
+        "label": "管理",
+        "value": "Yamaha LAN Monitor、Web画面（RADIUS認証の設定）"
+      },
+      {
+        "label": "大きさ・重さ",
+        "value": "480×44×362mm、4.6kg"
       }
     ],
     "genre": "ネットワークスイッチ"

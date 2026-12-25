@@ -1,5 +1,196 @@
 [
   {
+    "id": "2026-12-26-07",
+    "date": "2026-12-26",
+    "title": "ネットワーク・舞台の機材6件を新しい書き方に更新",
+    "summary": "ネットワーク3件と舞台・観劇サポート3件の機材を、特徴・主な仕様・使い方・注意点の順に整理し直し、メーカーなどの公式資料で確認・修正しました。",
+    "type": "update",
+    "total": 1232,
+    "contentHash": "8fd66248e164c97f44c51f086c4b859cc68fb7359ce84827c94f0f65f85cec9b",
+    "added": [],
+    "changed": [
+      {
+        "id": "network-mini",
+        "name": "etherCON Mini NE8MRC",
+        "category": "network",
+        "kind": "equipment",
+        "summary": "Neutrikの、ふつうのRJ45（LAN）プラグにかぶせて守る小さなカバー部品。ケーブルの付け根の補強と、ツメが折れるのを防ぐ。",
+        "previousName": "etherCON Mini NE8MRC",
+        "fields": [
+          "aliases",
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "note",
+          "related",
+          "specs"
+        ]
+      },
+      {
+        "id": "network-swp2",
+        "name": "Yamaha SWP2シリーズ",
+        "category": "network",
+        "kind": "equipment",
+        "summary": "Yamahaの、Dante向けのネットワークスイッチ。etherCON 10ポートと10Gの光ポート2つを持ち、ステージと客席の間を光ファイバーで結ぶのに使う。",
+        "previousName": "Yamaha SWP2シリーズ",
+        "fields": [
+          "aliases",
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "note",
+          "related",
+          "specs"
+        ]
+      },
+      {
+        "id": "network-true1",
+        "name": "powerCON TRUE1 TOP",
+        "category": "network",
+        "kind": "equipment",
+        "summary": "Neutrikのロック付き電源コネクターpowerCON TRUE1の、屋外向けのシリーズ。雨やほこりに強い作りで、屋外の灯体や機器の電源に使う。",
+        "previousName": "powerCON TRUE1 TOP",
+        "fields": [
+          "aliases",
+          "definition",
+          "detail",
+          "usage",
+          "examples",
+          "pitfalls",
+          "japan",
+          "note",
+          "related",
+          "sources",
+          "specs"
+        ]
+      },
+      {
+        "id": "production-captionglasses",
+        "name": "字幕グラス",
+        "category": "production",
+        "kind": "equipment",
+        "summary": "観客が掛けて、自分の視界の中に字幕を表示するメガネ型の機器。舞台から目を離さずに、翻訳字幕やバリアフリー字幕を読める。",
+        "previousName": "字幕グラス",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "stage-showstopper4",
+        "name": "Showstopper 4",
+        "category": "stage",
+        "kind": "equipment",
+        "summary": "Creative Connersの舞台機構（自動化）用の非常停止システム。どこかの停止ボタンが押されたら、つながったすべてのモーターを止める。",
+        "previousName": "Showstopper 4",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "stage-stagetek",
+        "name": "StageTek",
+        "category": "stage",
+        "kind": "equipment",
+        "summary": "Wengerの組み立て式の舞台床（ステージ・ライザー）。平台に脚を差し込んで高さを決め、並べてつなぐことで舞台や演台を作る。",
+        "previousName": "StageTek",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Neutrik｜NAC3FX-W-TOP",
+        "url": "https://www.neutrik.com/en/product/nac3fx-w-top"
+      },
+      {
+        "label": "Neutrik｜NAC3MX-W-TOP",
+        "url": "https://www.neutrik.com/en/product/nac3mx-w-top.pdf"
+      },
+      {
+        "label": "Neutrik｜NAC3F-TRUE1-S",
+        "url": "https://www.neutrik.com/product/nac3f-true1-s"
+      },
+      {
+        "label": "Neutrik｜etherCON Mini NE8MRC datasheet",
+        "url": "https://www.neutrik.com/en/NE8MRC-3.pdf"
+      },
+      {
+        "label": "Yamaha｜SWP2 Features",
+        "url": "https://usa.yamaha.com/products/proaudio/network_switches/swp2/features.html"
+      },
+      {
+        "label": "Creative Conners｜Showstopper 4 System",
+        "url": "https://creativeconners.com/products/showstopper3/"
+      },
+      {
+        "label": "Wenger｜Staging Systems",
+        "url": "https://www.wengercorp.com/staging.php"
+      },
+      {
+        "label": "Wenger｜StageTek Staging System Technical Specifications",
+        "url": "https://www.wengercorp.com/Lit/Wenger_StageTek%20Staging%20System_TS.pdf"
+      },
+      {
+        "label": "劇団四季ほか｜『ライオンキング』東京公演 多言語字幕サービス（2019-07-12、@Press）",
+        "url": "https://www.atpress.ne.jp/news/188073"
+      },
+      {
+        "label": "明治座ほか｜MOVERIOによる多言語字幕解説・AR演出サービス（2017-03-01、@Press）",
+        "url": "https://www.atpress.ne.jp/news/122964"
+      },
+      {
+        "label": "Czech National Theatre・Smart Caption Glasses",
+        "url": "https://www.narodni-divadlo.cz/en/ensembles/drama/smart-caption-glasses-and-mobile-phones"
+      },
+      {
+        "label": "Stagetext・Captioning and Surtitles FAQ",
+        "url": "https://www.stagetext.org/about-us/faqs/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-06",
     "date": "2026-12-26",
     "title": "照明・映像の機材11件を新しい書き方に更新",
