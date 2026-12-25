@@ -490,6 +490,82 @@
     ]
   },
   {
+    "id": "audio-allen-heath-sq5",
+    "name": "SQ-5",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "Allen & Heathの48チャンネルのデジタルミキサー。SQシリーズでいちばん小さい卓で、19インチラックにも入る大きさに96kHz処理とステージボックスへの拡張をまとめている。",
+    "hash": "a4a2433d16c10c62bf475f8aaec9ca19258eb5a7017b7411b0ed136be640a1ab",
+    "fields": {
+      "id": "e046ea9c1b7b99dbcdf1f6795034b70a67e3b96c8a89dd5290de98e320db504f",
+      "name": "c92c7ca445dfa52c1f7c10bed0f13f5cc9ea7ce91af62cda85508297b7994d5b",
+      "reading": "628f8269a66eb18ffa04e22e9dfb78af945db65ec9f1a1f656a9bf46c947527e",
+      "english": "3b7c8b7797bc934efb5a964393435f8998b0e36f408bb97674fa184b2608f379",
+      "aliases": "8cbaf4dda0fb40f41550c28866e94bf9e4fced080e97a381d44cfbcfad07df03",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "5bc0be59e6ef2c230700c6a4292302303d3b57b9bc6f3c6fd47846cbdf86b76e",
+      "detail": "38c00ff38cccef4f8b09e53bdc31ec0871490d06d5e6a3cba32cd944b3481ad8",
+      "usage": "5e5970bec936ec6f29310def5542ace317782af26a6339f3dcbbb96d024bcbee",
+      "examples": "34c3ac0707c7bb94c5a80a8423740131aac91b4b84998f421a929d2bc540cbd9",
+      "pitfalls": "f863b4a97f433b34360e475ce4499f041e466105d0d7ddc9146cdce16534462d",
+      "japan": "cc70221514ed1196232000dc947292e104837f367bb3f9d792c49c5d5d0208a8",
+      "us": "299e815728243e0dc1388667c4a973c5fc1376e7ca3d05bc9ed7b0a8f5073c66",
+      "uk": "8ed22d19d89586f7af3966af5babe847ab21b42a28132855df54264fae305c03",
+      "note": "3179263d37f8cebef50f185fc8367e208a8a9b5033f548d2ef3c58fe952b44c9",
+      "related": "2954129beaa5672000a4f291ef66a151f9be4a64efa96c1febfc229fce0b17a2",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "09eabc2b009afd1ad5684a3760e66fcd6811ec40145ec1005aae7040388e9e61",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "07e821869b403d95e83aa0885b1cc63f18e05fe1d2ba35b2470eb2518fcee191",
+      "version": "baae5b435a3ab2e44cf1ea531b317f69a8000a5660192fa1beef956241241caf",
+      "specs": "780f1d8acbe2b03e87cf412cb652087242be09102dcb177db7efabefb93d2661",
+      "genre": "f0ecfadcec82d58891c97bbe315b544287ac193781a1bb7fc626287524c1559d"
+    },
+    "sources": [
+      {
+        "label": "Allen & Heath｜SQ-5 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/sq/sq-5/"
+      },
+      {
+        "label": "Allen & Heath｜SQ-5 Technical Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ-5-Technical-Datasheet_G.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Reference Guide V1.6.0",
+        "url": "https://www.allen-heath.com/content/uploads/2025/02/SQ_ReferenceGuide_V1_6_0_iss1.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Reference Guide V1.5.0",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ_ReferenceGuide_V1_5_0.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Firmware Release Notes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/43757630905361-SQ-Firmware-Release-Notes"
+      },
+      {
+        "label": "Allen & Heath｜Split the Matrix with SQ V1.6",
+        "url": "https://www.allen-heath.com/allen-heath-split-the-matrix-with-sq-v1-6/"
+      },
+      {
+        "label": "Allen & Heath｜SQ Re-Rendering Files for SQ-Drive Multitrack Playback",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/4402940122001-SQ-Re-Rendering-Files-for-SQ-Drive-Multitrack-Playback"
+      },
+      {
+        "label": "Allen & Heath｜SQ Brochure",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ-Brochure-AP11417_3_Web.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ+ 発表",
+        "url": "https://www.allen-heath.com/sq-plus-more-allen-heath-expand-sq-range-with-addition-of-sq/"
+      },
+      {
+        "label": "Allen & Heath｜SQ5+ 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/sq/sq5plus/"
+      }
+    ]
+  },
+  {
     "id": "audio-allpass",
     "name": "オールパスフィルター",
     "category": "audio",

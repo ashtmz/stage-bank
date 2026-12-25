@@ -6735,6 +6735,159 @@
     "genre": "ミキサー・コンソール"
   },
   {
+    "id": "audio-allen-heath-sq5",
+    "name": "SQ-5",
+    "reading": "えすきゅーふぁいぶ",
+    "english": "Allen & Heath SQ-5",
+    "aliases": [
+      "SQ5",
+      "Allen & Heath SQ-5",
+      "A&H SQ-5",
+      "アレン&ヒース SQ-5"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "Allen & Heathの48チャンネルのデジタルミキサー。SQシリーズでいちばん小さい卓で、19インチラックにも入る大きさに96kHz処理とステージボックスへの拡張をまとめている。",
+    "detail": "ひとことで言うと「本体16マイク入力の小型卓に、ステージボックスとミックス・録音の道具をひととおり載せたもの」。処理できる入力は48chで、本体の端子より多い分はSLink端子につなぐ拡張ラック（DX・GX・ARなど）やI/Oポートのカード（Dante、Waves、MADIなど）で足す。ミックスはAUXかグループに切り替えられるステレオ12系統とメインLR、マトリクス3系統（V1.6以降はモノ6系統に分割可）。エフェクトは専用リターン付きのステレオ8台。USBメモリへの録音・再生（SQ-Drive）、パソコン用の32×32のUSBオーディオ、2組の自動マイクミキサー、iPadなどのアプリからのリモート操作を標準で使える。",
+    "usage": "小〜中規模のライブ、ホール公演、式典やイベントで、FOHやモニターの卓として使う。",
+    "examples": [
+      "初めてつなぐとき：本体のマイク入力16系統はそのまま使える。足りない分はSLinkに拡張ラックをつなぎ、I/O画面でPatchをオンにして入力を割り当てる。つないでいない機器へ先に割り当てておくこともできる。",
+      "ステージボックスを選ぶとき：SLinkは相手によって方式が変わる。DX系は96kHzで32×32、GX4816などgigaACE系は96kHzで128×128、ARやABの旧来の機器は48kHzのdSnakeで40入力。1本のSLinkで方式を混ぜることはできない。",
+      "AUXとグループの数を決めるとき：Setup→Bus Configで12系統の振り分けを決める。モノかステレオかも決めておく。変更すると内部処理が再起動して音が途切れるので、本番前に決めておく。",
+      "場面転換が多い公演のとき：シーン（1ショーで300個）に記憶し、Goで呼び出す。マイクのゲインなど変えたくない所はチャンネルのセーフか、シーンのリコールフィルターで守る。V1.6以降はキューリスト、シーン間のクロスフェード、MIDI Show Controlでの呼び出しも使える。",
+      "録音や確認用の再生をするとき：前面のUSB（SQ-Drive）に挿したUSBメモリやSSDへ、ステレオかマルチトラックで録音できる。マルチトラックは48kHzなら32トラック、96kHzなら16トラックまで。パソコンで録るなら背面のUSB-Bから32×32で送る。",
+      "バーチャルサウンドチェックをするとき：入力のパッチをInput Libraryに2通り保存しておき、マイク入力とUSB再生を切り替える。",
+      "会議や式典でマイクが多いとき：自動マイクミキサー（24ch×2、まとめて48chにもできる）で、話している人のマイクだけ自然に上げる。案内中にBGMを下げたいときはコンプレッサーのダッカーを使う。",
+      "卓を離れて調整するとき：SQ-MixPadで客席から操作し、SQ4Youで演者が自分のモニターを調整する。アプリと本体のファームウェアは版の最初の2つの数字をそろえる。",
+      "仕込みを持ち運ぶとき：シーンや設定は「ショー」としてUSBメモリに保存し、別のSQに読み込む。ショーの保存・読込はSQ-Driveでの録音・再生中はできない。"
+    ],
+    "pitfalls": [
+      "SQ5+（2026年発表）は別の機種。9インチ画面、RackUltra FX、モノ6系統のマトリクスなどが違う。資料やショーファイルを扱うときは「SQ-5」か「SQ5+」かを確かめる。",
+      "48chは卓の中で処理できる数で、本体のマイク入力は16（ほかにステレオライン入力2、トークバック1）。全部使うには拡張ラックかカードが要る。",
+      "dSnakeの機器（AR2412・AB168など）は48kHzで、96kHzのDX・GX系とは方式が違う。SLinkの方式は1つずつしか使えないので、手持ちのステージボックスの組み合わせを先に確認する。",
+      "新しいファームウェアで保存したショーは古いファームウェアでは読めない。借りた卓とは版をそろえる。追加購入のDEEP処理を使ったショーを、その追加がない卓で開くと、その処理を外すまで音が出ない。",
+      "ファームウェアは機種ごとに別のファイル。SQ-5用を使い、USBメモリには1つだけ置く。",
+      "USB-B（パソコン）とSQ-Driveは同じUSBの入出力を使う。両方同時に録るにはV1.6以降が必要。"
+    ],
+    "japan": "「SQ5」「SQ-5」と表記される。メーカー表記はハイフン付きのSQ-5。",
+    "us": "Allen & Heath SQ-5。",
+    "uk": "Allen & Heath SQ-5。メーカーは英国の会社。",
+    "note": "仕様は資料確認日のAllen & Heath公式資料による。データシート内でSLinkのチャンネル数に64×64と128×128の両方の記載があり、ここではリファレンスガイドのgigaACE/GX方式の値（128×128）を採用した。",
+    "related": [
+      "Quantum225",
+      "DM7",
+      "ステージボックス",
+      "Dante",
+      "MADI",
+      "シーン",
+      "リコールセーフ",
+      "DCA・VCA",
+      "マトリクス",
+      "ミュートグループ",
+      "バーチャルサウンドチェック",
+      "マルチトラック録音",
+      "ダッキング",
+      "MSC",
+      "トークバック",
+      "PFL"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Allen & Heath｜SQ-5 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/sq/sq-5/"
+      },
+      {
+        "label": "Allen & Heath｜SQ-5 Technical Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ-5-Technical-Datasheet_G.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Reference Guide V1.6.0",
+        "url": "https://www.allen-heath.com/content/uploads/2025/02/SQ_ReferenceGuide_V1_6_0_iss1.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Reference Guide V1.5.0",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ_ReferenceGuide_V1_5_0.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Firmware Release Notes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/43757630905361-SQ-Firmware-Release-Notes"
+      },
+      {
+        "label": "Allen & Heath｜Split the Matrix with SQ V1.6",
+        "url": "https://www.allen-heath.com/allen-heath-split-the-matrix-with-sq-v1-6/"
+      },
+      {
+        "label": "Allen & Heath｜SQ Re-Rendering Files for SQ-Drive Multitrack Playback",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/4402940122001-SQ-Re-Rendering-Files-for-SQ-Drive-Multitrack-Playback"
+      },
+      {
+        "label": "Allen & Heath｜SQ Brochure",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ-Brochure-AP11417_3_Web.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ+ 発表",
+        "url": "https://www.allen-heath.com/sq-plus-more-allen-heath-expand-sq-range-with-addition-of-sq/"
+      },
+      {
+        "label": "Allen & Heath｜SQ5+ 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/sq/sq5plus/"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-26",
+    "manufacturer": "Allen & Heath",
+    "version": "Firmware V1.6.5（公式リリースノートで確認）",
+    "specs": [
+      {
+        "label": "入力処理",
+        "value": "48ch、96kHz（XCVIコア）"
+      },
+      {
+        "label": "ミックス",
+        "value": "ステレオ12（AUX/グループ切替）＋メインLR、マトリクス ステレオ3（V1.6以降モノ最大6）"
+      },
+      {
+        "label": "エフェクト・グループ",
+        "value": "ステレオFX 8（専用リターン付き）、DCA 8、ミュートグループ 8"
+      },
+      {
+        "label": "操作部",
+        "value": "100mmモーターフェーダー16＋1、6レイヤー、ソフトキー8、7インチタッチ画面"
+      },
+      {
+        "label": "本体の端子",
+        "value": "マイク入力16、ステレオライン入力2、トークバック入力1、XLR出力12＋TRS出力2、AES出力、ヘッドホン"
+      },
+      {
+        "label": "拡張接続",
+        "value": "SLink（dSnake 48kHz 40入力／DX 96kHz 32×32／gigaACE・GX 96kHz 128×128）、I/Oポート 64×64（Dante・Waves・MADIなどのカード）"
+      },
+      {
+        "label": "USB",
+        "value": "SQ-Drive（ステレオ・マルチトラック録音再生、48kHzで32トラック／96kHzで16トラック）、USB-B 32×32＋MIDI"
+      },
+      {
+        "label": "遅延",
+        "value": "0.7ms未満（本体マイク入力→メインLR）"
+      },
+      {
+        "label": "電源",
+        "value": "100–240V AC、最大75W"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "440 × 514.9 × 198 mm、10.5kg"
+      }
+    ],
+    "genre": "ミキサー・コンソール"
+  },
+  {
     "id": "audio-ds100m-engine",
     "name": "DS100M",
     "reading": "でぃーえすひゃくえむ",

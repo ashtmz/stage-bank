@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-26-04",
+    "date": "2026-12-26",
+    "title": "Allen & Heath SQ-5 を追加",
+    "summary": "Allen & Heath の公式資料を確認し、デジタルミキサー SQ-5 を機材（ミキサー・コンソール）に追加しました。",
+    "type": "update",
+    "total": 1232,
+    "contentHash": "7fe70400ba86382af28b0661038f6fad0ccedf8420865d79703421f3f722a28f",
+    "added": [
+      {
+        "id": "audio-allen-heath-sq5",
+        "name": "SQ-5",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Allen & Heathの48チャンネルのデジタルミキサー。SQシリーズでいちばん小さい卓で、19インチラックにも入る大きさに96kHz処理とステージボックスへの拡張をまとめている。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Allen & Heath｜SQ-5 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/sq/sq-5/"
+      },
+      {
+        "label": "Allen & Heath｜SQ-5 Technical Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ-5-Technical-Datasheet_G.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Reference Guide V1.6.0",
+        "url": "https://www.allen-heath.com/content/uploads/2025/02/SQ_ReferenceGuide_V1_6_0_iss1.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Reference Guide V1.5.0",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ_ReferenceGuide_V1_5_0.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Firmware Release Notes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/43757630905361-SQ-Firmware-Release-Notes"
+      },
+      {
+        "label": "Allen & Heath｜Split the Matrix with SQ V1.6",
+        "url": "https://www.allen-heath.com/allen-heath-split-the-matrix-with-sq-v1-6/"
+      },
+      {
+        "label": "Allen & Heath｜SQ Re-Rendering Files for SQ-Drive Multitrack Playback",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/4402940122001-SQ-Re-Rendering-Files-for-SQ-Drive-Multitrack-Playback"
+      },
+      {
+        "label": "Allen & Heath｜SQ Brochure",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ-Brochure-AP11417_3_Web.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ+ 発表",
+        "url": "https://www.allen-heath.com/sq-plus-more-allen-heath-expand-sq-range-with-addition-of-sq/"
+      },
+      {
+        "label": "Allen & Heath｜SQ5+ 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/sq/sq5plus/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-03",
     "date": "2026-12-26",
     "title": "Shure AD4QJ-Z16 を追加",
