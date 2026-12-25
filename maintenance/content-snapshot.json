@@ -157,7 +157,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Shureのデジタルインイヤーモニターシステム。送信・受信と運用モードを組み合わせて、舞台上の出演者へ音声を届ける。",
-    "hash": "137284fef425060ecde679420ab1e67ac4ebbb964f0eadcc20ce3d07fd483209",
+    "hash": "c3da36953a0b9c66a501ff19f65dbdd2df81b5e52fc601c3585b34f39487f4a8",
     "fields": {
       "id": "dd076bbece3cd598e0e05d94446b451037bb8d1eb995cb138f139d3bdcf3d6df",
       "name": "3316f689b40f47cc3636da8818338051ceabdd18dfda8cbc0b5a17f46239727b",
@@ -180,7 +180,8 @@
       "examples": "819ae2dff8d96ce5bfc44069854bdd23f6cdf7934b5d47b5bec0efb33a677d16",
       "pitfalls": "05a5826319fda50046eed419c8bc1b26ce72c9f5f337b26ada50b9740badb57a",
       "manufacturer": "758b5e6c8377990014b26e6e6ce5e243bbbe880cb63c9153537cccd6371f6a3a",
-      "specs": "c82c8a5b297bc2b0c6c48ddbb6091a6b56d4cceee302ff79eaccf94d04897dd1"
+      "specs": "c82c8a5b297bc2b0c6c48ddbb6091a6b56d4cceee302ff79eaccf94d04897dd1",
+      "genre": "5046701fc3f30e88ee8415bb06bbe2942c0fbd933805821547bfd1b34830fe6d"
     },
     "sources": [
       {
@@ -667,7 +668,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Shureの多チャンネル無線受信機。Axient DigitalまたはULX-Dの対応モードとチャンネルライセンスを使って、必要数を構成する。",
-    "hash": "2b4ac430324f42bcf01801fca07f01f8cb876033b7c1ed2a8c44ef39f9893d01",
+    "hash": "b04008fc01018e215b9fa098550234682d6e260e5756d2b90e96eb082e294b92",
     "fields": {
       "id": "0c159f960d237e35559496b14f6f9df4487582413d461e2ce280c63b1edcb005",
       "name": "7228a0c920f2455ee3633d64ced8f1508ca514cce0cc3e02e92b6f076b25a700",
@@ -690,7 +691,8 @@
       "examples": "42d00c9acb748b371f1b2311d4cc76d77f49b61421936097cab1cb7ae9bc8644",
       "pitfalls": "2dddc16724083de2d800600fe0a6cb0b35477830b12aa1cadfeb313d45658557",
       "manufacturer": "758b5e6c8377990014b26e6e6ce5e243bbbe880cb63c9153537cccd6371f6a3a",
-      "specs": "903be1b5d3a0d09cb8c54c28e9698a3106c0be584964d743c69dc20469487d34"
+      "specs": "903be1b5d3a0d09cb8c54c28e9698a3106c0be584964d743c69dc20469487d34",
+      "genre": "5046701fc3f30e88ee8415bb06bbe2942c0fbd933805821547bfd1b34830fe6d"
     },
     "sources": [
       {
@@ -2476,7 +2478,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Danteネットワークとクラウド制作環境を結ぶためのAudinateのソリューション群。会場の音声を離れた制作処理へ受け渡す構成で使う。",
-    "hash": "5d76206e17da165f7a86b193c3b2e9bcf2173f21ab5182c407ed528d2c7a8534",
+    "hash": "de84b7477b2c58e0807e4c6e9bf721c24a5ad672c32bbbcbe4c4243669f3efa9",
     "fields": {
       "id": "9f3af35ff439fbf39a29b106a9f8779095951695c081d4b89303ee8233757f57",
       "name": "371c883d602806c472ff91166f05d69e4b36d65492a45b9aea79271770450d62",
@@ -2499,7 +2501,8 @@
       "examples": "f2f238a341b54cb40492deb51abcee284fdba62f8f7b856729d2854f6e709136",
       "pitfalls": "8977808326d84e08d3fa60f7ed2ce949d5435e0e25e5d36eb89148fe3e669095",
       "manufacturer": "92bc9402c398b41257ebec1c62517af0294278ce96c68a2032638286a5bf1600",
-      "specs": "12ae32d582c38e72ba1444e0f7a855dd35e0998b9f61eaa05cd49aaa8e6f0d2a"
+      "specs": "12ae32d582c38e72ba1444e0f7a855dd35e0998b9f61eaa05cd49aaa8e6f0d2a",
+      "genre": "1dba4dcd00bddbe3437a24cf58ee7ea83b838283c09f3350295d0f139ca81e6f"
     },
     "sources": [
       {
@@ -2518,7 +2521,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "複数のDante機器や拠点を、クラウドを使って監視・管理するAudinateのサービス。論理的なグループ、権限、状態の確認などを扱う。",
-    "hash": "a617a135682b1d58bcabf6068b97c09f90a20bdce38fcc6a5ee7d24a2f831892",
+    "hash": "19b6617645e9d4fe703659740bdd5de2ee8131f04e459fcf01d362e5752d9b08",
     "fields": {
       "id": "e9600c7acdc1fdd7697484494a4f45669d7f79ad6cb0a73d1e01da7355c9cc4f",
       "name": "a5c73fea82098c9ef947681e9f23887e9cd06bc9d5d626e65982b1f1d131933c",
@@ -2541,7 +2544,8 @@
       "examples": "d9d27a2193398677347dd5ab91fe51fdd7108b57fdc9171e17c25ac23acee8b2",
       "pitfalls": "e98580b01e4c7a1acaa176abde009e13f7f8af2583051eed369d316066ae24fe",
       "manufacturer": "92bc9402c398b41257ebec1c62517af0294278ce96c68a2032638286a5bf1600",
-      "specs": "c519537e004b229cad5964f0c8ab26121be1bbfa8bf28aac89f6cb70d42020d5"
+      "specs": "c519537e004b229cad5964f0c8ab26121be1bbfa8bf28aac89f6cb70d42020d5",
+      "genre": "1dba4dcd00bddbe3437a24cf58ee7ea83b838283c09f3350295d0f139ca81e6f"
     },
     "sources": [
       {
@@ -3324,7 +3328,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "DM7とDM5シリーズのオンライン操作とオフライン設定に対応するYamahaのWindows・Mac用アプリ。旧DM7 Editorとの名称の違いにも注意する。",
-    "hash": "1cdcc96b44cc7d40afbfd4edfb56d752acf18528c83014ca74a75fd10e809773",
+    "hash": "ee18be3b86fb4d463d1ef1661f2520e32d23524457f7bef372e2a2ebebde7233",
     "fields": {
       "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
       "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
@@ -3348,7 +3352,8 @@
       "related": "8de16ec7770e86cc5026c41da6479f1a6f02a416d72a87ccd0e6b663a18ca3a9",
       "version": "99e1847052eeb6925428d2e43459e45f91671f2961bb5f658d78d10eafc0c7ac",
       "specs": "398bb4882e63e0b3c6637eba828a056147ca678771d37ca21267acd6122a2227",
-      "sources": "61e69aa5ae27f52efb953ec369c0c37f6add9559fb3d8797d4dd5dbd2ec7e2c2"
+      "sources": "61e69aa5ae27f52efb953ec369c0c37f6add9559fb3d8797d4dd5dbd2ec7e2c2",
+      "genre": "1dba4dcd00bddbe3437a24cf58ee7ea83b838283c09f3350295d0f139ca81e6f"
     },
     "sources": [
       {
@@ -3367,7 +3372,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Yamahaが二〇二六年九月に発表したデジタルミキサー群。DM5とDM5 Compactがあり、入力処理数や本体アナログ入力などが異なる。",
-    "hash": "76cd08f9e2b12b38fa99449a93338ec88e4bc884f37ee72e2792b792707f1a55",
+    "hash": "a01785535d9b0e8af30c223286c693141252ffaed736184ab727fd7bbcd83547",
     "fields": {
       "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
       "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
@@ -3391,7 +3396,8 @@
       "related": "56b1400e94fd4fcde00d83d3e41cdc8e22517e13b0be9df11632b31de42e7002",
       "specs": "37aa58fd71b647ad54aeba7493faf1aae120f0ed0dcec2e5f9eb2248398b2130",
       "announcedAt": "d54aceff0a93232f1a84e4126c70569bc0680fe831277f952b40aec39bacb300",
-      "sources": "f5d56314415d314db4435259292b93825e962864d73cd6a5c952833d010d44dc"
+      "sources": "f5d56314415d314db4435259292b93825e962864d73cd6a5c952833d010d44dc",
+      "genre": "f0ecfadcec82d58891c97bbe315b544287ac193781a1bb7fc626287524c1559d"
     },
     "sources": [
       {
@@ -3458,7 +3464,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Yamahaのデジタルミキサー。DM7とDM7 Compactで入力処理数や本体入出力などが異なり、シリーズ内でも仕様を区別して扱う。",
-    "hash": "e294cfa01925ed5414e802ced5284f5ffe9af4fee178375189cc938eed7d5649",
+    "hash": "ae6c83ae12718dfb2707438a95298ecc131b794da3274e5fd9a7066c79b15e91",
     "fields": {
       "id": "a29888fc4386a4c2bd9133cfe5d8233b1892277c20168700fa4d0376b0f1b9ad",
       "name": "dc258e43034f86493ee88bfc243513814dd6b0b4d771bb4091beb6469809267c",
@@ -3482,7 +3488,8 @@
       "pitfalls": "edf36f23c674db0f75c177bd855b7bee0ef93ae59a9b47d273c3e3f4999135e0",
       "manufacturer": "32e22abb29bb17217f058a4979c64a2773f330da14ba5b66df4d628e6d933128",
       "version": "4e3c42c6933ea2ab83905adb4eaf91ff189c1e810c812183e999bdabda5c9fa5",
-      "specs": "3a6e0b6ccf98daf97015d690cd7e8a827d19541330f317ad415669b39a4cff0e"
+      "specs": "3a6e0b6ccf98daf97015d690cd7e8a827d19541330f317ad415669b39a4cff0e",
+      "genre": "f0ecfadcec82d58891c97bbe315b544287ac193781a1bb7fc626287524c1559d"
     },
     "sources": [
       {
@@ -3615,7 +3622,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "d&b Soundscapeで使う、MilanとMADIに対応した音声マトリクス・処理エンジン。オブジェクト位置と出力系統の計算に使う。",
-    "hash": "d4b0efd09ad2a87316a7d19038b7c16342d3e64e4e7cc6d75fcc4401dede78bd",
+    "hash": "d7d435ea6ad65aa71d3d5541705eab0ad20bdf189f23c07a1acf66338e8a6abb",
     "fields": {
       "id": "a56be8e12f7439c4715616a1ad82d7574ffd329dc717b9402dabf5caef7005aa",
       "name": "d7bb5c0a320e55b23ae3bedba16693f8b6992045ffa5fa9e691fc561c8b0d480",
@@ -3638,7 +3645,8 @@
       "examples": "e310b14db7bc37092664cf1b12e3765c14a80f1ed4c8e7c1e405242d08d98de6",
       "pitfalls": "94887910752d5d3147d6ef9e720a7dc92b3534bba1d931980eecf622119908c5",
       "manufacturer": "0ce68dfc78f33d23dbcaacd81ad08438682954aa054229d1b23e3411bd052bb5",
-      "specs": "1cb353e75034d6dd8ed6c2e7dc51ecfad6763bebefbd8eb3cbdd45525ded7286"
+      "specs": "1cb353e75034d6dd8ed6c2e7dc51ecfad6763bebefbd8eb3cbdd45525ded7286",
+      "genre": "55b8a42cdc84dd961d625f53d2121bc81fcdaf01f2f6dbb4b378dcbfe242e1d6"
     },
     "sources": [
       {
@@ -3689,7 +3697,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "コンピューターの有線ネットワークをDanteの音声入出力として使うソフトウェアのPRO版。OSの音声方式を介してDAWなどと接続する。",
-    "hash": "f751b4df80316820d1c923b9dbcab47705d2dfa696ed768bfbb3460732b1f0a4",
+    "hash": "94f8031cd7ba8482178c3041f4a7d3dd4b24e5af8d436bbfc9ebd8bd9ee19d19",
     "fields": {
       "id": "abb56ae3683c1b68afa9fa52fa9b11b96a620841fa23d4687596a2c13f9d0513",
       "name": "b5e21713ddb6eedd70458d3c0b2b27aeb18591dd9e7e06d7623609a5fd36473d",
@@ -3712,7 +3720,8 @@
       "examples": "c62cd4031dd8a9be9014d0d991f105bae7e9b24b707897c88e30944ec75d9e09",
       "pitfalls": "6ab1a022a06ee32fd12a3933b2c0612b559794f10e509898ad9bd0c1ce4d6725",
       "manufacturer": "92bc9402c398b41257ebec1c62517af0294278ce96c68a2032638286a5bf1600",
-      "specs": "5b868f30ce7bffc2ffd8d5c3e684405c1b59dad6ec44e2fb9704c4d79e3a1bc2"
+      "specs": "5b868f30ce7bffc2ffd8d5c3e684405c1b59dad6ec44e2fb9704c4d79e3a1bc2",
+      "genre": "1dba4dcd00bddbe3437a24cf58ee7ea83b838283c09f3350295d0f139ca81e6f"
     },
     "sources": [
       {
@@ -5843,7 +5852,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "L-Acousticsの大規模公演向けラインソースシステム。PULS技術と、対応するアンプリファイドコントローラーによる制御を組み合わせる。",
-    "hash": "1edce709895f2518e543fcbd4e26b41a9d873da1b8605abbbd7742750f21d645",
+    "hash": "715c43c27632be0de77d2e5163065c7ead64ab6fd7b1231a96817aae19e59f2c",
     "fields": {
       "id": "708e2260c4bb991f126d8253e4c3a10f0aeb7e5359698d033356338a6aa91872",
       "name": "b38718b40b116ff585e73d5e362eb407b50149420b818cb361f4df4f20b18914",
@@ -5866,7 +5875,8 @@
       "examples": "fe9f3c0bad8a15023903603f123829e8e066f4d003a6ff6c3e8003d1f09bf7fd",
       "pitfalls": "1dd720ddac1c216e6d9b9ba14de4c8891256ef96e50ac4e1ef574d5757e76cb4",
       "manufacturer": "d507569c12ad35591abad33e264f987bd582cdf44bab7f2c71f769bcabb33431",
-      "specs": "be65b46bbcbedda9485511141e5b8508578352d6a7de648e2777bc611520bdfc"
+      "specs": "be65b46bbcbedda9485511141e5b8508578352d6a7de648e2777bc611520bdfc",
+      "genre": "55b8a42cdc84dd961d625f53d2121bc81fcdaf01f2f6dbb4b378dcbfe242e1d6"
     },
     "sources": [
       {
@@ -7123,7 +7133,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Meyer SoundのConstellation向けネットワーク音声処理・分配基盤。アクティブな室内音響と空間音響の処理経路を扱う。",
-    "hash": "cfaef6829248d1630b315bd58c1b4a93c9dfecad4af71e57e88bf1f7878b9697",
+    "hash": "56f889eaba41a4552ed93cc2bf37f5ee098406a4c546abfe2c57c594316b6420",
     "fields": {
       "id": "34ad67e3cc2a20f81e719b8802eae2a440a7f58de3b8fec6f718e06d7c516496",
       "name": "4bf90a4a289d3bd64fd66f2dbe6fe382f34d85668a351f3f1a02149888de873a",
@@ -7146,7 +7156,8 @@
       "examples": "f2005b349ef32831d54d3574898beadeb51b9ae4fafaeab272bd2d0d2bc41c7e",
       "pitfalls": "68457c31339c6cc9bd115decc324b66d4e5e20d31af8a5ebd5dc12e33e0cc6bf",
       "manufacturer": "d783c28cf66c4194539a94753bdfa400b23b9027a7acbc16de2061f107c3be9c",
-      "specs": "e8287925dc0da7eeb6fdf1b493fa70e3df4f5a329532fd300ae3a44608d8ae7b"
+      "specs": "e8287925dc0da7eeb6fdf1b493fa70e3df4f5a329532fd300ae3a44608d8ae7b",
+      "genre": "55b8a42cdc84dd961d625f53d2121bc81fcdaf01f2f6dbb4b378dcbfe242e1d6"
     },
     "sources": [
       {
@@ -8703,7 +8714,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "DiGiCoの大規模デジタルミキシングコンソール。Quantumの信号処理と多数の入力・バスを持ち、大規模ライブや上演の系統構成に使う。",
-    "hash": "563acd0e114f4f4fd719a4a46f3cc4371820c2adb3b435c4d3d392b1f331666a",
+    "hash": "06afc542bff0b85c4beb27a143182a5327f4333ac37c1beaa36ff0f911b7c529",
     "fields": {
       "id": "e5eaeb1db5506c144ac091557d32b41432d96f8f9d0e50de8978da2c51e3086f",
       "name": "9dc35996ce1db58e174d8ddef6d30241d7b091be49e34d82980388bcdd23620d",
@@ -8726,7 +8737,8 @@
       "examples": "2f898e9ec888ca2f6172ec8f7a5feffda9eca666029ab68a73cd1c2fc3e1ceee",
       "pitfalls": "e2ffe38fd58b966482a85a3dc9fcacd68a15ff18cd249dd381cc9b4ae2141e09",
       "manufacturer": "4b3e44dbc20e2953f3daa4d16b0f3487c42f0525a4dd2a258d16c69a5bd68766",
-      "specs": "c414ccca53a29897a6c764f11429625a74e9d7b5fe90ceab0ddeec6af2dfc7c0"
+      "specs": "c414ccca53a29897a6c764f11429625a74e9d7b5fe90ceab0ddeec6af2dfc7c0",
+      "genre": "f0ecfadcec82d58891c97bbe315b544287ac193781a1bb7fc626287524c1559d"
     },
     "sources": [
       {
@@ -9225,7 +9237,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Danteに対応したYamahaのフレキシブルI/Oラック。十六チャンネルをアナログ入力、アナログ出力、AES/EBU出力の構成に割り当てる。",
-    "hash": "13e9a54d19dcc6134bb224de6480908e30b7cecfc5fc7bae68f906a44c633bb4",
+    "hash": "814324e30c6f96463eeea5e0d3328700561c05383906384d9834ca9f34459454",
     "fields": {
       "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
       "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
@@ -9249,7 +9261,8 @@
       "related": "e30e844b92791bf9cbe11189887157ac6847f7d877c88da8166f8a13f79a0037",
       "specs": "dd224510b40087e181925366fbfd811eb78bf8c4358ba3a97e6b2e4d6c2f7753",
       "announcedAt": "d54aceff0a93232f1a84e4126c70569bc0680fe831277f952b40aec39bacb300",
-      "sources": "ef39ce8cff3c02ed8109a6d4f7d89b29c45dda27550060c98e65ffbcdf02f4be"
+      "sources": "ef39ce8cff3c02ed8109a6d4f7d89b29c45dda27550060c98e65ffbcdf02f4be",
+      "genre": "bddde8615b9d37c1c0efacc58c90476bae9e8bcad37d344865a83eda735cda35"
     },
     "sources": [
       {
@@ -9484,7 +9497,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Rational Acousticsの音響測定ソフトウェア。スペクトル、伝達関数、インパルス応答、音圧ログなどを用いてシステムや空間を調べる。",
-    "hash": "4eaa96cb947ec35169769bdb190a4418fe3eed4847a59d5472eaf35abf5f2aae",
+    "hash": "16d48f57e28f20dd1dc1f0779538b541d4b8e7e6aa1b5f195f9e3674c8f5d0ba",
     "fields": {
       "id": "349defb177beeb6490e150b3228d46a61041e06da1aba6699677dce0e38ccb87",
       "name": "a91257b60075c2b55f430c7df4b8bf6759373950faf17ffee7c856cf9712b768",
@@ -9507,7 +9520,8 @@
       "examples": "c8a68c6d8413b41a6eef90816c816a694b796050d66446c099bfb7b3b491094a",
       "pitfalls": "2ca41c66931e1e0947a37500f52e67db105be62a930f452e373850e9bb641f12",
       "manufacturer": "b362f66e7036b017b55699e2daae38425a0ec7df94f19dd7a055d349c160480a",
-      "specs": "e6c3f335a2a07e4e3db4d99132d2fa62c1d2a99e2657f3290b37ef3aaeb0b216"
+      "specs": "e6c3f335a2a07e4e3db4d99132d2fa62c1d2a99e2657f3290b37ef3aaeb0b216",
+      "genre": "1dba4dcd00bddbe3437a24cf58ee7ea83b838283c09f3350295d0f139ca81e6f"
     },
     "sources": [
       {
@@ -9776,7 +9790,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Sennheiserの広帯域・双方向のデジタルワイヤレスシステム。対応するベースステーション、アンテナ、送受信端末などで構成する。",
-    "hash": "254015f542f5bd2f0907d6987ddbb2ce2f5c36b8558c54512f50d4213b6fa5b4",
+    "hash": "b3abc565ea94d570e031269b1a83e4d0bd85363ae8d06d69447a8fef1c939750",
     "fields": {
       "id": "90d5b9e9a428519663b502ff60fd3ce268dc26c97cb0d07dfe195eebbac4a424",
       "name": "f2871a79ffd14db9588572d078195bf21c6493cf5e5bf857e024d77f8feeb70b",
@@ -9799,7 +9813,8 @@
       "examples": "421eddb0431edb095204e84cfe4a55ab989f7c9fdb8d5570cc40054939cb81bd",
       "pitfalls": "ac06a6c005245cc4d98d9ef74934d54f2ad6b06776462f15bb0175308eaff239",
       "manufacturer": "bd1ed83cacb68abf3b890ce13b3991a747ee679c1398f0ad39ee613708976d58",
-      "specs": "da224cbd47db4dbaf9cfa1b5623a94f0685067a832964f91ce96875d4b440d29"
+      "specs": "da224cbd47db4dbaf9cfa1b5623a94f0685067a832964f91ce96875d4b440d29",
+      "genre": "5046701fc3f30e88ee8415bb06bbe2942c0fbd933805821547bfd1b34830fe6d"
     },
     "sources": [
       {
@@ -13275,7 +13290,7 @@
     "category": "lighting",
     "kind": "equipment",
     "definition": "AyrtonのUltimateシリーズに属するプロファイル型ムービング。連続パン／チルトやフレーミングなどを備える。",
-    "hash": "81f3ee9994ebcc27924d643de76561025f33b027d82dcaf6f78ca27125325293",
+    "hash": "91e96de0bcc137dbb56db1896e90f09ce9f570172aa02d6ff45a0211ebb07280",
     "fields": {
       "id": "db579331956195ddf2db660745f2c0710b2966ff4c932f137ccefda5c6212e89",
       "name": "bc83852663992ba5d787112767b6dcc804f54873612a6b1d378228eefd9eee9f",
@@ -13298,7 +13313,8 @@
       "sources": "2aac0156d79f3db4d8939d1cdfbb2af267d865b4e0061d17ad1d402aefed5090",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "74b3ee03e12cf76da1b8e01cd95856414bf21931a4bb80496d676cf8255eaffe",
-      "specs": "a567b8aaaa614533b92b28f6d43db750cb02456f21822eb6ea2e248873462931"
+      "specs": "a567b8aaaa614533b92b28f6d43db750cb02456f21822eb6ea2e248873462931",
+      "genre": "c491251ace1e233686cf31b75a769e11a0172eea062151fcb88b3261f954e35c"
     },
     "sources": [
       {
@@ -15003,7 +15019,7 @@
     "category": "lighting",
     "kind": "equipment",
     "definition": "ETCのHigh End Systemsブランドのフレーミング型ムービング。Halcyonシリーズの一機種として公式資料を確認できる。",
-    "hash": "385a9028d7a86879fb4c5788fdf4d553027a61e8e38f857484642902ddfe411c",
+    "hash": "a8fe8f675b0c0e0babeb1368b81ec3d55ea1cc7c4917984e71612079b1b84c89",
     "fields": {
       "id": "2a3757f743e2a2e1826b26b408ca1c970650b91011f611fca7a59c522a1fe9bd",
       "name": "57170a4e1d3e8648b1ba0f11ea9eceee87c451d9ce184e8e9ec875a80e30519e",
@@ -15026,7 +15042,8 @@
       "sources": "260a43682ea564372f0802814995907111fdda87c6e365c5d590f285bbb48ad6",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "6303ec3d6374a4f08003fe3137e86db302e2f5d2bf8494b40b3605783df555b5",
-      "specs": "cdfd6f9c36e4cdb1fa4c16d15cd60fcd58795dd7e3aacaad7caf775f3096abd6"
+      "specs": "cdfd6f9c36e4cdb1fa4c16d15cd60fcd58795dd7e3aacaad7caf775f3096abd6",
+      "genre": "c491251ace1e233686cf31b75a769e11a0172eea062151fcb88b3261f954e35c"
     },
     "sources": [
       {
@@ -15041,7 +15058,7 @@
     "category": "lighting",
     "kind": "equipment",
     "definition": "ETCの8色LEDエンジンを用いるプロファイル系灯体。Series 3には別の白色向け構成もあるため型式を分ける。",
-    "hash": "033654da5c0006988fda92e0504a3b636f712be0b471c3e7f26051b075a54402",
+    "hash": "e932eedbabf0a536457bea59941af2426509dac4d62f6d6116fe25af981bfb73",
     "fields": {
       "id": "b34ee183fb36af41423d1c3c548925f2436a14ae382920a46564bdb6ac2394be",
       "name": "423024539797e782924c22d6b9b5c754132ea2361cee378a2ec886754bf61f40",
@@ -15064,7 +15081,8 @@
       "sources": "918554cb33a938a6b0260b095665734c595845cfb85f34005e51d0977791e13d",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "5273c50aee32f5d0e9d5337b3090aeb6f5e7ed369c8b380f9873fce47d6908c5",
-      "specs": "4036bee30a01e8e02de808a78e2d095c2bab621c7b089b066e3d60e37d8ca741"
+      "specs": "4036bee30a01e8e02de808a78e2d095c2bab621c7b089b066e3d60e37d8ca741",
+      "genre": "c491251ace1e233686cf31b75a769e11a0172eea062151fcb88b3261f954e35c"
     },
     "sources": [
       {
@@ -17216,7 +17234,7 @@
     "category": "lighting",
     "kind": "equipment",
     "definition": "ChamSysのStadiumシリーズ照明卓。公式製品ページには外部処理器なしの400ユニバース対応などが記載される。",
-    "hash": "987257e451fec48bbf602502b8e0a4149a94b6893e812b43f7989c59ccf813df",
+    "hash": "70aa385996a48f6fa86cd6a031c1460cf5df0c2e165acfa52679b75cf840f61d",
     "fields": {
       "id": "33ee34560a0120b96e306de92ae380dcb3be5224d645a22ffca9f427ff9f6b02",
       "name": "f193b5d5e10b02a3fe0e352aa51b6c9e6706194060da68a9b01319bc305553a2",
@@ -17239,7 +17257,8 @@
       "sources": "23661bda868713bab76a9856937ddc0bd8bbd65a04c63336a957873294d65ff7",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "aeb43e05543859b868402a22bacc32d65ffecb2efcb971e3918bb6a8ef55f707",
-      "specs": "9e575cc2b1b48f288a3838444f2679ce10c73a9dea66256b21534e34a6bc4301"
+      "specs": "9e575cc2b1b48f288a3838444f2679ce10c73a9dea66256b21534e34a6bc4301",
+      "genre": "25ed5a6b3f108b577df4b122e8a639a5c5d64f356db934584c753f6d545e8c73"
     },
     "sources": [
       {
@@ -18294,7 +18313,7 @@
     "category": "lighting",
     "kind": "equipment",
     "definition": "RobeのIP65対応ムービングライト。確認時の旧iFORTE LTXページはLTX WBの公式ページへ転送される。",
-    "hash": "59c7596e92e843f82e9df94215fae76bc4a5b929ecb4e165d6e778c79708ddc7",
+    "hash": "b43ce014443972cfa996d990eebf75ecf06547b31a98e42b3dc54e4de1713f52",
     "fields": {
       "id": "908e6461051305d8ef0143916f508a6dcc2a8b83104ddc8837d0e20eb4b3e0dd",
       "name": "1541e3225d440885251e13ccef23bd167514d27cb78af06862840ed6caf62797",
@@ -18317,7 +18336,8 @@
       "sources": "0f9f9ddedb69e9645fa9d53263a62bd8eba695045ea40b15b23dd51c6f10076d",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "dd595e6f2b649a766663f6755b4abd4f67b1ecee610aa3f898dc6ba71fd4500d",
-      "specs": "a516251252610405925a5509d8922bebcc55a3251e6a1d3c748d1d899eeb00cd"
+      "specs": "a516251252610405925a5509d8922bebcc55a3251e6a1d3c748d1d899eeb00cd",
+      "genre": "c491251ace1e233686cf31b75a769e11a0172eea062151fcb88b3261f954e35c"
     },
     "sources": [
       {
@@ -18332,7 +18352,7 @@
     "category": "lighting",
     "kind": "equipment",
     "definition": "対応するムービングなどを離れた場所から追尾操作するRobeのシステム。カメラ画像と操作部を組み合わせて使う。",
-    "hash": "83782c2b7b26d4d058f572878e188953d2031ac0830f3e9905691f42236a4363",
+    "hash": "f1f677fe60b5cf59bf871ee106ab109211eecc153c241c5eedc4cd0c6e754b3b",
     "fields": {
       "id": "87c3f6495581de3ca20ba516788ace0517116cd47d129782b8259c04f98c534a",
       "name": "9387d85f3ef0d69688ca680f6b539139f0cad89f2c35be65d9643b963e62899d",
@@ -18355,7 +18375,8 @@
       "sources": "beb6c124ebf3170b3a6a513806a21982c66f3887b9836caa72fc4c7f701dd218",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "dd595e6f2b649a766663f6755b4abd4f67b1ecee610aa3f898dc6ba71fd4500d",
-      "specs": "4c64018f385d855187638ff85cfb00f387e07d18d1b0b3cb38b4258d32197a09"
+      "specs": "4c64018f385d855187638ff85cfb00f387e07d18d1b0b3cb38b4258d32197a09",
+      "genre": "25ed5a6b3f108b577df4b122e8a639a5c5d64f356db934584c753f6d545e8c73"
     },
     "sources": [
       {
@@ -23653,7 +23674,7 @@
     "category": "network",
     "kind": "equipment",
     "definition": "標準的な RJ45 プラグに機械的な保護を追加する Neutrik の小型キャリア製品。",
-    "hash": "62cca622806bde974c6c8eed4b0a426642c88328bb1b8eed900b70f648f11a76",
+    "hash": "d04b6330ecf362cba7a28cf725c4e6fdcab2f5274508302cafef959d0539d663",
     "fields": {
       "id": "9ad6ad93344f2383fc55b1864f685b3c62bb4a80a1c96f4b2770404cbe7f7716",
       "name": "c312d7f18839be14b6911505b7a006569974147edb50cf0c09b1b0843d1aea18",
@@ -23676,7 +23697,8 @@
       "sources": "db24ed6a4d10bbef408f1f66ac1cfdb7b8152ecf546e6970b336679c1544edb5",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "d5a4c763af1d4ac1459f09ab8e1e5e11bea1bf7a724f703e8b1f5719ffb01ccf",
-      "specs": "d9bc033eee64c99af4313129459674c3cceb8498513a3ec8a1ad02fc48642902"
+      "specs": "d9bc033eee64c99af4313129459674c3cceb8498513a3ec8a1ad02fc48642902",
+      "genre": "fae2c17820a0cbff51e9a496463e2c522df9d71cca66d8d4bb135f4c402ca0ac"
     },
     "sources": [
       {
@@ -23726,8 +23748,8 @@
     "name": "NETGEAR M4250-40G8F-PoE+",
     "category": "network",
     "kind": "equipment",
-    "definition": "NETGEARのAV向けフルマネージドスイッチ M4250シリーズの1U機。PoE+対応の1G銅線40ポートと1G SFP 8ポートを持ち、PoE給電の上限は合計480W。",
-    "hash": "7f7d5343b28fddcbde111bb701aebb95c92a188ce47a517cbf0f13a28c9767a0",
+    "definition": "AV機器をつなぐことを前提に作られた、NETGEARの48ポートのネットワークスイッチ。40ポートからPoE+で給電でき、Danteなどの設定をプリセットで選べる。",
+    "hash": "2d50c6c5abcb0203a75c16b245926bca67711358e66341baddb24f077d53b1a1",
     "fields": {
       "id": "2c8ff405327aeaef9428a085636b62a337415649e14be56296344e35bcb2556c",
       "name": "f0dca9f5e33888fdfb5230cf249d4230fd88d58c70c134128ed82720ddb48d93",
@@ -23736,22 +23758,23 @@
       "aliases": "0f0b33e11aaa904c4afd4a3045062b6cb953583daf0730a333afbb30325e6dc1",
       "category": "57b8970d2bd78c559a08c62a134238a8ac9bc182c20322c4dcc7690ac409b200",
       "subcategory": "7d3b43f6695b7dd37965ec672b531a19c468391b0300d4da08ac2177772bc524",
-      "definition": "34f404b35b09dfaaa9b2aabd93ff872f5901e1c0790e38fe8b9d6c7ae4c7798a",
-      "detail": "e3d3466c11a728472ca2ec93b9a70622badfc7a8b2c02e7ccd39da12c177d11a",
-      "usage": "b0ec71c957c502b46150e47495f43634da1f36645a299bbfcf9675c71e2b8ddc",
-      "examples": "fe8bead92548f5cbaf63de665ecdb1223aa9e9ea94251858f8638670ad4e2c1c",
-      "pitfalls": "78267d5c2a8a8648e0c4bf0df71682a89708a47d1d077d63bb3ba6fbe4f15716",
+      "definition": "938dcc338d26d4e4e1f686867c944c739df69d23023e8c2c32060681520f1b5c",
+      "detail": "60f648c03e1de5367ecf5f315f46310cdc0e229a6ba5318f57c5decfd09ba84f",
+      "usage": "809fd1c1e6b24c99ef5da5fbc9d993c76278af91698f9f5835d27eb3ad63cd89",
+      "examples": "2246f68563a40595ee74822255c0ba4afe7952f70eda18f9c2aab8ed85993de0",
+      "pitfalls": "a526bb64aed33f8b3d36a7afa2cfa43104782527fe29e17a9130912bef057a1c",
       "japan": "cee063bd96e95151ae649c1673cb096c97e80430e90e15edefc3d1f46c801c4a",
       "us": "6f860a4cee4e3c3c679c133b33f62f011849b23868178cf43f7e0a7977844cba",
       "uk": "6f860a4cee4e3c3c679c133b33f62f011849b23868178cf43f7e0a7977844cba",
-      "note": "dda379d83f0c03b626b1557540364fb3c823869e9b6685d155a9f8220e488572",
+      "note": "ad15681cac70665a6e7d5a3d2296fcf6e2c4b3998abfcf5dcba4f0fa6ae49d7d",
       "related": "40b70297f09e52464255fd9566ee5334508d9c9dd832830401fb4936c3b15d5c",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "ee4d82775a80b68a99bd625c714e6382bc56df584b0fc3d388341ee35fa33100",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "9e4295266fa6adf24cb6fa2ba6c5633c6bee891ab3eb710b101c22125cea0c7d",
       "version": "a529807fa17e0dc3d81a3cc9afef6cf88a167e54be57261f18709b0969a5a9d5",
-      "specs": "df6ad02762d8088bf25fbd196d3862cc077e4120c33317e677b07f37d717470e"
+      "specs": "0379b55f0b268f046328142be662888a4bbcb9ae7346d785100e8e1bdf78ca21",
+      "genre": "94efbad3c3ac197418393d9ad20b39c4092b5d3f552139f68b3a088161f29e2a"
     },
     "sources": [
       {
@@ -24373,7 +24396,7 @@
     "category": "network",
     "kind": "equipment",
     "definition": "Dante 用の設定や光幹線の接続を考慮した Yamaha の L2 スイッチ製品群。",
-    "hash": "10c349b96fcdf03ceb1533768e37d80ee63113ce20d972dfb08ca070099b6b72",
+    "hash": "0530043455f1ba157eb226017a2fd4bd96dcf54319de7bbdad32243b9c27c595",
     "fields": {
       "id": "319d87b83ccb5bb6eff7b109d9159e078f1f182749d931aa3f37f96edbcea835",
       "name": "a6445875d4b82845490cece6680de0179a71db3a04185e67c1cc454c634b53b5",
@@ -24396,7 +24419,8 @@
       "sources": "1d880ff72cec13ba1c2a015b81683349a3f2c599150a300c1cb5d8654e12d60f",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "32e22abb29bb17217f058a4979c64a2773f330da14ba5b66df4d628e6d933128",
-      "specs": "240b1d66cc7a78a7b72e2275d3cd8f90104d0689f654c7642751375182947ae3"
+      "specs": "240b1d66cc7a78a7b72e2275d3cd8f90104d0689f654c7642751375182947ae3",
+      "genre": "94efbad3c3ac197418393d9ad20b39c4092b5d3f552139f68b3a088161f29e2a"
     },
     "sources": [
       {
@@ -24447,7 +24471,7 @@
     "category": "network",
     "kind": "equipment",
     "definition": "Neutrik のロック付き電源コネクター系列。屋外用途を意識した構造を持ち、従来系列とは仕様が異なる。",
-    "hash": "c68a2ad05897ae576776861863c18d145c919c67b48df5c2b27ddb40f7180398",
+    "hash": "e8096f73c28dcf2aa04aaf0f0365a3e4b9c6796b7236203e7b6d5a38b23d9ff1",
     "fields": {
       "id": "fd3ea86c0effba76baf06c6702c0d567290aa8132c5d437defb3c29e8424b306",
       "name": "d5125e40823c3dce4532ada713a9d5c39e0ce26711a1705ba5a928f5b038cd64",
@@ -24469,7 +24493,8 @@
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "173f2e7248453e75596dd78200376ac849a7c2560ed317a06a0f77bba2546947",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
-      "manufacturer": "d5a4c763af1d4ac1459f09ab8e1e5e11bea1bf7a724f703e8b1f5719ffb01ccf"
+      "manufacturer": "d5a4c763af1d4ac1459f09ab8e1e5e11bea1bf7a724f703e8b1f5719ffb01ccf",
+      "genre": "fae2c17820a0cbff51e9a496463e2c522df9d71cca66d8d4bb135f4c402ca0ac"
     },
     "sources": [
       {
@@ -25128,7 +25153,7 @@
     "category": "production",
     "kind": "equipment",
     "definition": "観客が装着し、自分の視線の近くへ字幕を表示するための眼鏡型の機器。",
-    "hash": "473b7fed9dae6be7a97ca95dc9fc368bfa2c78ed289a67ef5aef1b659b2248a9",
+    "hash": "47b3e52ae216c59dbee7ab4135e4bede181e5a0a599ec34be99a3e9a3f61c773",
     "fields": {
       "id": "186c323b32510a3e0fd254375fdbbf5892ec66943daaf1f5195c074c3c710307",
       "name": "8a1b81fd1919fd433d25b62d9ed33d1cf91a6234df6cf0ce36248921a9fb3a29",
@@ -25149,7 +25174,8 @@
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "detail": "38dd884f537a279ed0233e656ca553468f2e675a8da029e0b14ac570205fd1b4",
       "examples": "c1b7a6242c0be779caa7eafec8e314b3f027b2fee5c3e2d36eace3fd644890d1",
-      "pitfalls": "23e4168493c83f88d344f51bc92999116e8d9d01f7e4526b5d937fd674989095"
+      "pitfalls": "23e4168493c83f88d344f51bc92999116e8d9d01f7e4526b5d937fd674989095",
+      "genre": "ca9915fb686a1814f90f672215b29c99777c3131ee20de5187db811ab4514604"
     },
     "sources": [
       {
@@ -38045,7 +38071,7 @@
     "category": "stage",
     "kind": "equipment",
     "definition": "Creative Conners の舞台自動化システムに組み合わせる、停止系統等のための製品群。",
-    "hash": "3fd11ec5e7725b3e801e3b0082e3ea2cad36bd8f679bb3c1665ea23369070d11",
+    "hash": "d28fa423ae42917c5d81ef58920e312c9f40e3da4c356d82d53ab65305fd5ef3",
     "fields": {
       "id": "553c11f6c32dbf8f37ce4cac541fcfc2e1e5c05edf05f30d0b5dbecfc78c59ce",
       "name": "1f010ff8b18f7abd18111ede6724c4181c0322368c0e635335dc1cd44748a178",
@@ -38068,7 +38094,8 @@
       "examples": "3c2dd4723e40b656a0dabb62a3c40e705bcbff1310b638ee1fa1ed73cc8d7cae",
       "pitfalls": "4008c604f2ad5f4b8d21f193fc2614b8da2faf3b480cea6947d3fae7b43bb3b4",
       "manufacturer": "ec5dbf10eb5200de6b306480f73282d8520cfd1dd443a999f72dabcfc61a9565",
-      "version": "2bf175f9655e7bb7357b9f0a7c6051465a5ae701104ffe741b98e852c0e4d460"
+      "version": "2bf175f9655e7bb7357b9f0a7c6051465a5ae701104ffe741b98e852c0e4d460",
+      "genre": "694591ed461a43a175352913bd1237c5f7b50c258ade6667e706de9103968fa1"
     },
     "sources": [
       {
@@ -38470,7 +38497,7 @@
     "category": "stage",
     "kind": "equipment",
     "definition": "Wenger が展開する、可搬式の舞台床・ライザーのシステム。",
-    "hash": "a2452c1c6003e85d8782fc3c8677d4871899ce03cf7bf830a0fb2cd7f011650d",
+    "hash": "6a5fba6034fe18758017cf0803f20ff3a2aa2cb58e0ee137a8fb3b0e500ffc20",
     "fields": {
       "id": "692624d632b9e2feeeb1a5c06b34d6d10de3f1ae27bcf39e8296fad010444234",
       "name": "50606fccb28f01bdccc5a8fc12e8a04a410422f0201790909c97b43cd15d1e96",
@@ -38492,7 +38519,8 @@
       "detail": "175d1d5476a295fa7666114e5023b4b917c4a06298e5e07d6c3ec95ac9610e5c",
       "examples": "885e63bc82979bf32cd2a7a76d0f4ca1497343237bc048c100abef82df7c57cf",
       "pitfalls": "c9ae2ebde206d07835b58153e4aa1dd35a507343f3b13d3e9bcf716bf782a2c5",
-      "manufacturer": "79b0a62231684ce2f4bd65dab397e01c267b79da2c2a49260f18b548d0fcbf74"
+      "manufacturer": "79b0a62231684ce2f4bd65dab397e01c267b79da2c2a49260f18b548d0fcbf74",
+      "genre": "694591ed461a43a175352913bd1237c5f7b50c258ade6667e706de9103968fa1"
     },
     "sources": [
       {
@@ -39999,7 +40027,7 @@
     "category": "video",
     "kind": "equipment",
     "definition": "Blackmagic DesignのUHD映像スイッチャー。公式ページに80系統の12G-SDI入力などが示されるPlus型式。",
-    "hash": "7582f86cb13a8ebf9ba099efba47d93ac461d099e8095bd0a238a4fab7832875",
+    "hash": "924068b678e65c020d053e5a8b1e3ec021b4f16f1633acf89609843876c9a0c3",
     "fields": {
       "id": "9bf6085878f5718d140973bf0bb6a4357aabf3760f1c2bc6bba1630a5171abd3",
       "name": "f3260f88adf5fe4affd981f55fabde3c68dc8c591ee466433d5bbd94347cd473",
@@ -40022,7 +40050,8 @@
       "sources": "40641b4380fa81d66768eaec615cd72d3e8be311a8eca9ed01f9fa1bb52fa5bd",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "aef47216cbf91e6a876fc55c22eae3436e66377b1405c9901efd459c838b540e",
-      "specs": "818a22c86f44619953729d4b154c3fb3da095e5202d65ebfe2f0dcdcf159c21f"
+      "specs": "818a22c86f44619953729d4b154c3fb3da095e5202d65ebfe2f0dcdcf159c21f",
+      "genre": "81d57b96908ac3dd07bb36e24f53de3ddab5af885960b22d1537d81a0c941145"
     },
     "sources": [
       {
@@ -40141,7 +40170,7 @@
     "category": "video",
     "kind": "equipment",
     "definition": "Barco Pulse処理基盤を用いる3チップDLPの大規模会場向け投写機。公式仕様はネイティブ画素と4K UHD処理を分けて記載する。",
-    "hash": "d8a878df552833b36ff46bd3c77f349df0d9a9cd70da2e7ff41cf5e133aaf928",
+    "hash": "a9d30b639c8cfb961b95561e16a33acbd3fddd496695db295b695f344975ecf9",
     "fields": {
       "id": "4706b814f254820224cac386c5f42d450e513c1cb0616e3d9a88eef8f2b66519",
       "name": "460ffcd09c99cacfe294e948aff5d21f8cc17c92d8b171ebeb14223542229945",
@@ -40164,7 +40193,8 @@
       "sources": "f85e79ee5cd766d419f4eed0b727e10afd5c7f7adcb06c159df077be5e620bf7",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "2f6dadaa4bc700cbe3e2486a582b2882cc2e3e72c41dd2037eb6ebb54ca877ac",
-      "specs": "76ed904265ca6b47739df7bd5406b09afb739b9fea8381f3481bd554c94a5b7a"
+      "specs": "76ed904265ca6b47739df7bd5406b09afb739b9fea8381f3481bd554c94a5b7a",
+      "genre": "f41bd1e16126f5901f693883bcde6901657267c59899f95707916fa11c014cb7"
     },
     "sources": [
       {
@@ -40719,7 +40749,7 @@
     "category": "video",
     "kind": "equipment",
     "definition": "Blackmagic DesignのPCIe映像入出力カード。4系統の双方向12G-SDIとHDMI 2.1などを備える。",
-    "hash": "44f62418446860ea9259540970f55fcda85ce9f2a0ba218d01672c184d2c31b8",
+    "hash": "b36f2f42b46c8c1584fd2d036347199a1894ffe0093acfd89355af99ce0d0fc5",
     "fields": {
       "id": "48e1c2a78863a81e1d47652ccc774fe9ff6c9ffc99db69954d08e1d4ed85e99d",
       "name": "ed73bad707aeadcf02a5cbcdfe6a44095d704821bb57358b360be3e42bc22afd",
@@ -40742,7 +40772,8 @@
       "sources": "2fe513a81f895a743895d687026595dc4925062a9e441c797a3397b6220074d5",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "aef47216cbf91e6a876fc55c22eae3436e66377b1405c9901efd459c838b540e",
-      "specs": "b445df0cbf571b0432e17b8e3a3bd9df0923cb42a1e9465290c501f10aa8adb4"
+      "specs": "b445df0cbf571b0432e17b8e3a3bd9df0923cb42a1e9465290c501f10aa8adb4",
+      "genre": "bddde8615b9d37c1c0efacc58c90476bae9e8bcad37d344865a83eda735cda35"
     },
     "sources": [
       {
@@ -41575,7 +41606,7 @@
     "category": "video",
     "kind": "equipment",
     "definition": "ChristieのRGBレーザー・3DLP投写機。公式製品ページは50,000ルーメン、ネイティブ4Kの機種として紹介する。",
-    "hash": "9cf17fad5d44d7f73aa0706b2d997ef6612bc24d49fae7541b648a53ea13f96c",
+    "hash": "84128538e0cf2a74aacbff94d6dd97ba1f4881c52f8b1ec67e130846b13a73fb",
     "fields": {
       "id": "b533d3a1a317e8e5fa344a8dd9395cbd71305a0b6869ce68320f55f16fbb01fc",
       "name": "c242d86f6bb2596f0fa4a377bd569e76b64856f7bb4b26fb122da38e89a29a73",
@@ -41598,7 +41629,8 @@
       "sources": "f8ef5c3de86f7d8bc387f74f21241e3d8dad7a534bf13516a0194024dc1759a4",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "d60f7e655ad1e42ea309bf55e5bd004e211738f6af07851340ae014aa82bd5bd",
-      "specs": "41643169c49a2e61fd16333c8201608d4b46004111b6312c5835257bf5e107e1"
+      "specs": "41643169c49a2e61fd16333c8201608d4b46004111b6312c5835257bf5e107e1",
+      "genre": "f41bd1e16126f5901f693883bcde6901657267c59899f95707916fa11c014cb7"
     },
     "sources": [
       {
@@ -42917,7 +42949,7 @@
     "category": "video",
     "kind": "equipment",
     "definition": "MegapixelのLED映像処理基盤。公式にモジュール型入力、複数利用者の操作、APIや冗長化などの構成が示される。",
-    "hash": "50fba34c3a8c1a006e0fd4936e7da167c39552eb2dd5021ed4e6dedf462e4643",
+    "hash": "bc67af7547d0cd41d5a4ef615c0ecd1cabf2784bb25a60c2640bffac017edff4",
     "fields": {
       "id": "6339e2808ffab9e98313d4e51ea08015f81b8f7c7f5888900bd359c2fabcfc8f",
       "name": "00ed9e5b1ae3217a5151924f1cb7deec9f6bd8a0cf84067ad3030a0bd498a786",
@@ -42940,7 +42972,8 @@
       "sources": "77ee9d89b1a912db9f30d615f7b46394846adc45cf4046968d24a5a0512e12cf",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
       "manufacturer": "be128aca05e63eb950d5b8ec8a4069dd53dc53840e30942bd0676633324231a5",
-      "specs": "eeef93ce9fecc7bbbf9125399c0021447c75097708ec755a3a784eae96699add"
+      "specs": "eeef93ce9fecc7bbbf9125399c0021447c75097708ec755a3a784eae96699add",
+      "genre": "81d57b96908ac3dd07bb36e24f53de3ddab5af885960b22d1537d81a0c941145"
     },
     "sources": [
       {

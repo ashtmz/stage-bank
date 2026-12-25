@@ -4,6 +4,7 @@ const paths = {
   music: <><path d="M9 18V5l12-3v13M9 8l12-3"/><ellipse cx="6" cy="19" rx="3" ry="2"/><ellipse cx="18" cy="16" rx="3" ry="2"/></>,
   network: <><rect x="8" y="2" width="8" height="5" rx="1"/><rect x="1" y="17" width="6" height="5" rx="1"/><rect x="17" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M4 17v-5h16v5"/></>,
   book: <><path d="M12 5C8 2 4 3 2 4v16c4-2 7-1 10 1 3-2 6-3 10-1V4c-2-1-6-2-10 1Z"/><path d="M12 5v16"/></>,
+  equipment: <><rect x="2" y="5" width="20" height="6" rx="1"/><rect x="2" y="13" width="20" height="6" rx="1"/><path d="M6 8h.1M6 16h.1M10 8h8M10 16h8"/></>,
   list: <><path d="M8 5h13M8 12h13M8 19h13"/><path d="M3 5h.1M3 12h.1M3 19h.1"/></>,
   bookmark: <path d="M6 3h12v19l-6-4-6 4V3Z"/>,
   stage: <><path d="M3 3h18v18M3 3v18M3 5c0 7 3 9 6 9V3m12 2c0 7-3 9-6 9V3M3 21l6-7M21 21l-6-7"/></>,

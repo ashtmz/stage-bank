@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
-import { categories, kinds, normalize } from '../src/library.js';
+import { categories, equipmentGenres, kinds, normalize } from '../src/library.js';
 
 const directory = new URL('../src/data/', import.meta.url);
 const files = (await readdir(directory)).filter((f) => f.endsWith('.json'));
@@ -28,6 +28,8 @@ for (const term of terms) {
   if (term.specs) assert.ok(Array.isArray(term.specs) && term.specs.every((s) => s.label && typeof s.label === 'string' && s.value && typeof s.value === 'string'), `Specs: ${term.id}`);
   for (const key of ['verifiedAt','announcedAt']) if (term[key]) assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(term[key]) && term[key] <= date, `Date: ${term.id}.${key}`);
   if (['equipment','feature'].includes(term.kind)) assert.ok(term.verifiedAt, `Missing verifiedAt: ${term.id}`);
+  if (term.kind === 'equipment') assert.ok(equipmentGenres.includes(term.genre), `Equipment genre (add it to equipmentGenres in src/library.js if new): ${term.id} -> ${term.genre}`);
+  else assert.equal(term.genre, undefined, `genre is for equipment only: ${term.id}`);
   if (!originalIds.has(term.id)) assert.ok(term.detail?.length >= 80 && (term.examples?.length || term.pitfalls?.length), `New entry lacks detailed context: ${term.id}`);
 }
 assert.match(terms.find((t) => t.name === '上手').english, /stage left/i);

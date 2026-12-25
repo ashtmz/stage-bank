@@ -6907,7 +6907,8 @@
         "label": "通信",
         "value": "Multiverse無線DMX/RDM、NFC設定"
       }
-    ]
+    ],
+    "genre": "照明器具"
   },
   {
     "id": "lighting-etc-halcyon",
@@ -6960,7 +6961,8 @@
         "label": "光学",
         "value": "フレーミング、Trifusion"
       }
-    ]
+    ],
+    "genre": "照明器具"
   },
   {
     "id": "lighting-etc-augment",
@@ -7181,7 +7183,8 @@
         "label": "再生部",
         "value": "15モーターフェーダー、15エンコーダー再生部"
       }
-    ]
+    ],
+    "genre": "照明卓・制御"
   },
   {
     "id": "lighting-magicq-bounce",
@@ -7293,7 +7296,8 @@
         "label": "発光部",
         "value": "TE交換式LEDエンジン"
       }
-    ]
+    ],
+    "genre": "照明器具"
   },
   {
     "id": "lighting-robe-robospot",
@@ -7346,7 +7350,8 @@
         "label": "MDC",
         "value": "公式紹介：最大12灯体同時制御"
       }
-    ]
+    ],
+    "genre": "照明卓・制御"
   },
   {
     "id": "lighting-ayrton-rivale",
@@ -7404,7 +7409,8 @@
         "label": "動作",
         "value": "連続パン／チルト"
       }
-    ]
+    ],
+    "genre": "照明器具"
   },
   {
     "id": "video-disguise-renderstream",
@@ -7620,7 +7626,8 @@
         "label": "処理段",
         "value": "4 M/E"
       }
-    ]
+    ],
+    "genre": "映像スイッチャー・処理"
   },
   {
     "id": "video-decklink8kg2",
@@ -7678,7 +7685,8 @@
         "label": "HDMI",
         "value": "HDMI 2.1"
       }
-    ]
+    ],
+    "genre": "I/O・インターフェース"
   },
   {
     "id": "video-griffyn4k50",
@@ -7736,7 +7744,8 @@
         "label": "標準",
         "value": "4K / 60Hz。高レートはオプション条件あり"
       }
-    ]
+    ],
+    "genre": "プロジェクター"
   },
   {
     "id": "video-barco-udm",
@@ -7794,7 +7803,8 @@
         "label": "公式光量",
         "value": "25,000 ANSI lm / 27,000 ISO lm"
       }
-    ]
+    ],
+    "genre": "プロジェクター"
   },
   {
     "id": "video-megapixel-helios",
@@ -7852,7 +7862,8 @@
         "label": "入力",
         "value": "モジュール構成に依存"
       }
-    ]
+    ],
+    "genre": "映像スイッチャー・処理"
   },
   {
     "id": "video-tessera-shuttersync",

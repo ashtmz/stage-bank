@@ -6231,7 +6231,8 @@
         "label": "MIXバス",
         "value": "48"
       }
-    ]
+    ],
+    "genre": "ミキサー・コンソール"
   },
   {
     "id": "audio-adpsm-equipment",
@@ -6289,7 +6290,8 @@
         "label": "方式",
         "value": "複数のデジタル・アナログ伝送モード（地域条件あり）"
       }
-    ]
+    ],
+    "genre": "ワイヤレス・IEM"
   },
   {
     "id": "audio-anx4-receiver",
@@ -6344,7 +6346,8 @@
         "label": "音声出力",
         "value": "Dante / AES67"
       }
-    ]
+    ],
+    "genre": "ワイヤレス・IEM"
   },
   {
     "id": "audio-spectera-equipment",
@@ -6401,7 +6404,8 @@
         "label": "SEK",
         "value": "IEMとマイク／ラインを同時に扱う双方向パック"
       }
-    ]
+    ],
+    "genre": "ワイヤレス・IEM"
   },
   {
     "id": "audio-quantum852",
@@ -6458,7 +6462,8 @@
         "label": "AUX・サブグループ",
         "value": "192バス"
       }
-    ]
+    ],
+    "genre": "ミキサー・コンソール"
   },
   {
     "id": "audio-ds100m-engine",
@@ -6516,7 +6521,8 @@
         "label": "I/Oサイズ",
         "value": "64×24 / 64×64 / 128×64（条件あり）"
       }
-    ]
+    ],
+    "genre": "スピーカー・音響処理"
   },
   {
     "id": "audio-l1-system",
@@ -6577,7 +6583,8 @@
         "label": "構成機種",
         "value": "L1：遠方用／L1D：近方を補う末端用。縦方向の曲率が異なる"
       }
-    ]
+    ],
+    "genre": "スピーカー・音響処理"
   },
   {
     "id": "audio-nadia-platform",
@@ -6635,7 +6642,8 @@
         "label": "ネットワーク・制御",
         "value": "Milan / OSC"
       }
-    ]
+    ],
+    "genre": "スピーカー・音響処理"
   },
   {
     "id": "audio-dvs-pro",
@@ -6697,7 +6705,8 @@
         "label": "PROのフロー",
         "value": "最大64"
       }
-    ]
+    ],
+    "genre": "ソフトウェア・サービス"
   },
   {
     "id": "audio-dante-director",
@@ -6755,7 +6764,8 @@
         "label": "区分",
         "value": "Standard / Professional"
       }
-    ]
+    ],
+    "genre": "ソフトウェア・サービス"
   },
   {
     "id": "audio-dante-connect",
@@ -6806,7 +6816,8 @@
         "label": "用途",
         "value": "現地Danteとクラウド制作間の音声接続"
       }
-    ]
+    ],
+    "genre": "ソフトウェア・サービス"
   },
   {
     "id": "audio-smaart-suite",
@@ -6860,7 +6871,8 @@
         "label": "分析",
         "value": "スペクトル・伝達関数・インパルス応答・SPL"
       }
-    ]
+    ],
+    "genre": "ソフトウェア・サービス"
   },
   {
     "id": "audio-dm7-comp-assist",
@@ -7359,7 +7371,8 @@
         "label": "Yamaha｜DM5 and R Series Utility I/O Announcement",
         "url": "https://www.yamaha.com/en/news_release/2026/26091001/"
       }
-    ]
+    ],
+    "genre": "ミキサー・コンソール"
   },
   {
     "category": "audio",
@@ -7427,7 +7440,8 @@
         "label": "Yamaha｜DM5 and R Series Utility I/O Announcement",
         "url": "https://www.yamaha.com/en/news_release/2026/26091001/"
       }
-    ]
+    ],
+    "genre": "I/O・インターフェース"
   },
   {
     "category": "audio",
@@ -7491,6 +7505,7 @@
         "label": "Yamaha｜DM Editor V2.0.1 for Mac",
         "url": "https://usa.yamaha.com/support/updates/dm_editor_mac.html"
       }
-    ]
+    ],
+    "genre": "ソフトウェア・サービス"
   }
 ]

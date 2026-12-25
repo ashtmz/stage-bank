@@ -11,6 +11,19 @@ export const categories = [
 ];
 export const kinds = [['all', 'すべての種類'], ['term', '用語'], ['technology', '技術'], ['equipment', '機材'], ['feature', '機能']];
 export const kindLabel = (kind) => kinds.find(([id]) => id === kind)?.[1] || '用語';
+// 機材（kind: equipment）は用語とは別のページで、ジャンルごとに表示する。
+export const sections = [['terms', '用語'], ['equipment', '機材']];
+export const isEquipment = (term) => term?.kind === 'equipment';
+export const sectionOf = (term) => isEquipment(term) ? 'equipment' : 'terms';
+export const OTHER_GENRE = 'その他';
+export const equipmentGenres = ['ミキサー・コンソール', 'ワイヤレス・IEM', 'スピーカー・音響処理', 'I/O・インターフェース', 'ソフトウェア・サービス', '照明器具', '照明卓・制御', 'プロジェクター', '映像スイッチャー・処理', 'ネットワークスイッチ', 'コネクター・ケーブル', '舞台機構・装置', '観劇サポート'];
+export const genreOf = (term) => (typeof term?.genre === 'string' && term.genre.trim()) || OTHER_GENRE;
+export function genreList(terms) {
+  const counts = new Map();
+  for (const term of terms) if (isEquipment(term)) counts.set(genreOf(term), (counts.get(genreOf(term)) || 0) + 1);
+  const order = (genre) => genre === OTHER_GENRE ? 999 : equipmentGenres.includes(genre) ? equipmentGenres.indexOf(genre) : 500;
+  return [...counts].map(([genre, count]) => ({ genre, count })).sort((a, b) => order(a.genre) - order(b.genre) || a.genre.localeCompare(b.genre, 'ja'));
+}
 export const categoryLabel = (id) => categories.find((c) => c.id === id)?.label || id;
 export const regions = [['all', 'すべて'], ['JP', '日本'], ['US', '米国'], ['UK', '英国'], ['EU', '欧州']];
 export const normalize = (value = '') => String(value).normalize('NFKC').toLowerCase()
@@ -31,14 +44,16 @@ export function additionalDetail(term) {
 export function makeIndex(term) {
   return normalize([term.name, term.reading, term.english, ...term.aliases, term.definition,
     categoryLabel(term.category), term.subcategory, term.japan, term.us, term.uk, term.europe || '', term.note,
-    term.detail || '', ...(term.examples || []), ...(term.pitfalls || []), term.manufacturer || '', term.version || '',
+    term.detail || '', ...(term.examples || []), ...(term.pitfalls || []), term.manufacturer || '', term.version || '', isEquipment(term) ? genreOf(term) : '',
     ...(term.specs || []).map((spec) => `${spec.label} ${spec.value}`), kindLabel(term.kind)].join(' '));
 }
 
-export function filterTerms(terms, { category = 'all', subgroup = '', region = 'all', kind = 'all', query = '', savedOnly = false, bookmarks = [], sort = 'category' } = {}) {
+export function filterTerms(terms, { section = 'all', genre = '', category = 'all', subgroup = '', region = 'all', kind = 'all', query = '', savedOnly = false, bookmarks = [], sort = 'category' } = {}) {
   const words = query.trim().split(/\s+/u).map(normalize).filter(Boolean);
   const saved = new Set(bookmarks);
   const result = terms.filter((term) =>
+    (section === 'all' || sectionOf(term) === section) &&
+    (!genre || (isEquipment(term) && genreOf(term) === genre)) &&
     (category === 'all' || term.category === category) &&
     (!subgroup || `${term.category}|${term.subcategory}` === subgroup) &&
     (region === 'all' || term.regions.includes(region)) &&
@@ -71,7 +86,7 @@ export function validateTerm(term) {
   if (!term.regions.every((r) => ['JP', 'US', 'UK', 'EU'].includes(r))) return false;
   if (term.europe !== undefined && !validString(term.europe)) return false;
   if (term.kind !== undefined && !kinds.some(([id]) => id !== 'all' && id === term.kind)) return false;
-  for (const key of ['detail', 'manufacturer', 'version', 'verifiedAt', 'announcedAt']) if (term[key] !== undefined && !validString(term[key])) return false;
+  for (const key of ['detail', 'manufacturer', 'version', 'verifiedAt', 'announcedAt', 'genre']) if (term[key] !== undefined && !validString(term[key])) return false;
   for (const key of ['examples', 'pitfalls']) if (term[key] !== undefined && !validArray(term[key])) return false;
   if (term.specs !== undefined && (!Array.isArray(term.specs) || !term.specs.every((s) => s && validString(s.label) && validString(s.value)))) return false;
   return Array.isArray(term.sources) && term.sources.every((source) => source && validString(source.label) && validString(source.url) && /^https?:\/\//i.test(source.url));

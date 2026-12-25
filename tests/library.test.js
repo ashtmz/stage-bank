@@ -216,3 +216,18 @@ test('追加用語の詳細と仕様をバックアップで保持し、不正�
   assert.deepEqual(parseBackup(serialize({customTerms:[rich]})).customTerms,[rich]);
   for (const overrides of [{kind:'unknown'},{specs:[{label:'仕様',value:4}]},{examples:'文字列だけ'},{detail:{bad:true}}]) assert.throws(()=>parseBackup(serialize({customTerms:[{...rich,...overrides}]})),/形式/);
 });
+
+test('機材は用語と別のページに分かれ、ジャンルで絞り込める', async () => {
+  const { genreList, sectionOf } = await import('../src/library.js');
+  const rows = [term(), term({ id: 'audio-console', kind: 'equipment', genre: 'ミキサー・コンソール' }), term({ id: 'network-switch-x', kind: 'equipment', category: 'network', genre: 'ネットワークスイッチ' }), term({ id: 'custom-gear', kind: 'equipment' }), term({ id: 'audio-processing', kind: 'feature' })];
+  assert.deepEqual(ids(filterTerms(rows, { section: 'terms' })), ['audio-fader', 'audio-processing']);
+  assert.deepEqual(ids(filterTerms(rows, { section: 'equipment' })), ['audio-console', 'network-switch-x', 'custom-gear']);
+  assert.deepEqual(ids(filterTerms(rows, { section: 'equipment', genre: 'ネットワークスイッチ' })), ['network-switch-x']);
+  assert.deepEqual(ids(filterTerms(rows, { section: 'equipment', genre: 'その他' })), ['custom-gear']);
+  assert.deepEqual(ids(filterTerms(rows, { query: 'ネットワークスイッチ' })), ['network-switch-x']);
+  assert.deepEqual(genreList(rows).map((g) => g.genre), ['ミキサー・コンソール', 'ネットワークスイッチ', 'その他']);
+  assert.equal(sectionOf(rows[1]), 'equipment');
+  assert.equal(sectionOf(undefined), 'terms');
+  assert.ok(validateTerm(term({ id: 'custom-a', kind: 'equipment', genre: '自作' })));
+  assert.ok(!validateTerm(term({ id: 'custom-b', kind: 'equipment', genre: 3 })));
+});

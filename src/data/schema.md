@@ -31,6 +31,15 @@ Descriptions must be original paraphrases, never copied. Data is a terminology r
 - version: exact version if source-verified; never imply latest without evidence
 - announcedAt: YYYY-MM-DD only when an official announcement supplies a precise date
 - verifiedAt: YYYY-MM-DD of actual source verification, not a release date
+- genre: required for kind equipment, one of `equipmentGenres` in src/library.js (add a new genre there when none fits). Equipment is shown on its own 機材 page, grouped by genre, separate from the term pages.
+
+## Equipment (機材) entries
+Write equipment for a reader who has not read the manual: reorganize, do not follow the manual's order or wording.
+- definition: what the device is and what it is for, in one or two plain sentences.
+- detail: what it is good at and how it differs from ordinary gear ("ひとことで言うと…" style is fine).
+- examples: practical how-to by situation (初めてつなぐとき, 複数台を使うとき …), each one line.
+- pitfalls: mistakes and similar models to avoid confusing, stated plainly.
+- specs: short plain labels, only the figures people actually check; group related values in one row.
 
 Wider stage scope includes costume (衣裳・メイク), music (楽器・音楽), network (電源・通信).
 New entries must include original detailed explanation and at least one practical example or distinction. Existing fields remain required. Sources must be actually consulted primary sources. Shared terminology is not evidence of regional differences. Do not describe a legacy product as a current release. Distinguish an announced feature from one available in a published release. Main stages/audio/lighting/video/production/safety remain original categories. Add data files containing arrays only under src/data; no metadata objects there.

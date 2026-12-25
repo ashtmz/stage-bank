@@ -4,7 +4,7 @@ import Icon from '../Icon.jsx';
 import releases from '../content/updates.json';
 import status from '../content/update-status.json';
 
-const fieldLabels = { name:'名称', reading:'読み', english:'英語', aliases:'別名', definition:'意味', detail:'詳しい説明', examples:'使用場面', pitfalls:'注意点', specs:'仕様', sources:'出典', japan:'日本の呼称', us:'米国の呼称', uk:'英国の呼称', europe:'欧州の呼称', note:'補足', related:'関連語', category:'分野', subcategory:'小分類', kind:'種類', manufacturer:'メーカー', version:'版・バージョン', announcedAt:'発表日', usage:'使用例', regions:'使用地域' };
+const fieldLabels = { name:'名称', reading:'読み', english:'英語', aliases:'別名', definition:'意味', detail:'詳しい説明', examples:'使用場面', pitfalls:'注意点', specs:'仕様', sources:'出典', japan:'日本の呼称', us:'米国の呼称', uk:'英国の呼称', europe:'欧州の呼称', note:'補足', related:'関連語', category:'分野', subcategory:'小分類', kind:'種類', manufacturer:'メーカー', version:'版・バージョン', announcedAt:'発表日', usage:'使用例', regions:'使用地域', genre:'機材のジャンル' };
 const pageSize = 60;
 export default function UpdatesView({ allTerms, onSelect, initialId, onReleaseChange }) {
   const initialRelease = releases.find((r) => r.id === initialId) || releases[0];

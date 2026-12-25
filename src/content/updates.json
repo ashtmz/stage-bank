@@ -2,23 +2,548 @@
   {
     "id": "2026-12-26-01",
     "date": "2026-12-26",
-    "title": "NETGEAR M4250-40G8F-PoE+ を追加",
-    "summary": "電源・通信の通信機器・管理に、NETGEAR M4250-40G8F-PoE+（GSM4248P）の仕様・AV向け機能・初期アクセスと更新方法を追加しました。",
+    "title": "機材ページを分離し、NETGEAR M4250-40G8F-PoE+ を追加",
+    "summary": "機材を用語と別の「機材」ページに分け、ジャンル別（13分類）に表示するようにしました。既存の機材33件にジャンルを付け、NETGEAR M4250-40G8F-PoE+ を特徴・主な仕様・使い方・注意点の順でわかりやすく整理して追加しました。",
     "type": "update",
     "total": 1229,
-    "contentHash": "1f4c3e695d5721e6d7ffb78b1defe1c5deb76e130fd6d6bef1aa2b31a220ac70",
+    "contentHash": "7521c90a9a4506bda9223a3f063d5daa20a066400f945258f35855c516f73205",
     "added": [
       {
         "id": "network-netgear-m4250-40g8f",
         "name": "NETGEAR M4250-40G8F-PoE+",
         "category": "network",
         "kind": "equipment",
-        "summary": "NETGEARのAV向けフルマネージドスイッチ M4250シリーズの1U機。PoE+対応の1G銅線40ポートと1G SFP 8ポートを持ち、PoE給電の上限は合計480W。"
+        "summary": "AV機器をつなぐことを前提に作られた、NETGEARの48ポートのネットワークスイッチ。40ポートからPoE+で給電でき、Danteなどの設定をプリセットで選べる。"
       }
     ],
-    "changed": [],
+    "changed": [
+      {
+        "id": "audio-adpsm-equipment",
+        "name": "Axient Digital PSM",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Shureのデジタルインイヤーモニターシステム。送信・受信と運用モードを組み合わせて、舞台上の出演者へ音声を届ける。",
+        "previousName": "Axient Digital PSM",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-anx4-receiver",
+        "name": "ANX4",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Shureの多チャンネル無線受信機。Axient DigitalまたはULX-Dの対応モードとチャンネルライセンスを使って、必要数を構成する。",
+        "previousName": "ANX4",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-dante-connect",
+        "name": "Dante Connect",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Danteネットワークとクラウド制作環境を結ぶためのAudinateのソリューション群。会場の音声を離れた制作処理へ受け渡す構成で使う。",
+        "previousName": "Dante Connect",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-dante-director",
+        "name": "Dante Director",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "複数のDante機器や拠点を、クラウドを使って監視・管理するAudinateのサービス。論理的なグループ、権限、状態の確認などを扱う。",
+        "previousName": "Dante Director",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-dm-editor",
+        "name": "DM Editor",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "DM7とDM5シリーズのオンライン操作とオフライン設定に対応するYamahaのWindows・Mac用アプリ。旧DM7 Editorとの名称の違いにも注意する。",
+        "previousName": "DM Editor",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-dm5-series",
+        "name": "DM5シリーズ",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Yamahaが二〇二六年九月に発表したデジタルミキサー群。DM5とDM5 Compactがあり、入力処理数や本体アナログ入力などが異なる。",
+        "previousName": "DM5シリーズ",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-dm7-console",
+        "name": "DM7",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Yamahaのデジタルミキサー。DM7とDM7 Compactで入力処理数や本体入出力などが異なり、シリーズ内でも仕様を区別して扱う。",
+        "previousName": "DM7",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-ds100m-engine",
+        "name": "DS100M",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "d&b Soundscapeで使う、MilanとMADIに対応した音声マトリクス・処理エンジン。オブジェクト位置と出力系統の計算に使う。",
+        "previousName": "DS100M",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-dvs-pro",
+        "name": "Dante Virtual Soundcard PRO",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "コンピューターの有線ネットワークをDanteの音声入出力として使うソフトウェアのPRO版。OSの音声方式を介してDAWなどと接続する。",
+        "previousName": "Dante Virtual Soundcard PRO",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-l1-system",
+        "name": "L-Acoustics L1",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "L-Acousticsの大規模公演向けラインソースシステム。PULS技術と、対応するアンプリファイドコントローラーによる制御を組み合わせる。",
+        "previousName": "L-Acoustics L1",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-nadia-platform",
+        "name": "NADIA",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Meyer SoundのConstellation向けネットワーク音声処理・分配基盤。アクティブな室内音響と空間音響の処理経路を扱う。",
+        "previousName": "NADIA",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-quantum852",
+        "name": "Quantum852",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "DiGiCoの大規模デジタルミキシングコンソール。Quantumの信号処理と多数の入力・バスを持ち、大規模ライブや上演の系統構成に使う。",
+        "previousName": "Quantum852",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-ruio16flx-d",
+        "name": "RUio16FLX-D",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Danteに対応したYamahaのフレキシブルI/Oラック。十六チャンネルをアナログ入力、アナログ出力、AES/EBU出力の構成に割り当てる。",
+        "previousName": "RUio16FLX-D",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-smaart-suite",
+        "name": "Smaart Suite",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Rational Acousticsの音響測定ソフトウェア。スペクトル、伝達関数、インパルス応答、音圧ログなどを用いてシステムや空間を調べる。",
+        "previousName": "Smaart Suite",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "audio-spectera-equipment",
+        "name": "Spectera",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Sennheiserの広帯域・双方向のデジタルワイヤレスシステム。対応するベースステーション、アンテナ、送受信端末などで構成する。",
+        "previousName": "Spectera",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "lighting-ayrton-rivale",
+        "name": "Ayrton Rivale Profile",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "AyrtonのUltimateシリーズに属するプロファイル型ムービング。連続パン／チルトやフレーミングなどを備える。",
+        "previousName": "Ayrton Rivale Profile",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "lighting-etc-halcyon",
+        "name": "Halcyon Gold",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "ETCのHigh End Systemsブランドのフレーミング型ムービング。Halcyonシリーズの一機種として公式資料を確認できる。",
+        "previousName": "Halcyon Gold",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "lighting-etc-s4s3",
+        "name": "Source Four LED Series 3 Lustr X8",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "ETCの8色LEDエンジンを用いるプロファイル系灯体。Series 3には別の白色向け構成もあるため型式を分ける。",
+        "previousName": "Source Four LED Series 3 Lustr X8",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "lighting-mq500mplus",
+        "name": "MagicQ MQ500M+",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "ChamSysのStadiumシリーズ照明卓。公式製品ページには外部処理器なしの400ユニバース対応などが記載される。",
+        "previousName": "MagicQ MQ500M+",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "lighting-robe-iforte",
+        "name": "iFORTE LTX WB",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "RobeのIP65対応ムービングライト。確認時の旧iFORTE LTXページはLTX WBの公式ページへ転送される。",
+        "previousName": "iFORTE LTX WB",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "lighting-robe-robospot",
+        "name": "Robe RoboSpot",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "対応するムービングなどを離れた場所から追尾操作するRobeのシステム。カメラ画像と操作部を組み合わせて使う。",
+        "previousName": "Robe RoboSpot",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "network-mini",
+        "name": "etherCON Mini NE8MRC",
+        "category": "network",
+        "kind": "equipment",
+        "summary": "標準的な RJ45 プラグに機械的な保護を追加する Neutrik の小型キャリア製品。",
+        "previousName": "etherCON Mini NE8MRC",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "network-swp2",
+        "name": "Yamaha SWP2シリーズ",
+        "category": "network",
+        "kind": "equipment",
+        "summary": "Dante 用の設定や光幹線の接続を考慮した Yamaha の L2 スイッチ製品群。",
+        "previousName": "Yamaha SWP2シリーズ",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "network-true1",
+        "name": "powerCON TRUE1 TOP",
+        "category": "network",
+        "kind": "equipment",
+        "summary": "Neutrik のロック付き電源コネクター系列。屋外用途を意識した構造を持ち、従来系列とは仕様が異なる。",
+        "previousName": "powerCON TRUE1 TOP",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "production-captionglasses",
+        "name": "字幕グラス",
+        "category": "production",
+        "kind": "equipment",
+        "summary": "観客が装着し、自分の視線の近くへ字幕を表示するための眼鏡型の機器。",
+        "previousName": "字幕グラス",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "stage-showstopper4",
+        "name": "Showstopper 4",
+        "category": "stage",
+        "kind": "equipment",
+        "summary": "Creative Conners の舞台自動化システムに組み合わせる、停止系統等のための製品群。",
+        "previousName": "Showstopper 4",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "stage-stagetek",
+        "name": "StageTek",
+        "category": "stage",
+        "kind": "equipment",
+        "summary": "Wenger が展開する、可搬式の舞台床・ライザーのシステム。",
+        "previousName": "StageTek",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "video-atme4kplus",
+        "name": "ATEM 4 M/E Constellation 4K Plus",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "Blackmagic DesignのUHD映像スイッチャー。公式ページに80系統の12G-SDI入力などが示されるPlus型式。",
+        "previousName": "ATEM 4 M/E Constellation 4K Plus",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "video-barco-udm",
+        "name": "Barco UDM-4K30",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "Barco Pulse処理基盤を用いる3チップDLPの大規模会場向け投写機。公式仕様はネイティブ画素と4K UHD処理を分けて記載する。",
+        "previousName": "Barco UDM-4K30",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "video-decklink8kg2",
+        "name": "DeckLink 8K Pro G2",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "Blackmagic DesignのPCIe映像入出力カード。4系統の双方向12G-SDIとHDMI 2.1などを備える。",
+        "previousName": "DeckLink 8K Pro G2",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "video-griffyn4k50",
+        "name": "Christie Griffyn 4K50-RGB",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "ChristieのRGBレーザー・3DLP投写機。公式製品ページは50,000ルーメン、ネイティブ4Kの機種として紹介する。",
+        "previousName": "Christie Griffyn 4K50-RGB",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "video-megapixel-helios",
+        "name": "Megapixel HELIOS",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "MegapixelのLED映像処理基盤。公式にモジュール型入力、複数利用者の操作、APIや冗長化などの構成が示される。",
+        "previousName": "Megapixel HELIOS",
+        "fields": [
+          "genre"
+        ]
+      }
+    ],
     "removed": [],
     "sources": [
+      {
+        "label": "Yamaha｜DM7 Specifications",
+        "url": "https://usa.yamaha.com/products/proaudio/mixers/dm7/specs.html"
+      },
+      {
+        "label": "Yamaha｜DM7 Firmware Downloads",
+        "url": "https://usa.yamaha.com/products/proaudio/mixers/dm7/downloads.html"
+      },
+      {
+        "label": "Shure｜Axient Digital PSM",
+        "url": "https://www.shure.com/en-US/products/in-ear-monitoring/adpsm"
+      },
+      {
+        "label": "Shure｜WMAS",
+        "url": "https://www.shure.com/en-US/wmas"
+      },
+      {
+        "label": "Shure｜ANX4",
+        "url": "https://www.shure.com/en-US/products/wireless-systems/anx/anx4?variant=ANX4LC"
+      },
+      {
+        "label": "Shure｜Axient Digital 1.6 Firmware Update",
+        "url": "https://www.shure.com/en-US/insights/axient-digital-the-industry-standard-that-keeps-evolving"
+      },
+      {
+        "label": "Sennheiser｜Spectera",
+        "url": "https://www.sennheiser.com/en-us/product-families/spectera"
+      },
+      {
+        "label": "DiGiCo｜Quantum852",
+        "url": "https://digico.biz/consoles/quantum852/"
+      },
+      {
+        "label": "DiGiCo｜SD & Quantum Software Reference",
+        "url": "https://support.digico.biz/hc/en-gb/article_attachments/25229331250961"
+      },
+      {
+        "label": "d&b audiotechnik｜DS100M",
+        "url": "https://www.dbaudio.com/global/en/products/processing-and-matrix/ds100m/"
+      },
+      {
+        "label": "d&b audiotechnik｜Soundscape Guide Book",
+        "url": "https://www.dbsoundscape.com/assets/products/downloads/ti/dbaudio-guidebook-soundscape-ti-501-en.pdf"
+      },
+      {
+        "label": "L-Acoustics｜L1 System",
+        "url": "https://l-acoustics.com/products/l1-system/"
+      },
+      {
+        "label": "CODA Audio｜Cardioid Deployments",
+        "url": "https://codaaudio.com/knowledge-base/cardioid-systems/"
+      },
+      {
+        "label": "Meyer Sound｜NADIA",
+        "url": "https://meyersound.com/product/nadia/"
+      },
+      {
+        "label": "Yamaha｜Spatial Audio Technology",
+        "url": "https://www.yamaha.com/en/tech-design/research/technologies/vireal/"
+      },
+      {
+        "label": "Audinate｜Dante Virtual Soundcard Datasheet",
+        "url": "https://www.getdante.com/docs/dante-virtual-soundcard-datasheet"
+      },
+      {
+        "label": "Audinate｜Dante Virtual Soundcard",
+        "url": "https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/"
+      },
+      {
+        "label": "Audinate｜Dante Director",
+        "url": "https://www.getdante.com/products/network-management/dante-director/"
+      },
+      {
+        "label": "Dante｜Information for Network Administrators",
+        "url": "https://www.getdante.com/wp-content/uploads/2025/12/Information-for-Network-Admins-v6.pdf"
+      },
+      {
+        "label": "Audinate｜Dante Connect",
+        "url": "https://www.getdante.com/products/network-management/dante-connect/"
+      },
+      {
+        "label": "Rational Acoustics｜Smaart Suite Features",
+        "url": "https://www.rationalacoustics.com/pages/smaart-suite-features"
+      },
+      {
+        "label": "Rational Acoustics｜About Smaart",
+        "url": "https://www.rationalacoustics.com/pages/about-smaart"
+      },
+      {
+        "label": "Yamaha｜DM5 Specifications",
+        "url": "https://usa.yamaha.com/products/proaudio/mixers/dm5/specs.html"
+      },
+      {
+        "label": "Yamaha｜DM5 Overview",
+        "url": "https://usa.yamaha.com/products/proaudio/mixers/dm5/index.html"
+      },
+      {
+        "label": "Yamaha｜DM5 and R Series Utility I/O Announcement",
+        "url": "https://www.yamaha.com/en/news_release/2026/26091001/"
+      },
+      {
+        "label": "Yamaha｜RUio16FLX-D Overview",
+        "url": "https://usa.yamaha.com/products/proaudio/interfaces/ruio16flx-d/index.html"
+      },
+      {
+        "label": "Yamaha｜RUio16FLX-D Specifications",
+        "url": "https://uk.yamaha.com/en/audio/portable-pa/products/mixers/ruio16flx-d/specs.html"
+      },
+      {
+        "label": "Yamaha｜DM Editor Overview",
+        "url": "https://usa.yamaha.com/products/proaudio/software/dm-editor/index.html"
+      },
+      {
+        "label": "Yamaha｜DM Editor V2.0.1 for Mac",
+        "url": "https://usa.yamaha.com/support/updates/dm_editor_mac.html"
+      },
+      {
+        "label": "ETC｜Source Four LED Series 3 Features",
+        "url": "https://www.etcconnect.com/Products/Lighting-Fixtures/Source-Four-LED-Series-3/Features.aspx"
+      },
+      {
+        "label": "ETC｜Halcyon Features",
+        "url": "https://www.etcconnect.com/Products/Automated-Lighting/Halcyon/Features.aspx"
+      },
+      {
+        "label": "ChamSys｜MagicQ MQ500M+ Stadium Console",
+        "url": "https://chamsyslighting.com/product/magicq-mq500mplus-stadium-console/"
+      },
+      {
+        "label": "Robe｜iFORTE LTX WB",
+        "url": "https://www.robe.cz/iforte-ltx-wb"
+      },
+      {
+        "label": "Robe｜RoboSpot",
+        "url": "https://www.robe.cz/robospot"
+      },
+      {
+        "label": "Ayrton｜Rivale Profile",
+        "url": "https://www.ayrton.eu/produit/rivale-profile/"
+      },
+      {
+        "label": "Blackmagic Design｜ATEM Constellation",
+        "url": "https://www.blackmagicdesign.com/products/atemconstellation"
+      },
+      {
+        "label": "Blackmagic Design｜DeckLink 8K Pro G2 specifications",
+        "url": "https://www.blackmagicdesign.com/products/decklink/techspecs/W-DLK-45"
+      },
+      {
+        "label": "Christie｜Griffyn 4K50-RGB",
+        "url": "https://www.christiedigital.com/products/projectors/all-projectors/griffyn-series/griffyn-4k50-rgb/"
+      },
+      {
+        "label": "Barco｜UDM-4K30",
+        "url": "https://www.barco.com/en/product/udm-4k30"
+      },
+      {
+        "label": "Megapixel｜HELIOS",
+        "url": "https://megapixelvr.com/helios/"
+      },
+      {
+        "label": "Neutrik｜NAC3FX-W-TOP",
+        "url": "https://www.neutrik.com/en/product/nac3fx-w-top"
+      },
+      {
+        "label": "Neutrik｜etherCON Mini NE8MRC datasheet",
+        "url": "https://www.neutrik.com/en/NE8MRC-3.pdf"
+      },
+      {
+        "label": "Yamaha｜SWP2 Features",
+        "url": "https://usa.yamaha.com/products/proaudio/network_switches/swp2/features.html"
+      },
       {
         "label": "NETGEAR｜M4250-40G8F-PoE+ (GSM4248P) 製品ページ",
         "url": "https://www.netgear.com/business/wired/switches/fully-managed/gsm4248p/"
@@ -46,6 +571,22 @@
       {
         "label": "NETGEAR｜Installing the Engage Controller",
         "url": "https://www.downloads.netgear.com/files/GDC/Managed_Switches/Documents/Installing-the-Engage-Controller.pdf"
+      },
+      {
+        "label": "Creative Conners・Showstopper 4 System",
+        "url": "https://creativeconners.com/products/showstopper3/"
+      },
+      {
+        "label": "Wenger・Staging Systems",
+        "url": "https://www.wengercorp.com/staging.php"
+      },
+      {
+        "label": "Czech National Theatre・Smart Caption Glasses",
+        "url": "https://www.narodni-divadlo.cz/en/ensembles/drama/smart-caption-glasses-and-mobile-phones"
+      },
+      {
+        "label": "Stagetext・Captioning and Surtitles FAQ",
+        "url": "https://www.stagetext.org/about-us/faqs/"
       }
     ]
   },

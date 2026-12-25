@@ -2376,7 +2376,8 @@
     ],
     "verifiedAt": "2026-11-03",
     "manufacturer": "Creative Conners",
-    "version": "4"
+    "version": "4",
+    "genre": "舞台機構・装置"
   },
   {
     "id": "stage-stagetek",
@@ -2418,7 +2419,8 @@
       "屋内向けと屋外向けなどの仕様を区別する。具体的な寸法や荷重は選定した製品の資料で確認する。"
     ],
     "verifiedAt": "2026-11-03",
-    "manufacturer": "Wenger"
+    "manufacturer": "Wenger",
+    "genre": "舞台機構・装置"
   },
   {
     "id": "costume-designer",
@@ -9010,7 +9012,8 @@
     "pitfalls": [
       "翻訳字幕とバリアフリー字幕のどちらを提供するかを明記する。サービスの利用可否は各会場の現在の案内で確認する。"
     ],
-    "verifiedAt": "2026-11-03"
+    "verifiedAt": "2026-11-03",
+    "genre": "観劇サポート"
   },
   {
     "id": "production-captitles",
