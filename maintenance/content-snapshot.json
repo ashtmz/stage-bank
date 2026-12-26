@@ -11235,6 +11235,77 @@
     ]
   },
   {
+    "id": "audio-ur4d",
+    "name": "UR4D",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "ShureのアナログワイヤレスUHF-Rシリーズの2チャンネル受信機。ワイヤレスマイク2本分の電波を1Uの本体1台で受け、卓へ音声を送る。生産終了品。",
+    "hash": "775b7d277b8118de5bff46fa3b83e9bc9d1d95d3939ca177285cddc4f955f8a3",
+    "fields": {
+      "id": "61281e039d7c00a30011912ba5f0196a994eeed386f93fcf567e3f7606a157da",
+      "name": "42246a14a61fbc8a4df6dea0137e56b73ea9554d2add23b6fa6ce1f3cd756ae1",
+      "reading": "481b14fffdacc212858637b9088f653a9e787560bc37b01f171fd84ac280da1b",
+      "english": "7dcf3776c8e45ec26821f1535c1ade6193941709887c6792f8d37f4bc03ae77b",
+      "aliases": "6a4389721599b5bb6fa4527a31d35050b565276d0178b57fd608141ac6ab87a9",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "aeda5c093d1784d5439ec6f504232354f1d05618bc78896a1f7443f1d522c35e",
+      "detail": "b279815bd94f077850641f09a235e12dcc2cc3675d47b7e7351b0e676a2e92fc",
+      "usage": "9432f24051c7e13c1e24a4e8a9dda453dd29f1f834ed0f712e4a2b3d1bc389ae",
+      "examples": "c21a484cc3c4159a2c08e262e82f23ab38d4bc8198dccb93d5c50dcf083a3ee6",
+      "pitfalls": "62a42b6bfb46a68caf1c54b31cbe0e2c7718ca1081c31608dc3903e6d334b5ba",
+      "japan": "5d86b6bba6161e4820e157f0649a0b39730f816e4a014aabeadd29ff6b9005cf",
+      "us": "f8a0945f46ed01a40160aaf8f97d79ea6917294e94e241e3c7aafab0bdeb4223",
+      "uk": "af01f5227d1b95d8f566f7147d1a67e166b591c87d53ef84c5cd7c4b04abb08e",
+      "note": "d5f1d26a5eda4958e654e6d617ea155067e7905e102f9e5e6269e529df7a8677",
+      "related": "d45672b1929d3995a14813f96fefa30fbcd09ceb70fd2874218abf67f5e02c2d",
+      "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
+      "sources": "403676039b956e557e30738d9c960bc550b37f9126830a46f44c49533167f8a9",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "758b5e6c8377990014b26e6e6ce5e243bbbe880cb63c9153537cccd6371f6a3a",
+      "specs": "6faa3fc5572a6c555a68dd307c941e9c16b4e38009abd270df5d694494b233dc",
+      "genre": "5046701fc3f30e88ee8415bb06bbe2942c0fbd933805821547bfd1b34830fe6d"
+    },
+    "sources": [
+      {
+        "label": "Shure｜UR4D+ デュアルチャンネルダイバーシティ受信機（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/uhf-r_wireless/ur4dp"
+      },
+      {
+        "label": "Shure｜UHF-R（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/uhf-r_wireless"
+      },
+      {
+        "label": "ヒビノ｜SHURE“UHF-R Wireless”ワイヤレスシステムを発表",
+        "url": "https://marketing.hibino.co.jp/news/863/"
+      },
+      {
+        "label": "Shure｜UHF-R ユーザーガイド（日本語）",
+        "url": "https://pubs.shure.com/view/guide/UHF-R/ja-JP.pdf"
+      },
+      {
+        "label": "Shure｜UHF-R Specification Sheet",
+        "url": "https://content-files.shure.com/Pubs/UHF/UHF-R_Spec_Sheet.pdf"
+      },
+      {
+        "label": "Shure｜UHF-R Plus Wireless Systems User Guide（レンタル会社掲載の写し）",
+        "url": "https://cdn.storm.rent/content/2020/06/Shure_UR4D_Manual.pdf"
+      },
+      {
+        "label": "Shure Japan｜B帯ワイヤレス機器（旧スプリアス規格）のお知らせ",
+        "url": "https://www.shure.com/ja-JP/support/wireless_announcement"
+      },
+      {
+        "label": "Shure Japan｜周波数移行について",
+        "url": "https://www.shure.com/ja-JP/support/frequencies"
+      },
+      {
+        "label": "総務省 北海道総合通信局｜旧スプリアス規格の無線設備への対応について",
+        "url": "https://www.soumu.go.jp/soutsu/hokkaido/denpasp.html"
+      }
+    ]
+  },
+  {
     "id": "audio-vbap-term",
     "name": "VBAP",
     "category": "audio",

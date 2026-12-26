@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-27-03",
+    "date": "2026-12-27",
+    "title": "UR4D（Shure UHF-R 2ch受信機）を機材に追加",
+    "summary": "Shure UHF-RのUR4D／UR4D+（国内-ABJ）を、国内で今使えるB型や生産終了を含めて整理し、機材ページに追加しました。",
+    "type": "update",
+    "total": 1238,
+    "contentHash": "2e997d1bc31975e341603c36a809d99446152bcb5ec1f06474138b9577b6da4a",
+    "added": [
+      {
+        "id": "audio-ur4d",
+        "name": "UR4D",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "ShureのアナログワイヤレスUHF-Rシリーズの2チャンネル受信機。ワイヤレスマイク2本分の電波を1Uの本体1台で受け、卓へ音声を送る。生産終了品。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Shure｜UR4D+ デュアルチャンネルダイバーシティ受信機（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/uhf-r_wireless/ur4dp"
+      },
+      {
+        "label": "Shure｜UHF-R（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/uhf-r_wireless"
+      },
+      {
+        "label": "ヒビノ｜SHURE“UHF-R Wireless”ワイヤレスシステムを発表",
+        "url": "https://marketing.hibino.co.jp/news/863/"
+      },
+      {
+        "label": "Shure｜UHF-R ユーザーガイド（日本語）",
+        "url": "https://pubs.shure.com/view/guide/UHF-R/ja-JP.pdf"
+      },
+      {
+        "label": "Shure｜UHF-R Specification Sheet",
+        "url": "https://content-files.shure.com/Pubs/UHF/UHF-R_Spec_Sheet.pdf"
+      },
+      {
+        "label": "Shure｜UHF-R Plus Wireless Systems User Guide（レンタル会社掲載の写し）",
+        "url": "https://cdn.storm.rent/content/2020/06/Shure_UR4D_Manual.pdf"
+      },
+      {
+        "label": "Shure Japan｜B帯ワイヤレス機器（旧スプリアス規格）のお知らせ",
+        "url": "https://www.shure.com/ja-JP/support/wireless_announcement"
+      },
+      {
+        "label": "Shure Japan｜周波数移行について",
+        "url": "https://www.shure.com/ja-JP/support/frequencies"
+      },
+      {
+        "label": "総務省 北海道総合通信局｜旧スプリアス規格の無線設備への対応について",
+        "url": "https://www.soumu.go.jp/soutsu/hokkaido/denpasp.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-02",
     "date": "2026-12-27",
     "title": "AXT400J（Shure Axient 2ch受信機）を機材に追加",

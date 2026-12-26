@@ -6895,6 +6895,140 @@
     "genre": "ワイヤレス・IEM"
   },
   {
+    "id": "audio-ur4d",
+    "name": "UR4D",
+    "reading": "ゆーあーるふぉーでぃー",
+    "english": "Shure UHF-R UR4D",
+    "aliases": [
+      "UR4D+",
+      "UR4D-ABJ",
+      "UR4D+-ABJ",
+      "UHF-R 2ch受信機",
+      "UR4D Plus"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "ShureのアナログワイヤレスUHF-Rシリーズの2チャンネル受信機。ワイヤレスマイク2本分の電波を1Uの本体1台で受け、卓へ音声を送る。生産終了品。",
+    "detail": "ひとことで言うと「Axient DigitalやULX-Dより前の世代の、Shureの定番アナログ2ch受信機」。国内モデルは末尾が-ABJで、B型（806〜810MHz）と、当時のA型（797〜806MHz）・A2型（779〜788MHz）を1台で受けられる作りだった。2006年に国内発売。のちに出た「+」付きのUR4D+は、アンテナで受けた電波を次の受信機へ渡すRF分配出力を持ち、アンテナ1組を最大10台で共用できる。音はShure独自のAudio Reference Compandingで処理し、周波数のスキャン、送信機への赤外線同期、LAN経由のWireless Workbenchでの監視ができる。",
+    "usage": "劇場やホールに残っているUHF-Rの設備で、B型のワイヤレスマイク2本分を受けて卓へ送る。",
+    "examples": [
+      "初めてつなぐとき：送信機はB型のUR1-JBX（ボディーパック）かUR2-JBX（ハンドヘルド）を用意する。アンテナは背面のA・B入力につなぎ、ABJ帯に合うもの（1/2波長のUA820Aなど）を使う。",
+      "周波数を決めるとき：送信機の電源を切ってから、受信機1台ならChan Scan、LANでつないだ複数台ならGroup Scanで空いた組み合わせを選ぶ。決めたら送信機の赤外線窓を受信機に向けて同期する。",
+      "受信機を何台も並べるとき：UR4D+なら背面のRF分配出力で、アンテナ1組の電波を同じ帯の受信機へ順に渡せる（最大10台、2chなら20ch分）。それ以上はアンテナ分配器を使う。",
+      "卓へ送るとき：各チャンネルのXLR出力から送る。卓のマイク入力に入れるなら背面のMIC／LINEスイッチをMIC（30dB下がる）にし、出力レベル（0〜−32dB）で合わせる。ハムが出たらGNDリフトで1番ピンを切る。",
+      "本番中に見張るとき：前面のLEDで状態を見る。青いLEDが受信中の印で、どちらも消えると音が出ない。RFやAUDIOが赤なら入りすぎ。複数台はWireless Workbenchでまとめて見られる。",
+      "誤操作を防ぎたいとき：送信機は電源ロックと周波数ロック、受信機は前面の操作ロック（Util > Lock）をかけておく。"
+    ],
+    "pitfalls": [
+      "A帯（770〜806MHz）のラジオマイクは2019年3月31日で使えなくなった。-ABJの受信機でA型・A2型の周波数も選べるが、今の国内で運用できるのはB型（806〜810MHz）だけ。",
+      "B型は4MHz幅しかないため、同時に使える本数は少ない。本数が要る場面は、ホワイトスペース帯や1.2GHz帯の機種（ULX-D、Axient Digitalなど）を考える。",
+      "Shure日本は、UR1 JBX・UR2 JBXの一部の認証番号の個体を旧スプリアス規格の機器として挙げ、ULX-DやAXT Digitalへの置き換えを案内している。旧スプリアス規格の機器は、ほかの無線局の妨げにならない場合に限り使える扱い。送信機の認証番号を確かめる。",
+      "RF分配出力があるのは「+」付きのUR4D+。無印のUR4Dで同じ使い方ができるとは限らない。",
+      "カスケードする受信機はすべて同じ帯（ABJならABJ）にそろえる。途中の受信機の電源が切れていると、その先の受信機へ電波が渡らない。",
+      "H4、J5、L3、G1など海外向けの帯域の個体は別の製品で、国内では使えない。中古やレンタルでは型番の帯域記号を確かめる。",
+      "アナログ方式なので、Danteなどのデジタル出力はない。Axient Digital（AD4D・AD4QJ-Z16など）やULX-Dとは送信機の互換もない。"
+    ],
+    "japan": "国内では型番の後に帯域記号を付け、「UR4D-ABJ」「UR4D+-ABJ」と書く。送信機はB型がJBX、当時のA型・A2型がA24。現場では「UHF-R」「UR4」と呼ぶこともある。",
+    "us": "Shure UR4D／UR4D+（UHF-R dual channel receiver）。帯域の記号と使える周波数は地域ごとに違い、国内の-ABJとは別の製品。",
+    "uk": "Shure UR4D／UR4D+。帯域の記号と使える周波数は地域ごとに違い、国内の-ABJとは別の製品。",
+    "note": "Shure日本のサイトではUHF-RとUR4D+が生産終了と表示されている（終了時期は確認できなかった）。仕様は国内発表資料、取扱説明書、仕様書による。旧スプリアス規格の扱いは総務省の最新情報で確かめる。",
+    "related": [
+      "AD4QJ-Z16",
+      "ANX4",
+      "ワイヤレスマイク",
+      "周波数コーディネーション",
+      "アンテナ分配",
+      "ダイバーシティー"
+    ],
+    "regions": [
+      "JP"
+    ],
+    "sources": [
+      {
+        "label": "Shure｜UR4D+ デュアルチャンネルダイバーシティ受信機（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/uhf-r_wireless/ur4dp"
+      },
+      {
+        "label": "Shure｜UHF-R（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/uhf-r_wireless"
+      },
+      {
+        "label": "ヒビノ｜SHURE“UHF-R Wireless”ワイヤレスシステムを発表",
+        "url": "https://marketing.hibino.co.jp/news/863/"
+      },
+      {
+        "label": "Shure｜UHF-R ユーザーガイド（日本語）",
+        "url": "https://pubs.shure.com/view/guide/UHF-R/ja-JP.pdf"
+      },
+      {
+        "label": "Shure｜UHF-R Specification Sheet",
+        "url": "https://content-files.shure.com/Pubs/UHF/UHF-R_Spec_Sheet.pdf"
+      },
+      {
+        "label": "Shure｜UHF-R Plus Wireless Systems User Guide（レンタル会社掲載の写し）",
+        "url": "https://cdn.storm.rent/content/2020/06/Shure_UR4D_Manual.pdf"
+      },
+      {
+        "label": "Shure Japan｜B帯ワイヤレス機器（旧スプリアス規格）のお知らせ",
+        "url": "https://www.shure.com/ja-JP/support/wireless_announcement"
+      },
+      {
+        "label": "Shure Japan｜周波数移行について",
+        "url": "https://www.shure.com/ja-JP/support/frequencies"
+      },
+      {
+        "label": "総務省 北海道総合通信局｜旧スプリアス規格の無線設備への対応について",
+        "url": "https://www.soumu.go.jp/soutsu/hokkaido/denpasp.html"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "Shure",
+    "specs": [
+      {
+        "label": "受信チャンネル",
+        "value": "2ch"
+      },
+      {
+        "label": "周波数帯（国内-ABJ）",
+        "value": "B型806〜810MHz（30ch）、A型797〜806MHz（71ch）、A2型779〜788MHz（71ch）。今使えるのはB型だけ"
+      },
+      {
+        "label": "対応送信機",
+        "value": "UR1・UR2（B型はJBX、A型・A2型はA24）、送信出力10mW"
+      },
+      {
+        "label": "変調方式",
+        "value": "FM（アナログ）、Audio Reference Companding"
+      },
+      {
+        "label": "受信感度",
+        "value": "−107dBm（12dB SINAD、UR4D）"
+      },
+      {
+        "label": "音声出力",
+        "value": "各chにXLR（バランス、最大+24dBu、MIC／LINE切替）とフォーン、前面にヘッドホン"
+      },
+      {
+        "label": "アンテナ",
+        "value": "入力A・B、給電DC12V・150mA。UR4D+はRF分配出力付き（最大10台）"
+      },
+      {
+        "label": "ネットワーク",
+        "value": "Ethernet（RJ-45）、USB。Wireless Workbench対応"
+      },
+      {
+        "label": "電源",
+        "value": "AC100〜240V 50/60Hz。UR4D+の消費電力12〜16W"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "1U、483 × 44 × 366 mm、5.0kg（UR4D+は5.1kg）"
+      }
+    ],
+    "genre": "ワイヤレス・IEM"
+  },
+  {
     "id": "audio-quantum852",
     "name": "Quantum852",
     "reading": "くあんたむはちごに",
