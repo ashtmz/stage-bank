@@ -16,7 +16,7 @@ export const sections = [['terms', '用語'], ['equipment', '機材']];
 export const isEquipment = (term) => term?.kind === 'equipment';
 export const sectionOf = (term) => isEquipment(term) ? 'equipment' : 'terms';
 export const OTHER_GENRE = 'その他';
-export const equipmentGenres = ['ミキサー・コンソール', 'ワイヤレス・IEM', 'スピーカー・音響処理', 'I/O・インターフェース', 'ソフトウェア・サービス', '照明器具', '照明卓・制御', 'プロジェクター', '映像スイッチャー・処理', 'ネットワークスイッチ', 'コネクター・ケーブル', '舞台機構・装置', '観劇サポート'];
+export const equipmentGenres = ['ミキサー・コンソール', 'ワイヤレス・IEM', 'スピーカー・音響処理', '測定機器', 'I/O・インターフェース', 'ソフトウェア・サービス', '照明器具', '照明卓・制御', 'プロジェクター', '映像スイッチャー・処理', 'ネットワークスイッチ', 'コネクター・ケーブル', '舞台機構・装置', '観劇サポート'];
 export const genreOf = (term) => (typeof term?.genre === 'string' && term.genre.trim()) || OTHER_GENRE;
 export function genreList(terms) {
   const counts = new Map();

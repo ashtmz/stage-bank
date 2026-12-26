@@ -7838,7 +7838,8 @@
       "ワードクロック",
       "マトリクス",
       "ラインアレイ",
-      "NADIA"
+      "NADIA",
+      "SIM"
     ],
     "regions": [
       "JP",
@@ -7914,6 +7915,115 @@
       }
     ],
     "genre": "スピーカー・音響処理"
+  },
+  {
+    "id": "audio-meyer-sim",
+    "name": "SIM",
+    "reading": "しむ",
+    "english": "Meyer Sound SIM (Source Independent Measurement)",
+    "aliases": [
+      "Source Independent Measurement",
+      "SIM 3",
+      "SIM3",
+      "SIM System II",
+      "SIM II",
+      "SIM-3022",
+      "シム"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "Meyer Soundの音響測定システム。卓やプロセッサーの出力（基準）と測定点の信号を比べて、スピーカーや客席での周波数特性と位相を測る。名前は「Source Independent Measurement（音源によらない測定）」の略。",
+    "detail": "ひとことで言うと「本番の音楽を流したままでも、スピーカーの状態を測れる測定器」。基準の信号と測定点の信号を比べて、その間で音がどう変わったか（伝達関数）を出すので、専用の試験信号がなくても測れる。1980年代半ばにMeyer Soundが始めた手法で、SIM System II（1991年）を経て、専用機のSIM 3になった。SIM 3は分析器SIM-3022に、ライン用（SIM-3088）・マイク用（SIM-3081）のスイッチャーをつないで、多くの測定点を切り替えて測る。製品としてはすでに販売を終えている。",
+    "usage": "PAのチューニングで、卓・プロセッサーの出力とマイクを比べ、スピーカーのEQ・ディレイ・音量を合わせるのに使う。",
+    "examples": [
+      "仕組みをつかむとき：基準（卓やEQの出力）と測定点（EQの後やマイク）の2つを比べ、その間で信号がどう変わったかを見る、と考える。",
+      "本番中に確かめるとき：演奏そのものを基準にして測れるので、客が入ってからの変化も追える。",
+      "マイクを動かすとき：ディレイファインダーでスピーカーとマイクの間の遅れを見つけ、時間を合わせてから測る。",
+      "測定点を増やすとき：ライン・マイクのスイッチャーをつなぎ、たくさんの経路を切り替えて測る。",
+      "GALAXYと組むとき：SIM 3バスでつなぐと、GALAXYの入出力がそのまま測定点になり、ラインスイッチャーの代わりになる。バスアドレスは初期値10（0〜14）で、Compassで設定する。",
+      "古い資料を読むとき：Meyer Soundのスピーカーやプロセッサーの資料に出てくる「SIM」は、この測定システムかその手法を指す。"
+    ],
+    "pitfalls": [
+      "SIM 3もSIM System IIも販売終了。Meyer Soundのサイトでは旧製品（Legacy）の扱いで、資料はZIPで配布されているだけ。",
+      "パソコンに入れるソフトではなく専用機。Smaartのようにノートパソコンだけでは測れない。SIM 3 Remoteは別のパソコンからSIM 3本体を操作するソフトで、本体なしでは何も測れず、同時につなげるのも1台だけ。",
+      "「音源によらない」は「どんな音でも全帯域を測れる」という意味ではない。音が出ていない帯域のデータは当てにならないので、コヒーレンス（測定の信頼度）を見て判断する。",
+      "GALAXYのSIM 3バス端子は装備している個体だけ。408にはループ用の2つ目の端子がない（816・816-AES3にはある）。",
+      "携帯電話のSIMカードとは関係ない。"
+    ],
+    "japan": "「SIM」と書き、「シム」と読まれる。",
+    "us": "SIM、SIM 3。",
+    "uk": "SIM、SIM 3。",
+    "note": "最初のSIMの登場年は資料により1984年と1986年で異なる。SIM IIはMeyer Soundの記事で1991年。SIM 3の発売年と販売終了の時期は公式資料で確認できなかった。SIM-3022の高さは資料で1Uと2Uが食い違うため載せていない。",
+    "related": [
+      "伝達関数",
+      "コヒーレンス",
+      "インパルス応答",
+      "測定マイク",
+      "Smaart Suite",
+      "GALAXY"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Meyer Sound｜Legacy Products（SIM 3、SIM System II）",
+        "url": "https://docs.meyersound.com/products/en/legacy.html"
+      },
+      {
+        "label": "Meyer Sound｜SIM II Inducted Into the TECnology Hall of Fame",
+        "url": "https://meyersound.com/video/sim-ii/"
+      },
+      {
+        "label": "Meyer Sound｜GALAXY Enclosures and I/O",
+        "url": "https://docs.meyersound.com/products/en/galaxy-enclosures-and-i-o.html"
+      },
+      {
+        "label": "Live Design｜Examining Meyer Sound's SIM 3",
+        "url": "https://www.livedesignonline.com/audio-examining-meyer-sound-s-sim-3"
+      },
+      {
+        "label": "Bob Hodas｜SIM FAQs",
+        "url": "https://www.bobhodas.com/sim-faqs.php"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "Meyer Sound",
+    "specs": [
+      {
+        "label": "世代",
+        "value": "SIM（1980年代半ば）→ SIM System II（1991年）→ SIM 3"
+      },
+      {
+        "label": "構成（SIM 3）",
+        "value": "分析器SIM-3022、ラインスイッチャーSIM-3088、マイクスイッチャーSIM-3081"
+      },
+      {
+        "label": "入力（SIM-3022）",
+        "value": "マイク2、ライン2"
+      },
+      {
+        "label": "測定",
+        "value": "伝達関数（振幅・位相・コヒーレンス）、スペクトラム、インパルス応答、ディレイファインダー、歪み（THD）"
+      },
+      {
+        "label": "性能（SIM 3）",
+        "value": "24bit変換、ダイナミックレンジ110dB超、伝達関数3系統を同時に表示"
+      },
+      {
+        "label": "接続",
+        "value": "SIM 3バスでGALAXYなどのプロセッサーを測定点として使える"
+      },
+      {
+        "label": "状態",
+        "value": "販売終了（Meyer Soundの旧製品一覧に掲載）"
+      }
+    ],
+    "genre": "測定機器"
   },
   {
     "id": "audio-dvs-pro",
