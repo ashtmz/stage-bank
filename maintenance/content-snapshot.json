@@ -1041,31 +1041,48 @@
     "name": "AVB",
     "category": "audio",
     "kind": "technology",
-    "definition": "Ethernet上で時間に制約のあるメディアを扱うためのIEEE規格群。時刻同期や帯域確保などを組み合わせて伝送を成立させる。",
-    "hash": "267d008914c74536d903dd34e47e0bce1ebdc22c77b23f5e2017d486eab3504d",
+    "definition": "Ethernetで音声や映像を途切れず決まった遅れで送るためのIEEE規格のまとまり。全機器の時計合わせと、通り道の帯域の予約を組み合わせて使う。",
+    "hash": "4694b94a7f16d15bfdcdefa42464b53b7e9d11aa2b2cc0340a6c64143ce7c617",
     "fields": {
       "id": "793c4953e5e5ef29e136e5da2b6db7a402f2388cd1a7aa391082b6e244c4fcd2",
       "name": "0b8a89300a299f85c1e0d53f0c8ac2eb56a2eda7e3e4a7b5d3ff19df1919d7fa",
       "reading": "68111f97dd48ddc6d57723ec877cf4911c14f6f9b4f9463564341cd5094e2ed9",
       "english": "a7638ad8005ad4ce245c1147e70e64045bfa60c5fd22359a636ce94f22032178",
-      "aliases": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "aliases": "598fd6a9d3938adedf07184187dab24b36a3b3635d3f7bbc8483cff9c1459479",
       "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
       "subcategory": "5522ee176d1c7a9da46206bfb534bc3b556a1b325d1648643d93e4483d942268",
-      "definition": "718e4494d9a3afc3e811130d7691a475ec586aff6c148b97c7942598a40202ea",
-      "usage": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "japan": "4072793e6e9556b26fa43a028b3f34748a17523be642d757ab0f1d26a9617ee0",
-      "us": "ab2caeab62a3ec3a131b1633ba9c898840e8c5ae7b6449a41e75f71ce4d726d8",
-      "uk": "ab2caeab62a3ec3a131b1633ba9c898840e8c5ae7b6449a41e75f71ce4d726d8",
-      "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "58232a0a2be0dac5374921598d7be65abdadd906b866d2d8052f5647bb6108ee",
+      "definition": "6d4cf8ba0c8a8987c9c660ad68bf630ad8650a3ef5bff500d671c4de90240223",
+      "usage": "58f3735b83c974ebe0c600d80e74ffcbce12f2a5357ff97ad0d87ec713d1f3fc",
+      "japan": "5e20e472611a922bbb951d76f2df124a0af04b97479ee763498828678397eb27",
+      "us": "91d0c48145c04a7f3d3d9545835c2aee9855812b9fff71a167c82bf30867e9b1",
+      "uk": "91d0c48145c04a7f3d3d9545835c2aee9855812b9fff71a167c82bf30867e9b1",
+      "note": "c5aead15ea36653434fd6f366e7881e93e700ac495a3b4a91c3905203cde7ad4",
+      "related": "f160db962307ce0abc1b1a228ddef20fd580f9d5531d89ed7dd689b7f69f2d70",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
-      "sources": "e79ebabaca9e2ba7cd4d3338d9d3501912e7493874fb23154cc7ff072eaad9f0",
+      "sources": "7f688188e28b33fddeb9945f5d86d313738aaf44fbe62c6bfb37d9fc0e6ebedc",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
-      "detail": "ca82a96390e4b7c30978c9dbe4e74f7e63d5ee1af8489f731a37d93441339eef",
-      "examples": "05698abec0b2c39920030a0bd3fbb09480715e6b444a4e5c0815192944475485",
-      "pitfalls": "23a6d80e0c1c2c18cb8048f90adecf1ff3eb392eae09e368c4e28c4597d5be7f"
+      "detail": "56a8d91d07a306d17bf45e19fa50b8bba0cf21c5133f2655e0bf110053ef29ec",
+      "specs": "f5f58b62b6e73545c0936fd23494ea633bbe1480b48eadd2d916fccfc5606ce6",
+      "examples": "3a536dde0446adf3468bdc72d3b5765b8184f6c1ea84809692854dfc8dcdfc9d",
+      "pitfalls": "b52c69244372ea05dd34ad0b9633b501aff9f6da5ec957ac2eef577132f2e39b"
     },
     "sources": [
+      {
+        "label": "IEEE 802.1｜Audio Video Bridging Task Group",
+        "url": "https://grouper.ieee.org/groups/802/1/pages/avbridges.html"
+      },
+      {
+        "label": "IEEE 802.1｜802.1BA Audio Video Bridging Systems",
+        "url": "https://grouper.ieee.org/groups/802/1/pages/802.1ba.html"
+      },
+      {
+        "label": "Meyer Sound｜AVB and Milan Overview",
+        "url": "https://docs.meyersound.com/products/en/avb-and-milan-overview.html"
+      },
+      {
+        "label": "Meyer Sound｜Managing AVB Networks",
+        "url": "https://docs.meyersound.com/products/en/user-guide---managing-avb-networks.html"
+      },
       {
         "label": "Luminex｜Milan-AVB",
         "url": "https://support.luminex.be/portal/en/kb/articles/avb-milan"
@@ -2593,7 +2610,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "Audinateが開発するネットワークを使った音声・映像の伝送技術。対応機器間でチャンネルの接続や同期を行う。",
-    "hash": "14c65438386b82369142ac0d7fb0473df1458a4f165cd0b14261ed0d414e309f",
+    "hash": "055efead968729656a7c6eae61c2e71cb600980747e2a7fee47874d4d942f867",
     "fields": {
       "id": "380bee2c1f1dd296f8d82675fbeecfe69e8c6bf2efd463347f5f144803a04e46",
       "name": "aaaa28d162c9b8b5cc130e26bbcea7e7df35f2287bdf66cc736415fd017b26e8",
@@ -2608,7 +2625,7 @@
       "us": "a310478d78e7d37c042f9afae57b007deafdb92fc92dc453764d70de72a9a1c4",
       "uk": "a310478d78e7d37c042f9afae57b007deafdb92fc92dc453764d70de72a9a1c4",
       "note": "117efe09e0752e5774df0a2fc8c771747c9304257ce55c468ed22027b587d165",
-      "related": "2bf7d7bff8e6ddcc3246711c30b93627acf96f6757525482f6abfa00176ef626",
+      "related": "1078b3e067afb7db34ec6a5acbbaebcfa48174237a5848355504390483b989bb",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "8500e0491e04cd873c87887128b034cefcf0bc7eb822349ef5aa95aacb68ff9f",
       "detail": "615059db4650a5c95452ba76080fa4799b98d0260434fcb2f45995ede3d9c68b",
@@ -24373,7 +24390,7 @@
     "category": "network",
     "kind": "technology",
     "definition": "ネットワーク上の機器の時刻や周波数の整合に使う精密な同期プロトコル。",
-    "hash": "e3d09ecf2b9bd9bd36824464e61e9eb81f92e994758515af8a56905542360492",
+    "hash": "3acd384a4f17a1017e47d201974a0dfd098c8edc62ff8e83c3f3d387c20606d6",
     "fields": {
       "id": "0d01a4390ea2f1ad2fb5ed8c0223dd61fa390b5cfba44aa1a9a2d8afc4dcb5ab",
       "name": "debfae3cecf506f73d6a7f941e44457d723bce242ee581fe881d601bac39cf0b",
@@ -24391,7 +24408,7 @@
       "us": "d54a663c6b5f2bc79c8b012c8247cce21d0af4cc50cd9bb6a93ff8c13838c6ff",
       "uk": "d54a663c6b5f2bc79c8b012c8247cce21d0af4cc50cd9bb6a93ff8c13838c6ff",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "related": "49b0b4ac67fea220ffc50088e611b9fc8913b28f609d503d8cde63ed16e118da",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "03f2c3abdf039504ead10efb959e497ebb0c867bcbdd4c33e30cc97fab49bc5f",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca"
@@ -24703,7 +24720,7 @@
     "category": "network",
     "kind": "technology",
     "definition": "複数の Ethernet 機器を接続し、フレームを適切なポートへ転送する装置。映像スイッチャーとは役割が異なる。",
-    "hash": "2319835f9c4b300945a3b2432483ee78c4f57cca9ca4df3c0c95430056e147d6",
+    "hash": "01b5769ae3256cca35cfb09e2eab2e840ed34c9c9b0460f1bdfc09c596241e73",
     "fields": {
       "id": "16e545f127109451346ba4603afbebb4ee00955f19282142281faeb0a74d2182",
       "name": "94efbad3c3ac197418393d9ad20b39c4092b5d3f552139f68b3a088161f29e2a",
@@ -24721,7 +24738,7 @@
       "us": "d48cb20f790262c082c4cebd456d8d796d2a0c5848a0253ad1c5ece72c602975",
       "uk": "d48cb20f790262c082c4cebd456d8d796d2a0c5848a0253ad1c5ece72c602975",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "e7f3ff91e8c10589dea70772f3c0d434c87b4c8ba49df67fb63b6b8ff9d95720",
+      "related": "f70832555bb703b364c72a86fcfee18e4f7d441aa30066b4be90468844bab2cc",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "6ddd144051d01098a4c6fa0a57984bbf19914e5f9ce9141e4190233992b288f9",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca"

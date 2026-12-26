@@ -1,5 +1,112 @@
 [
   {
+    "id": "2026-12-26-09",
+    "date": "2026-12-26",
+    "title": "AVB の用語ページを更新",
+    "summary": "AVB（Audio Video Bridging）を、仕組み・遅れと帯域の目安・Milanとの関係・Danteとの違い・注意点がわかるように書き直し、Dante・PTP・ネットワークスイッチから関連づけた。",
+    "type": "update",
+    "total": 1235,
+    "contentHash": "b6896d1dfec4048ad0a0a509278ce718b783c5146dfb0b3303ce97ee7b2e6073",
+    "added": [],
+    "changed": [
+      {
+        "id": "audio-avb-term",
+        "name": "AVB",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "Ethernetで音声や映像を途切れず決まった遅れで送るためのIEEE規格のまとまり。全機器の時計合わせと、通り道の帯域の予約を組み合わせて使う。",
+        "previousName": "AVB",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      },
+      {
+        "id": "audio-dante",
+        "name": "Dante",
+        "category": "audio",
+        "kind": "term",
+        "summary": "Audinateが開発するネットワークを使った音声・映像の伝送技術。対応機器間でチャンネルの接続や同期を行う。",
+        "previousName": "Dante",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "network-ptp",
+        "name": "PTP",
+        "category": "network",
+        "kind": "technology",
+        "summary": "ネットワーク上の機器の時刻や周波数の整合に使う精密な同期プロトコル。",
+        "previousName": "PTP",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "network-switch",
+        "name": "ネットワークスイッチ",
+        "category": "network",
+        "kind": "technology",
+        "summary": "複数の Ethernet 機器を接続し、フレームを適切なポートへ転送する装置。映像スイッチャーとは役割が異なる。",
+        "previousName": "ネットワークスイッチ",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Dante｜Information for Network Administrators",
+        "url": "https://www.getdante.com/wp-content/uploads/2025/12/Information-for-Network-Admins-v6.pdf"
+      },
+      {
+        "label": "IEEE 802.1｜Audio Video Bridging Task Group",
+        "url": "https://grouper.ieee.org/groups/802/1/pages/avbridges.html"
+      },
+      {
+        "label": "IEEE 802.1｜802.1BA Audio Video Bridging Systems",
+        "url": "https://grouper.ieee.org/groups/802/1/pages/802.1ba.html"
+      },
+      {
+        "label": "Meyer Sound｜AVB and Milan Overview",
+        "url": "https://docs.meyersound.com/products/en/avb-and-milan-overview.html"
+      },
+      {
+        "label": "Meyer Sound｜Managing AVB Networks",
+        "url": "https://docs.meyersound.com/products/en/user-guide---managing-avb-networks.html"
+      },
+      {
+        "label": "Luminex｜Milan-AVB",
+        "url": "https://support.luminex.be/portal/en/kb/articles/avb-milan"
+      },
+      {
+        "label": "Milan AV｜Milan FAQs",
+        "url": "https://milanav.com/milan-faqs/"
+      },
+      {
+        "label": "Audinate｜How does Dante clocking work?",
+        "url": "https://support.getdante.com/hc/en-gb/articles/5508293251743-How-does-Dante-clocking-work"
+      },
+      {
+        "label": "Yamaha｜ネットワーク設計",
+        "url": "https://usa.yamaha.com/products/contents/proaudio/docs/dante_network_design_guide/101_network_switches.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-08",
     "date": "2026-12-26",
     "title": "5C-FW を追加",

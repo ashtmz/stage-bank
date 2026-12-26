@@ -571,7 +571,9 @@
     "us": "Precision Time Protocol。",
     "uk": "Precision Time Protocol。",
     "note": "",
-    "related": [],
+    "related": [
+      "AVB"
+    ],
     "regions": [
       "JP",
       "US",
@@ -1575,7 +1577,8 @@
     "related": [
       "IPアドレス",
       "VLAN",
-      "QoS"
+      "QoS",
+      "AVB"
     ],
     "regions": [
       "JP",

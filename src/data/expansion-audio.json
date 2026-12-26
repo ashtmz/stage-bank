@@ -4702,18 +4702,28 @@
     "name": "AVB",
     "reading": "えーぶいびー",
     "english": "Audio Video Bridging",
-    "aliases": [],
+    "aliases": [
+      "Audio Video Bridging",
+      "IEEE 802.1 AVB"
+    ],
     "category": "audio",
     "subcategory": "デジタル音声伝送",
-    "definition": "Ethernet上で時間に制約のあるメディアを扱うためのIEEE規格群。時刻同期や帯域確保などを組み合わせて伝送を成立させる。",
-    "usage": "",
-    "japan": "日本の音響資料では「AVB」などの表記を使う。",
-    "us": "Audio Video Bridging。技術・製品名の意味で使用。",
-    "uk": "Audio Video Bridging。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "Ethernetで音声や映像を途切れず決まった遅れで送るためのIEEE規格のまとまり。全機器の時計合わせと、通り道の帯域の予約を組み合わせて使う。",
+    "usage": "卓からスピーカー用プロセッサーやアンプまでを、Milan対応機器とAVB対応スイッチでつないで音を送る。",
+    "japan": "「AVB」と略して使う。Milanと合わせて「Milan-AVB」と書く資料もある。",
+    "us": "Audio Video Bridging。略称のAVBで使用。",
+    "uk": "Audio Video Bridging。略称のAVBで使用。",
+    "note": "AVBは規格のまとまりの名前で、機器どうしが実際につながるかはMilan対応やAvnu認証で確かめる。",
     "related": [
       "Milan",
-      "AES67"
+      "Dante",
+      "AES67",
+      "PTP",
+      "ネットワークスイッチ",
+      "VLAN",
+      "レイテンシー",
+      "DS100M",
+      "NETGEAR M4250-40G8F-PoE+"
     ],
     "regions": [
       "JP",
@@ -4722,6 +4732,22 @@
       "EU"
     ],
     "sources": [
+      {
+        "label": "IEEE 802.1｜Audio Video Bridging Task Group",
+        "url": "https://grouper.ieee.org/groups/802/1/pages/avbridges.html"
+      },
+      {
+        "label": "IEEE 802.1｜802.1BA Audio Video Bridging Systems",
+        "url": "https://grouper.ieee.org/groups/802/1/pages/802.1ba.html"
+      },
+      {
+        "label": "Meyer Sound｜AVB and Milan Overview",
+        "url": "https://docs.meyersound.com/products/en/avb-and-milan-overview.html"
+      },
+      {
+        "label": "Meyer Sound｜Managing AVB Networks",
+        "url": "https://docs.meyersound.com/products/en/user-guide---managing-avb-networks.html"
+      },
       {
         "label": "Luminex｜Milan-AVB",
         "url": "https://support.luminex.be/portal/en/kb/articles/avb-milan"
@@ -4732,14 +4758,46 @@
       }
     ],
     "kind": "technology",
-    "detail": "機器の音声形式や制御まで一つで指定する万能な製品規格ではない。プロ音響の相互運用を具体化するMilanなどの仕様と、ネットワーク側の対応を合わせて確認する必要がある。時間に制約のある通信を成立させるには、終端だけでなく通るスイッチ側の機能も関係する。メディアの予約と、利用者が行う音声接続の指定を区別する。",
+    "detail": "ひとことで言うと「スイッチ自身が音の通り道を予約してくれるネットワーク」。gPTP（IEEE 802.1AS）で全機器の時計をそろえ、SRPで送る前に経路の帯域を確保し、送出の整形で音のパケットが他の通信に押し出されないようにする。帯域が足りないときは接続そのものが成立しないため、本番中に音が欠けるより先に分かる。音の運び方と機器の発見・接続はIEEE 1722／1722.1が受け持ち、プロ音響で機器を混ぜて使うための条件はMilanがまとめている。規格を作ったIEEEのAVBグループは2012年にTSN（Time-Sensitive Networking）へ改名され、AVBは今その一部として扱われる。",
+    "specs": [
+      {
+        "label": "中身の規格",
+        "value": "時計合わせ IEEE 802.1AS（gPTP）、帯域予約と送出の整形 IEEE 802.1Q（SRP・FQTSS）、音の運び方 IEEE 1722、発見と接続 IEEE 1722.1"
+      },
+      {
+        "label": "遅れの目安",
+        "value": "Milanの初期値は2ms。1GbEで約12ホップ、100Mbpsで約7ホップまで（Meyer Soundの資料）"
+      },
+      {
+        "label": "予約できる帯域",
+        "value": "初期値でポートの75%まで。残りの25%は一般の通信に使える"
+      },
+      {
+        "label": "Milanの音声形式",
+        "value": "AAF、48kHzまたは96kHz、1本のストリームに1・2・4・6・8ch"
+      },
+      {
+        "label": "1GbEで流せる量の例",
+        "value": "75%予約時、48kHz/24bitで約440ch、96kHz/32bitで約200ch（Meyer Soundの資料）"
+      }
+    ],
     "examples": [
-      "音声ネットワークの基盤技術を整理する。"
+      "初めて組むとき：音が通るスイッチはすべてAvnu認証のAVB対応品にし、ケーブルを全部つないでから電源を入れる。",
+      "音をつなぐとき：Milan用のコントローラーで送り側（トーカー）と受け側（リスナー）を選ぶ。帯域が足りなければその場で失敗が知らされる。",
+      "止められない現場：Milanではプライマリとセカンダリの2つの独立したネットワークを組み、片方のケーブルやスイッチが落ちても音を止めない。",
+      "Dante機器が同じ会場にあるとき：予約されていない帯域は一般の通信に使えるので、同じスイッチに載せる設計もできる。ただし音どうしをつなぐには変換器が要る。"
     ],
     "pitfalls": [
-      "通常のEthernet端子があるだけで、AVBの必要な機能に対応するとは限らない。"
+      "LAN端子があるだけの機器や、QoSに対応した普通のスイッチではAVBは通らない。送り側と受け側の間のスイッチがすべてgPTPに対応している必要がある。",
+      "AVB対応とMilan対応は同じではない。古いAVB独自形式の機器とMilan（AAF形式）の機器は、ファームウェアによってはつながらない。",
+      "スイッチにMilan専用の認証はない。スイッチはAvnuのAVB認証を見て選ぶ。",
+      "VLANは手で設定しない。AVBの仕組みが自動で作る（多くはVLAN 2）。",
+      "時計の元（グランドマスター）は自動で選ばれる。途中でスイッチを足すと切り替わり、一瞬音が乱れることがある。",
+      "冗長構成で1台の機器を両方のネットワークにまたいでつなぐと、2系統の時計が1つにまとまり、冗長の意味がなくなる機器がある。",
+      "メディアコンバーターやSFPモジュールの中にはAVBのタイミングを崩すものがある。現場に持ち込む前に確かめる。",
+      "DanteやAES67とは時計の方式も音の運び方も違い、そのままでは音をやり取りできない。"
     ],
-    "verifiedAt": "2026-11-03"
+    "verifiedAt": "2026-12-26"
   },
   {
     "id": "audio-milan-term",
