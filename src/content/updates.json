@@ -1,5 +1,171 @@
 [
   {
+    "id": "2026-12-27-14",
+    "date": "2026-12-27",
+    "title": "フェイルオーバーの用語を追加",
+    "summary": "通信機器・管理にフェイルオーバーを追加。冗長や手動切り替えとの違い、Dante・Milan・ST 2022-7・PlayAUDIO1U・Axient・冗長電源の例、単一障害点などの注意点を整理し、関連項目からもたどれるようにした。",
+    "type": "update",
+    "total": 1248,
+    "contentHash": "ce05c861ea69a4932cb12903cb3d3542706f6445b116499e24ef1fc45458d464",
+    "added": [
+      {
+        "id": "network-failover",
+        "name": "フェイルオーバー",
+        "category": "network",
+        "kind": "technology",
+        "summary": "使っている系統が止まったとき、待っていた予備の系統へ機器が自動で切り替えて動き続けること。予備を持つこと（冗長）そのものではなく、予備へ移る動きを指す。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-dante-redundancy",
+        "name": "Dante冗長伝送",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "対応機器で同じ音声を独立した二つのネットワークへ送り、一方の経路障害に備えるDanteの仕組み。通常の二口スイッチ接続と異なる。",
+        "previousName": "Dante冗長伝送",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-milan-term",
+        "name": "Milan",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "AVBを土台に、メーカーの違うプロ音響機器どうしが確実につながるよう、音声形式・時計・接続・冗長の決まりをそろえた仕様。Avnu Allianceが管理し、認証制度がある。",
+        "previousName": "Milan",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-playaudio1u",
+        "name": "PlayAUDIO1U",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "iConnectivityのライブ再生用オーディオ／MIDIインターフェース（1U）。2台のパソコンをUSB-Cでつなぎ、メインが止まったら予備へ自動で切り替えて音を出し続ける。",
+        "previousName": "PlayAUDIO1U",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "network-ups",
+        "name": "UPS",
+        "category": "network",
+        "kind": "technology",
+        "summary": "商用電源の中断時などに、蓄えたエネルギーで機器へ電力を供給する装置。",
+        "previousName": "UPS",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "video-st2022-7",
+        "name": "ST 2022-7",
+        "category": "video",
+        "kind": "technology",
+        "summary": "同じメディアパケットを冗長な経路で受け、欠けた分を相互補完して連続した出力を得る保護切替の規格。",
+        "previousName": "ST 2022-7",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Milan AV｜Milan",
+        "url": "https://milanav.com/"
+      },
+      {
+        "label": "Milan AV｜Milan FAQs",
+        "url": "https://milanav.com/milan-faqs/"
+      },
+      {
+        "label": "Milan AV｜How does it work",
+        "url": "https://milanav.com/how-does-it-work/"
+      },
+      {
+        "label": "Milan AV｜Getting Started",
+        "url": "https://milanav.com/getting-started/"
+      },
+      {
+        "label": "Milan AV｜Certification",
+        "url": "https://milanav.com/certification/"
+      },
+      {
+        "label": "Milan AV｜Software",
+        "url": "https://milanav.com/software"
+      },
+      {
+        "label": "Avnu Alliance｜Milan Specification Consolidated Revision v1.2",
+        "url": "https://avnu.org/?p=6735"
+      },
+      {
+        "label": "Avnu Alliance｜Milan Certification（概要PDF）",
+        "url": "https://avnu.org/wp-content/uploads/2014/05/Avnu-Milan-Certification-One-Pager-FINAL.pdf"
+      },
+      {
+        "label": "Meyer Sound｜AVB and Milan Overview",
+        "url": "https://docs.meyersound.com/products/en/avb-and-milan-overview.html"
+      },
+      {
+        "label": "Meyer Sound｜Managing AVB Networks",
+        "url": "https://docs.meyersound.com/products/en/user-guide---managing-avb-networks.html"
+      },
+      {
+        "label": "Audinate｜Routing Media",
+        "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/routing_media.htm"
+      },
+      {
+        "label": "Dante｜Information for Network Administrators",
+        "url": "https://www.getdante.com/wp-content/uploads/2025/12/Information-for-Network-Admins-v6.pdf"
+      },
+      {
+        "label": "iConnectivity｜PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/playaudio1u"
+      },
+      {
+        "label": "iConnectivity｜Creating a Redundant Playback Rig with PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/blog/creating-a-redundant-playback-rig-with-playaudio1u"
+      },
+      {
+        "label": "iConnectivity｜PlayAUDIO1U User Guide（PDF）",
+        "url": "https://www.iconnectivity.com/s/PlayAUDIO1U-user-guide-2026-03-18.pdf"
+      },
+      {
+        "label": "SMPTE｜ST 2022 Moving Serial Interfaces to IP",
+        "url": "https://www.smpte.org/past-events/standards-smpte-st-2022"
+      },
+      {
+        "label": "Eaton｜UPS fundamentals handbook",
+        "url": "https://www.eaton.com/content/dam/eaton/products/backup-power-ups-surge-it-power-distribution/backup-power-ups/eaton-ups-fundamentals-handbook-en-us-2025.pdf"
+      },
+      {
+        "label": "NIST CSRC｜Glossary: failover",
+        "url": "https://csrc.nist.gov/glossary/term/failover"
+      },
+      {
+        "label": "Audinate｜Redundant Networks（Dante Domain Manager）",
+        "url": "https://dev.audinate.com/GA/ddm/userguide/webhelp/content/redundant_networks.htm"
+      },
+      {
+        "label": "Meyer Sound｜Network Configurations",
+        "url": "https://docs.meyersound.com/products/en/network-configurations.html"
+      },
+      {
+        "label": "Shure｜AXT400 User Guide",
+        "url": "https://www.manualslib.com/manual/1767623/Shure-Axt400.html"
+      },
+      {
+        "label": "AWS Elemental MediaLive｜SMPTE 2022-7",
+        "url": "https://docs.aws.amazon.com/medialive/latest/ug/multicast-2022-7.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-13",
     "date": "2026-12-27",
     "title": "Milanの用語を書き直し",
