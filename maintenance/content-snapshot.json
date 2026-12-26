@@ -15265,7 +15265,7 @@
     "category": "lighting",
     "kind": "equipment",
     "definition": "ETCが2026年12月に試作機を公開したEos系照明卓。AltaとBrevaの二つの画面構成が予告されている。",
-    "hash": "12ee970a52cde626d7d88c6cf635090b686684611b5aa8bb1b32139012e790c2",
+    "hash": "75d8d551f9c7622e91e8ad66dc07a35fe776e0400ed6e1a6807b8485492230b0",
     "fields": {
       "aliases": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "japan": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
@@ -15288,7 +15288,8 @@
       "note": "0f85fc16cf01314373509775083a87ba94a49f799142fa67402b74ae80f603da",
       "related": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "specs": "312b37923da4babd8332dd8bc36f8cf68e8d0c6c618aecf364cfe2272a136065",
-      "sources": "b06fb967bdb45aeaea4b05b1170756a519935825d34cb94dfa21827abf4c4949"
+      "sources": "b06fb967bdb45aeaea4b05b1170756a519935825d34cb94dfa21827abf4c4949",
+      "genre": "25ed5a6b3f108b577df4b122e8a639a5c5d64f356db934584c753f6d545e8c73"
     },
     "sources": [
       {
@@ -42750,6 +42751,53 @@
     ]
   },
   {
+    "id": "video-l-5cfw",
+    "name": "5C-FW",
+    "category": "video",
+    "kind": "equipment",
+    "definition": "カナレ電気の75Ω同軸ケーブルL-5CFWの呼び名。SDIなどの映像信号をBNCでつなぐ、現場で引き回す移動用の太め（5C）の同軸ケーブル。",
+    "hash": "cfcff10de9b627bf5f7f2a828f627bb229e97b9c570fdecf01295d229e78ba3c",
+    "fields": {
+      "id": "8f871933b31a84049b437d95e61b8501bacc327a4351bfa984104981bb5edaec",
+      "name": "d0b735052e8ea95a1c50e91cd82014275d415ee2347f84009887c7e01bb4b26d",
+      "reading": "fe2c591f657bd7e6e04cedda790a348fa4e260a5747054b280d86589b132bc1d",
+      "english": "96920873d44fad5919bab7461109945715518c5cff0151674758cfae6eb272f1",
+      "aliases": "9d6b7e1907d4155ea552b63b51a8df12a58301c0a82f2aa2c81a4334437ad62b",
+      "category": "807f0525549ec1760febbccb23415a1d78b6acbb28b101cbdbff27c394c1c826",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "600e47b9a1ffbef2fbc33f7c2a30232efad3c0db01c27c4473689bb3daab880a",
+      "detail": "e89e423270b9438ec059abc0b503ac50faee53a94ce2071b9c542a15bd984cbf",
+      "usage": "9c3b34f8e3f0564477fc8326f194b611ef08c0a724d6235523b9b288bf154055",
+      "examples": "ca8873a6828107f5239fda51471ca9c2e3d5fc8d023469288b2c91dd2fc6f7d8",
+      "pitfalls": "162d60d600a0580dad6c98ace369805ae8c3e8e913f995d51a1d51dc2f476273",
+      "japan": "515988b66dc58def62706229dc5f616ec7198ac4ef6da5f04b0bd94dd9dba4b1",
+      "us": "327322ef23b4bcb5a9b9d7373062ec3e55d8896cf0df519cdcd47f5a157da1ce",
+      "uk": "327322ef23b4bcb5a9b9d7373062ec3e55d8896cf0df519cdcd47f5a157da1ce",
+      "note": "8c7f0f39e2ee6c1a3ab9a6c5c7e2afcff76368c8f6dfce32937c9ad54d4b2073",
+      "related": "6d22e27d1d4f36d99d4e67acccf287b27c11efef889558d1aa38ef2ba09dfc39",
+      "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
+      "sources": "72127df9c59efb8dc89703bc4e9ffa8ef761a94c7e3e0c55bf626930e2f767f1",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "dc266566c48172e9d0301fafde91bdba3fccb2649d7c46f4236b8abcfe9b9ddd",
+      "specs": "d425a03c10bf5fffefe6298eb66c5e4eb816e0144bd8c37a8a48a1189941fe81",
+      "genre": "fae2c17820a0cbff51e9a496463e2c522df9d71cca66d8d4bb135f4c402ca0ac"
+    },
+    "sources": [
+      {
+        "label": "カナレ電気｜移動用 75Ω同軸ケーブル［発泡絶縁体タイプ］",
+        "url": "https://www.canare.co.jp/products/cables/index.php?tid=4_010_mc"
+      },
+      {
+        "label": "カナレ電気｜75Ω同軸ケーブル［高発泡絶縁体タイプ］",
+        "url": "https://www.canare.co.jp/products/cables/index.php?tid=4_010_sc"
+      },
+      {
+        "label": "共立電子産業｜同軸ケーブル（5C-2Vなど）資料",
+        "url": "https://kyohritsu.com/eclib/OTHER/CATALOG/xc2v.pdf"
+      }
+    ]
+  },
+  {
     "id": "video-layer-video",
     "name": "レイヤー（映像）",
     "category": "video",
@@ -45110,7 +45158,7 @@
     "category": "video",
     "kind": "term",
     "definition": "業務用のデジタル映像信号を伝送するインターフェース。同軸ケーブルや光伝送の構成があり、対応する信号形式は機器により異なる。",
-    "hash": "a8988d67e5535ec14f248693e9494a8d5095a543d20c408f0c17764f6d536412",
+    "hash": "10aad19523074980b8bde070d230305192c3d47d7cf8bfd771e33feff9b4e124",
     "fields": {
       "id": "b5b0fde4fb748d8a5066362a0e139eff1412cb2f8d71fc430ed008ec2d299a6c",
       "name": "9ae20d613383a90342bf4993deca2429c5543a98195850ba391158555904a426",
@@ -45125,7 +45173,7 @@
       "us": "7f1fa4cc075376bf2234db62a088cf629ea287b8893f362efbc795b0184f1e7b",
       "uk": "7f1fa4cc075376bf2234db62a088cf629ea287b8893f362efbc795b0184f1e7b",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "1879992193615c2cd7d917272373e0f9587cf3f5e1a71665666e5d1e0c8a2c13",
+      "related": "df22f69e22530fcf5e9f3016b3a39c4ba3ddce495da84ea48c4925079385de4a",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "a0a3bb7dd539d91fe707b72ea209da592ce580c13ae8630459c1094dccba5ee9"
     },

@@ -1,5 +1,70 @@
 [
   {
+    "id": "2026-12-26-08",
+    "date": "2026-12-26",
+    "title": "5C-FW を追加",
+    "summary": "カナレ電気の公式資料を確認し、移動用の75Ω同軸ケーブル5C-FW（L-5CFW）を機材（コネクター・ケーブル）に追加しました。SDIからのリンクも追加しました。",
+    "type": "update",
+    "total": 1235,
+    "contentHash": "8cddf336d37fab50fafd980ff81f85607abe2c4890b8a69a82ebf5c6a2840546",
+    "added": [
+      {
+        "id": "video-l-5cfw",
+        "name": "5C-FW",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "カナレ電気の75Ω同軸ケーブルL-5CFWの呼び名。SDIなどの映像信号をBNCでつなぐ、現場で引き回す移動用の太め（5C）の同軸ケーブル。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "lighting-eos-vela",
+        "name": "Eos Vela",
+        "category": "lighting",
+        "kind": "equipment",
+        "summary": "ETCが2026年12月に試作機を公開したEos系照明卓。AltaとBrevaの二つの画面構成が予告されている。",
+        "previousName": "Eos Vela",
+        "fields": [
+          "genre"
+        ]
+      },
+      {
+        "id": "video-sdi",
+        "name": "SDI",
+        "category": "video",
+        "kind": "term",
+        "summary": "業務用のデジタル映像信号を伝送するインターフェース。同軸ケーブルや光伝送の構成があり、対応する信号形式は機器により異なる。",
+        "previousName": "SDI",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "ETC｜Eos Vela",
+        "url": "https://info.etcconnect.com/vela"
+      },
+      {
+        "label": "カナレ電気｜移動用 75Ω同軸ケーブル［発泡絶縁体タイプ］",
+        "url": "https://www.canare.co.jp/products/cables/index.php?tid=4_010_mc"
+      },
+      {
+        "label": "カナレ電気｜75Ω同軸ケーブル［高発泡絶縁体タイプ］",
+        "url": "https://www.canare.co.jp/products/cables/index.php?tid=4_010_sc"
+      },
+      {
+        "label": "共立電子産業｜同軸ケーブル（5C-2Vなど）資料",
+        "url": "https://kyohritsu.com/eclib/OTHER/CATALOG/xc2v.pdf"
+      },
+      {
+        "label": "Blackmagic Design｜ATEM SDI",
+        "url": "https://www.blackmagicdesign.com/products/atemsdi/gettingstarted"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-07",
     "date": "2026-12-26",
     "title": "ネットワーク・舞台の機材6件を新しい書き方に更新",
