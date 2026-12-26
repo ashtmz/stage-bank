@@ -1042,7 +1042,7 @@
     "category": "audio",
     "kind": "technology",
     "definition": "Ethernetで音声や映像を途切れず決まった遅れで送るためのIEEE規格のまとまり。全機器の時計合わせと、通り道の帯域の予約を組み合わせて使う。",
-    "hash": "4694b94a7f16d15bfdcdefa42464b53b7e9d11aa2b2cc0340a6c64143ce7c617",
+    "hash": "e34abde79f1eb4396b08875520f53b6e48ddfd4ac29dc18baecadae62bdfa810",
     "fields": {
       "id": "793c4953e5e5ef29e136e5da2b6db7a402f2388cd1a7aa391082b6e244c4fcd2",
       "name": "0b8a89300a299f85c1e0d53f0c8ac2eb56a2eda7e3e4a7b5d3ff19df1919d7fa",
@@ -1057,7 +1057,7 @@
       "us": "91d0c48145c04a7f3d3d9545835c2aee9855812b9fff71a167c82bf30867e9b1",
       "uk": "91d0c48145c04a7f3d3d9545835c2aee9855812b9fff71a167c82bf30867e9b1",
       "note": "c5aead15ea36653434fd6f366e7881e93e700ac495a3b4a91c3905203cde7ad4",
-      "related": "f160db962307ce0abc1b1a228ddef20fd580f9d5531d89ed7dd689b7f69f2d70",
+      "related": "a046323e4175d63be1da2d0856f85767df59957ccb3518a36acba2539c8270ea",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "7f688188e28b33fddeb9945f5d86d313738aaf44fbe62c6bfb37d9fc0e6ebedc",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
@@ -6992,7 +6992,7 @@
     "category": "audio",
     "kind": "technology",
     "definition": "AVBを基に、プロ音響機器間の互換性に必要な要件やパラメーターを定める仕様。対応機器と認証の枠組みを持つ。",
-    "hash": "8916c31bf0ea6a7e98dfbd7918be8bfe4bebc349c4ca37c63305d6304d3fe142",
+    "hash": "5f50cc0ea27e0e47cee00152502719e42967729cf9f5012fe0d45d245a477496",
     "fields": {
       "id": "6e0cac0e588c0d520d23be37ef25872b737658f2ec7a2dc01149ffa75c47885a",
       "name": "3fa7dc5c2c0091ebcb0b404e5d67fbe8bcadd809efc38d1628eda9cfc18d6de1",
@@ -7007,7 +7007,7 @@
       "us": "9d4f2aaf5f33f8422bb392d83dffb71f3865aa2e5766173bb893ef7b2323e4c2",
       "uk": "9d4f2aaf5f33f8422bb392d83dffb71f3865aa2e5766173bb893ef7b2323e4c2",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "06af44f3d6d398f719f2355ffc47b6f719e630f6722e6cf4bd3b698dc44e2049",
+      "related": "37b147de0ee9f17ab3693f526fa322900a66eabd2e69b60e815e8f46dbc1b41d",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "f245d5555977a4ffee5b7046150a6c13103e3b7c7fdfec65e37dd1a808befeaf",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
@@ -9512,6 +9512,54 @@
       {
         "label": "Shure｜How to Choose the Right Microphone",
         "url": "https://www.shure.com/en-US/insights/shure-sound-tech-how-to-choose-the-right-mic"
+      }
+    ]
+  },
+  {
+    "id": "audio-rme-avb-tool",
+    "name": "AVB Tool",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "RMEのハーフラック型の変換器。マイク・ライン4ch、MADI、AVB（Milan）の音を1台で行き来させ、ヘッドホンで確かめられる。",
+    "hash": "ee4e3970eaf17ddb998a9e31b5bb9e538fa9f4c084608c412b1a8b5dee97427a",
+    "fields": {
+      "id": "f54276437db52f340093d89004479582a87fe69acb5eb56467d5ba5b1fb9d872",
+      "name": "7ae1052ce06b8a5be294d15593913fd7c986b2bac46557bf5874aea9ac339d80",
+      "reading": "0196beeba6c05273d1a0e73ce57fb9cfdd70cb25fd5dda7b8c61be5ca002635f",
+      "english": "3f014c07ece6cdf62c04cea669e4d594836f306b5d78934ee41f9ba836ff0565",
+      "aliases": "080c2431813495b4b2060643be2cd54c0be40360cfafd98d2723f845d098da43",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "6ca8b4b473e457384ea9cabfcd030890a2a009e15f4837d8058f7d997cc8bcf0",
+      "detail": "82aeb0431cc86950297bacc580724c6dbfe9e063bc395869ee3dc0235e7201e8",
+      "usage": "1d8ea9047894a9f06667f8a7a28c1ef5a9a4bcbf7bf6bea20ca2e49a4f19bbbc",
+      "examples": "37874429c02cd2693e59151561648f89795b12e73d08708b483aedaf5d233a59",
+      "pitfalls": "aae890ebd1350c30cce58751ba88738139c5fcd82b3b188fe509076b491931e9",
+      "japan": "694a0d626e3a5396dcd35bc4b919238d35e403cd65eead313c83a2b9138fcce9",
+      "us": "c76774557ae962936ebd21a9c5d1ff455cc6be2d5f064bdddb2636f37ab2a661",
+      "uk": "c76774557ae962936ebd21a9c5d1ff455cc6be2d5f064bdddb2636f37ab2a661",
+      "note": "d01958544f3ff78fa2e976b251ac1b1e136c1e97e5107ccf34c014ec0c02b80d",
+      "related": "81c88509bd257c11fec9600fa603cc3fc28c73dfff7627dae0b03ff8f5b2c3b8",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "4713f6fda647a11b82c5caddfbb9dba8a7f84900d49d2ab648b3c769b864f46c",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "abf29a594655cdc3fc5fcfbfe76a1c0fb36b112b173c5da2c737ddc16bd6112d",
+      "version": "18129039cfc8e38e2ef0fa4ba3535cf5157918f4a469c7b4fa0b83027ca0efbc",
+      "genre": "bddde8615b9d37c1c0efacc58c90476bae9e8bcad37d344865a83eda735cda35",
+      "specs": "d51eec314341e0afce44fef56fc18ca50f448ad2d8584fa9e95ee8f9d2d054d5"
+    },
+    "sources": [
+      {
+        "label": "RME｜AVB Tool",
+        "url": "https://rme-audio.de/avb-tool.html"
+      },
+      {
+        "label": "RME｜AVB Tool User's Guide（Firmware 2.0.1）",
+        "url": "https://docs.rme-audio.de/shared/_attachments/AVBTool_E_online.pdf"
+      },
+      {
+        "label": "RME｜MILAN certified firmware",
+        "url": "https://rme-audio.de/milan-firmware.html"
       }
     ]
   },

@@ -1,5 +1,90 @@
 [
   {
+    "id": "2026-12-27-08",
+    "date": "2026-12-27",
+    "title": "AVB Tool（RME）を機材に追加",
+    "summary": "RMEのMADI・AVB変換器AVB Toolを、I/O・インターフェースの機材として公式の製品ページと説明書をもとに追加しました。",
+    "type": "update",
+    "total": 1243,
+    "contentHash": "96e20c07cf182d8b8007d2735d687b98780b30a5aa6f0b7f8ec2eb978b71befa",
+    "added": [
+      {
+        "id": "audio-rme-avb-tool",
+        "name": "AVB Tool",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "RMEのハーフラック型の変換器。マイク・ライン4ch、MADI、AVB（Milan）の音を1台で行き来させ、ヘッドホンで確かめられる。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-avb-term",
+        "name": "AVB",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "Ethernetで音声や映像を途切れず決まった遅れで送るためのIEEE規格のまとまり。全機器の時計合わせと、通り道の帯域の予約を組み合わせて使う。",
+        "previousName": "AVB",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-milan-term",
+        "name": "Milan",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "AVBを基に、プロ音響機器間の互換性に必要な要件やパラメーターを定める仕様。対応機器と認証の枠組みを持つ。",
+        "previousName": "Milan",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "IEEE 802.1｜Audio Video Bridging Task Group",
+        "url": "https://grouper.ieee.org/groups/802/1/pages/avbridges.html"
+      },
+      {
+        "label": "IEEE 802.1｜802.1BA Audio Video Bridging Systems",
+        "url": "https://grouper.ieee.org/groups/802/1/pages/802.1ba.html"
+      },
+      {
+        "label": "Meyer Sound｜AVB and Milan Overview",
+        "url": "https://docs.meyersound.com/products/en/avb-and-milan-overview.html"
+      },
+      {
+        "label": "Meyer Sound｜Managing AVB Networks",
+        "url": "https://docs.meyersound.com/products/en/user-guide---managing-avb-networks.html"
+      },
+      {
+        "label": "Luminex｜Milan-AVB",
+        "url": "https://support.luminex.be/portal/en/kb/articles/avb-milan"
+      },
+      {
+        "label": "Milan AV｜Milan FAQs",
+        "url": "https://milanav.com/milan-faqs/"
+      },
+      {
+        "label": "Avnu Alliance｜Milan",
+        "url": "https://avnu.org/Milan/"
+      },
+      {
+        "label": "RME｜AVB Tool",
+        "url": "https://rme-audio.de/avb-tool.html"
+      },
+      {
+        "label": "RME｜AVB Tool User's Guide（Firmware 2.0.1）",
+        "url": "https://docs.rme-audio.de/shared/_attachments/AVBTool_E_online.pdf"
+      },
+      {
+        "label": "RME｜MILAN certified firmware",
+        "url": "https://rme-audio.de/milan-firmware.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-07",
     "date": "2026-12-27",
     "title": "M4250-10G2F-PoE+（NETGEAR GSM4212P）を機材に追加",
