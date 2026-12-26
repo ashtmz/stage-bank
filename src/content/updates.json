@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-27-02",
+    "date": "2026-12-27",
+    "title": "AXT400J（Shure Axient 2ch受信機）を機材に追加",
+    "summary": "Shure Axient の2チャンネル受信機 AXT400J（国内版 470〜698MHz、販売終了品）を機材ページのワイヤレス・IEM に追加。",
+    "type": "update",
+    "total": 1237,
+    "contentHash": "394cba447ea6dffa9681b2bea717f4d60ae0c183a4352b5759de90163632a5de",
+    "added": [
+      {
+        "id": "audio-axt400j",
+        "name": "AXT400J",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "ShureのAxient（アナログ方式のワイヤレス）用の2チャンネル受信機の国内モデル。ワイヤレスマイク2本分の電波を1Uの本体1台で受けて、卓へ音声を送る。現在は販売を終えている。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "ヒビノインターサウンド｜AXT400J",
+        "url": "https://www.hibino-intersound.co.jp/shure_wlmic/3065.html"
+      },
+      {
+        "label": "Shure｜AXT400（製品ページ、Discontinued表示）",
+        "url": "https://www.shure.com/en-EU/products/wireless-systems/axient_wireless_management_network/axt400"
+      },
+      {
+        "label": "Shure｜AXT400 ユーザーガイド（manualslib掲載）",
+        "url": "https://www.manualslib.com/manual/1767623/Shure-Axt400.html"
+      },
+      {
+        "label": "Shure｜AXT400 仕様書（manualmachine掲載）",
+        "url": "https://manualmachine.com/shure/axt400/6494850-specification-sheet"
+      },
+      {
+        "label": "Shure｜AXT400 Receiver リリースノート",
+        "url": "https://www.shure.com/en-US/support/downloads/release-notes/axt400-receiver"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-01",
     "date": "2026-12-27",
     "title": "Tio1608-D（Yamaha ステージボックス）を機材に追加",

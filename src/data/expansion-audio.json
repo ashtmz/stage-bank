@@ -6670,6 +6670,125 @@
     "genre": "ワイヤレス・IEM"
   },
   {
+    "id": "audio-axt400j",
+    "name": "AXT400J",
+    "reading": "えーえっくすてぃーよんひゃくじぇい",
+    "english": "Shure Axient AXT400J",
+    "aliases": [
+      "AXT400",
+      "AXT400J-J",
+      "Axient AXT400",
+      "Axient 2ch受信機"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "ShureのAxient（アナログ方式のワイヤレス）用の2チャンネル受信機の国内モデル。ワイヤレスマイク2本分の電波を1Uの本体1台で受けて、卓へ音声を送る。現在は販売を終えている。",
+    "detail": "ひとことで言うと「1本のマイクを2つの周波数で同時に送り、良いほうを使える2ch受信機」。周波数ダイバーシティを使うと、1台の送信機の音を別々の2波で受け、片方が混信しても音を途切れさせにくい。混信を見つけると警告を出し、スペクトラムマネージャー（AXT600）と組めば予備の周波数へ切り替えられる。ShowLink（アクセスポイントAXT610を使う）なら、本番中でも送信機の周波数やゲインを手元から変えられる。音声はアナログ（XLR・フォーン）とAES3で出せ、Danteはない。国内版AXT400J-Jの受信帯域は470〜698MHz。",
+    "usage": "劇場や中継で、Axient送信機2本分を1台で受け、周波数ダイバーシティや遠隔操作で電波トラブルに備える。",
+    "examples": [
+      "初めてつなぐとき：送信機（ボディーパックAXT100、ハンドヘルドAXT200など）の赤外線窓を受信機に近づけてIR同期し、周波数を渡す。",
+      "大事なマイクを守りたいとき：周波数ダイバーシティをオンにして、1本の送信機に2つの周波数を割り当てる。受信機の2ch分を使うので、受けられるマイクは1本になる。",
+      "受信機を何台か並べるとき：背面のカスケード出力で、同じ帯域の受信機へ電波を渡す。最大5台までつなげ、分配器なしで10ch分を組める。",
+      "本番中に周波数を変えたいとき：ShowLinkのアクセスポイントをつなぎ、Wireless Workbenchから送信機の設定を遠隔で変える。アクセスポイントは受信機のEthernet端子からPoEで給電できる。",
+      "デジタル卓へ送るとき：AES3出力を使い、卓とワードクロックを合わせる。アナログ出力も同時に出せるので予備の系統にできる。"
+    ],
+    "pitfalls": [
+      "現行のAxient Digital（AD4QJなど）はデジタル方式の別シリーズ。名前が似ているので、機材表で「Axient」とだけ書くと取り違えやすい。",
+      "国内版AXT400J-Jの受信帯域は470〜698MHz。免許のいらないB型（806〜810MHz）や1.2GHz帯は受けられない。",
+      "国内で470〜698MHzの特定ラジオマイク（A型）として使うには、無線局の免許と運用調整が必要。",
+      "国内代理店（ヒビノ）では取扱完了品。メーカーの製品ページにもDiscontinuedと表示されていて、新しく買う機材ではない。修理や部品の扱いは代理店に確かめる。",
+      "UHF-Rの送信機（470〜698MHz帯のモデル）も受けられる。ただし周波数ダイバーシティの設定はAxientのAXT100・AXT200向けのもので、ほかの送信機で同じように使えるとは考えない。",
+      "ファームウェアは機器どうしで版をそろえる。国内版はファームウェアを古い版へ戻すと帯域の表示が狂うことがあると、メーカーのリリースノートにある。"
+    ],
+    "japan": "国内では型番の後にJを付け「AXT400J」と書く。帯域の記号を足した「AXT400J-J」が470〜698MHzのモデル。",
+    "us": "Shure AXT400（Axient dual channel receiver）。帯域と使える周波数は地域ごとに違い、国内の免許区分はそのまま当てはまらない。",
+    "uk": "Shure AXT400。帯域と使える周波数は地域ごとに違い、国内の免許区分はそのまま当てはまらない。",
+    "note": "国内の帯域と仕様はヒビノインターサウンドの製品ページ、機能はShureの取扱説明書と仕様書による。販売終了品のため、現在の修理受付や部品の状況は確かめていない。",
+    "related": [
+      "AD4QJ-Z16",
+      "ANX4",
+      "Axient Digital PSM",
+      "ワイヤレスマイク",
+      "周波数コーディネーション",
+      "アンテナ分配",
+      "ダイバーシティー",
+      "AES3",
+      "ワードクロック",
+      "PoE"
+    ],
+    "regions": [
+      "JP"
+    ],
+    "sources": [
+      {
+        "label": "ヒビノインターサウンド｜AXT400J",
+        "url": "https://www.hibino-intersound.co.jp/shure_wlmic/3065.html"
+      },
+      {
+        "label": "Shure｜AXT400（製品ページ、Discontinued表示）",
+        "url": "https://www.shure.com/en-EU/products/wireless-systems/axient_wireless_management_network/axt400"
+      },
+      {
+        "label": "Shure｜AXT400 ユーザーガイド（manualslib掲載）",
+        "url": "https://www.manualslib.com/manual/1767623/Shure-Axt400.html"
+      },
+      {
+        "label": "Shure｜AXT400 仕様書（manualmachine掲載）",
+        "url": "https://manualmachine.com/shure/axt400/6494850-specification-sheet"
+      },
+      {
+        "label": "Shure｜AXT400 Receiver リリースノート",
+        "url": "https://www.shure.com/en-US/support/downloads/release-notes/axt400-receiver"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "Shure",
+    "specs": [
+      {
+        "label": "受信チャンネル",
+        "value": "2ch（周波数ダイバーシティ使用時は1本分）"
+      },
+      {
+        "label": "周波数帯",
+        "value": "470〜698MHz（国内版AXT400J-J）"
+      },
+      {
+        "label": "遅延",
+        "value": "1ms未満"
+      },
+      {
+        "label": "周波数特性",
+        "value": "40Hz〜18kHz（+1, −3dB、マイクによる）"
+      },
+      {
+        "label": "音声出力",
+        "value": "アナログXLR・フォーン（トランスバランス）、AES3（XLR）、モニター用フォーン"
+      },
+      {
+        "label": "最大出力レベル",
+        "value": "XLR +18dBu / フォーン +9dBu"
+      },
+      {
+        "label": "アンテナ端子",
+        "value": "BNC（50Ω）、カスケードで最大5台、アクティブアンテナ給電DC12V"
+      },
+      {
+        "label": "ネットワーク",
+        "value": "Ethernet 2ポート（10/100Mbps、PoE給電対応）"
+      },
+      {
+        "label": "電源",
+        "value": "AC100V 50/60Hz"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "1U、483 × 44 × 366 mm、5.5kg"
+      }
+    ],
+    "genre": "ワイヤレス・IEM"
+  },
+  {
     "id": "audio-spectera-equipment",
     "name": "Spectera",
     "reading": "すぺくてら",

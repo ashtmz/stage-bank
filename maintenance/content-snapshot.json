@@ -1137,6 +1137,61 @@
     ]
   },
   {
+    "id": "audio-axt400j",
+    "name": "AXT400J",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "ShureのAxient（アナログ方式のワイヤレス）用の2チャンネル受信機の国内モデル。ワイヤレスマイク2本分の電波を1Uの本体1台で受けて、卓へ音声を送る。現在は販売を終えている。",
+    "hash": "7cd3e6134ba7afb8860cb10320d409ecd62610f3acca3d1d2d52e7ae37b913ed",
+    "fields": {
+      "id": "832ddfc2a3aca19758d34c973bc5a9305ed249e4e5e122f0a036d125f0e86e9b",
+      "name": "0d56de59d6d1bb4d15463d619675c54bba02dad012080d1f06a5dc94c714b3ce",
+      "reading": "91a4c1f51a55209ae358711b4b0039e31e71bdb4cb68e4fb4f5c167e67d19f0e",
+      "english": "0aeacd2c19ffbfe67ede0414afeb719b2a18baa3149f1a1495ec935894ccafba",
+      "aliases": "32e19bc89a55587f32ce4a373cb4fb4cbc14de6b93ed7704823ebf8318ba4f1c",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "25d0ae7532589def90f95d27caeb7a8254d786d749e0eb804271f80156132f01",
+      "detail": "c819ca89b41a5a405bb070dbc1ac70ef4d521ee8ffbe1db1f8dbc35c120bd700",
+      "usage": "9edd7e27553c00010930cae77e758446e71593618509047882d31b4801222f81",
+      "examples": "06e0b1da68201f649e06e536a348b6244369ed2678bfba939840775b50481424",
+      "pitfalls": "b3b618d37e992338f0fe2677c880790738800bf6f632bcc74a4fcbae3daeb5a1",
+      "japan": "58bc59e7cb70251665f6936f579475a449abb747ffb8fc5ec71b8a9e0ed2485a",
+      "us": "8c58f210abf2bfdedbdef9eae0b2b902dffb0e59af16cfaf87793ea270aab213",
+      "uk": "28fa8df9d8e1f0017c81e3133e50c89458e207973feebed65163900d051c12d7",
+      "note": "658770dd37050d4089760e5b2248e6ba86e375339245abf89a0dc437d4863fc8",
+      "related": "f65c18408a9295f744efd8f8b96d107ca9a0f01511e800ff9890a898dda32390",
+      "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
+      "sources": "c7e927b2fa9c3e99d78f9e01b724b8c9224108c4acda42fcb437ec659f7d2935",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "758b5e6c8377990014b26e6e6ce5e243bbbe880cb63c9153537cccd6371f6a3a",
+      "specs": "059482c35e606aef7c8a5e2d19dd7645354c736e1e38f1b8cb9f90eedb973764",
+      "genre": "5046701fc3f30e88ee8415bb06bbe2942c0fbd933805821547bfd1b34830fe6d"
+    },
+    "sources": [
+      {
+        "label": "ヒビノインターサウンド｜AXT400J",
+        "url": "https://www.hibino-intersound.co.jp/shure_wlmic/3065.html"
+      },
+      {
+        "label": "Shure｜AXT400（製品ページ、Discontinued表示）",
+        "url": "https://www.shure.com/en-EU/products/wireless-systems/axient_wireless_management_network/axt400"
+      },
+      {
+        "label": "Shure｜AXT400 ユーザーガイド（manualslib掲載）",
+        "url": "https://www.manualslib.com/manual/1767623/Shure-Axt400.html"
+      },
+      {
+        "label": "Shure｜AXT400 仕様書（manualmachine掲載）",
+        "url": "https://manualmachine.com/shure/axt400/6494850-specification-sheet"
+      },
+      {
+        "label": "Shure｜AXT400 Receiver リリースノート",
+        "url": "https://www.shure.com/en-US/support/downloads/release-notes/axt400-receiver"
+      }
+    ]
+  },
+  {
     "id": "audio-background",
     "name": "暗騒音",
     "category": "audio",
