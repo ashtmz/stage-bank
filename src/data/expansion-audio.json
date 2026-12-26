@@ -9059,6 +9059,103 @@
     "genre": "I/O・インターフェース"
   },
   {
+    "id": "audio-playaudio1u",
+    "name": "PlayAUDIO1U",
+    "reading": "ぷれいおーでぃおわんゆー",
+    "english": "iConnectivity PlayAUDIO1U",
+    "aliases": [
+      "PlayAUDIO 1U",
+      "プレイオーディオ1U",
+      "iConnectivity PlayAUDIO1U"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "iConnectivityのライブ再生用オーディオ／MIDIインターフェース（1U）。2台のパソコンをUSB-Cでつなぎ、メインが止まったら予備へ自動で切り替えて音を出し続ける。",
+    "detail": "ひとことで言うと「同期音源やクリックを流すパソコンを二重化するための箱」。同じセッションを開いたパソコンAとBを両方つないでおき、XLR出力12chから卓へ送る。A側のDAWで決まったトーン信号を内部チャンネルの出力15に流しておくと本体が監視状態になり、トーンが途切れたらBの音に切り替わる。卓側は1系統を受けるだけなので、切り替えのたびにエンジニアが操作する必要がない。MIDI入出力やネットワークMIDIも持ち、照明・映像へのMIDIやコントローラーの信号を両方のパソコンに配れる。",
+    "usage": "バックトラック、クリック、ポン出しをパソコンから流すライブやツアーで、再生系のバックアップとして使う。",
+    "examples": [
+      "初めて組むとき：同じ仕様のパソコン2台に同じDAWセッションを用意し、それぞれPlayAUDIO1UのUSB-CポートA・Bにつなぐ。両方のDAWで出力の割り当てをそろえる。",
+      "自動切り替えを使うとき：パソコンA側だけに、iConnectivityのLifeSineなどトーンを出すトラックを作って出力15（コントロールトーン用の内部チャンネル）へ送る。前面に盾のマークが出たら監視中。",
+      "本番前の確認：パソコンAのUSBケーブルを抜き、音が途切れずBに移り表示が「B」になるか確かめる。",
+      "2台を同時に動かすとき：MIDIコントローラーを本体のUSBホスト端子につなぐと、再生・停止などの操作が両方のパソコンに同時に届く。",
+      "手動で切り替えたいとき：前面のタッチボタンか、CONTROL端子につないだフットスイッチでシーンA/Bを切り替える（フットスイッチはAuracleで設定）。",
+      "モニターがほしいとき：前面のヘッドホン出力は別ミックスにするか、出力13/14として使える。"
+    ],
+    "pitfalls": [
+      "2台のパソコンを自動で同期させる機能ではない。同じセッション・同じテンポで、同じ操作が両方に届くように組んでおく必要がある。",
+      "自動切り替えはAからBへの方向。トーン用の出力15は本番の音には使えない（物理的な端子ではなく内部チャンネル）。",
+      "出力は12chのアナログXLRだけで、マイク入力やDanteなどのネットワーク音声はない。",
+      "設定ソフトの「Max All Levels」で全出力が一気に上がる。卓につなぐ前にレベルを確かめる。",
+      "出力に+48Vファンタムへの耐性はあるが、メーカーもいつまでも守れるとは保証していない。卓側のファンタムは切っておく。",
+      "デスクトップ型の小型機PlayAUDIO12とは別の機種。"
+    ],
+    "japan": "「PlayAUDIO1U」「プレイオーディオ」と呼ぶ。国内では楽器店などの並行販売で見かける。",
+    "us": "iConnectivity PlayAUDIO1U。",
+    "uk": "iConnectivity PlayAUDIO1U。",
+    "note": "切り替え手順はiConnectivityのマニュアルと公式ブログで確認したもの。重量と高さは製品ページ（2.7kg・44mm）とマニュアル（3.96kg・37.5mm）で食い違うため載せていない。ヘッドホンを出力13/14にする設定と「Max All Levels」は公式ブログの記述。",
+    "related": [
+      "オーディオインターフェース",
+      "ポン出し",
+      "クリックトラック",
+      "MIDI",
+      "Dante冗長伝送"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "iConnectivity｜PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/playaudio1u"
+      },
+      {
+        "label": "iConnectivity｜Creating a Redundant Playback Rig with PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/blog/creating-a-redundant-playback-rig-with-playaudio1u"
+      },
+      {
+        "label": "iConnectivity｜PlayAUDIO1U User Guide（PDF）",
+        "url": "https://www.iconnectivity.com/s/PlayAUDIO1U-user-guide-2026-03-18.pdf"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "iConnectivity",
+    "specs": [
+      {
+        "label": "出力",
+        "value": "アナログ12ch（バランスXLR、最大+16dBu）、ヘッドホン1（出力13/14としても使える）"
+      },
+      {
+        "label": "パソコン接続",
+        "value": "USB-C×2（A・B、2台まで）"
+      },
+      {
+        "label": "切り替え",
+        "value": "自動（Aが内部出力15に流すトーンを監視）／手動（前面タッチ・フットスイッチ）"
+      },
+      {
+        "label": "サンプリング周波数",
+        "value": "24bit、44.1〜96kHz"
+      },
+      {
+        "label": "MIDI",
+        "value": "5ピンDIN 1in/1out、USBホスト（最大8ポート）、Ethernet RTP-MIDI"
+      },
+      {
+        "label": "対応OS",
+        "value": "macOS 10.13以降、Windows 10以降、USB-CのiPad、Android 8.0以降"
+      },
+      {
+        "label": "電源・大きさ",
+        "value": "100〜240V・24W、1U（483×200mm）"
+      }
+    ],
+    "genre": "I/O・インターフェース"
+  },
+  {
     "id": "audio-rme-avb-tool",
     "name": "AVB Tool",
     "reading": "えーぶいびーつーる",
