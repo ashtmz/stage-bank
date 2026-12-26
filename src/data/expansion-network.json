@@ -1918,7 +1918,8 @@
       "IGMPスヌーピング",
       "VLAN",
       "SFP",
-      "PTP"
+      "PTP",
+      "NETGEAR M4250-26G4XF-PoE+"
     ],
     "regions": [
       "JP",
@@ -2004,6 +2005,131 @@
       {
         "label": "電源・サイズ",
         "value": "電源内蔵（C14）、1U、440 × 400 × 43.2 mm、5.85 kg"
+      },
+      {
+        "label": "保証",
+        "value": "NETGEAR限定ライフタイム保証（ハードウェア）"
+      }
+    ],
+    "genre": "ネットワークスイッチ"
+  },
+  {
+    "id": "network-netgear-m4250-26g4xf",
+    "name": "NETGEAR M4250-26G4XF-PoE+",
+    "reading": "ねとぎあえむよんにーごーぜろにじゅうろくじーよんえっくすえふ",
+    "english": "NETGEAR M4250-26G4XF-PoE+ (GSM4230PX)",
+    "aliases": [
+      "M4250-26G4XF",
+      "GSM4230PX",
+      "NETGEAR AV Line M4250"
+    ],
+    "category": "network",
+    "subcategory": "通信機器・管理",
+    "definition": "AV機器をつなぐことを前提に作られた、NETGEARのPoE+スイッチ。PoE+の1Gポート24口に加えて、10GのSFP+を4口持ち、Danteなどの設定をプリセットで選べる。",
+    "detail": "ひとことで言うと「10Gの上り口を4本持った、24ポートのAV向けスイッチ」。中身の考え方はM4250-40G8F-PoE+と同じで、マルチキャスト（IGMP）やVLANを専用画面のAV UIでポートごとにプロファイルを選ぶだけで設定できる。違いは規模と上り口で、ポート数は半分ほどになる代わりに光ポートが10G対応のSFP+になっている。卓まわりやステージ袖に置く子スイッチにして、メインのスイッチと10Gでつなぐ、といった組み方に向く。M4250同士はつなぐだけで自動的にまとまり、台数が増えたらNETGEAR Engageで一括管理する。",
+    "usage": "ステージ袖やラックで、PoE給電のマイク・スピーカー・カメラやDante機器をまとめ、上位のスイッチへ10Gでつなぐ。",
+    "examples": [
+      "初めてつなぐとき：スイッチはDHCPでIPを受け取る。ルーターがない直結なら http://169.254.100.100 を開き、ユーザー名 admin で入る。初回はパスワード設定を求められる。",
+      "本線とは別に管理したいとき：背面のサービスポート（初期値 192.168.0.239）やコンソールポート（RJ45 / USB-C）から入る。",
+      "用途別に分けるとき：AV UIでポートを選び、Dante・NDIなどのプロファイルを割り当てる。",
+      "スイッチ同士をつなぐとき：SFP+ポートに10Gの光モジュールかDACケーブルを挿す。相手が1Gでも1G SFPならつながる。",
+      "ファームウェアを上げるとき：NETGEARのサポートから.stkファイルを入手し、AV UIの Configure > Maintenance で読み込んで再起動する。"
+    ],
+    "pitfalls": [
+      "型番がよく似た別機種がある。末尾がXのGSM4230PX（26G4XF）だけが10GのSFP+付き。GSM4230P（26G4F-PoE+）は光ポートが1G SFPでPoE合計300W、GSM4230UP（26G4F-PoE++）は1ポート90WのPoE++。",
+      "PoE+は1ポート30Wまで、合計480Wまで。24ポートすべてに30Wずつは流せないので、つなぐ機器の消費電力を合計しておく。",
+      "PoEを多く使うとファンの音が上がる（静音モードで350Wを超えると約42dBA）。ファンが止まるのはPoEが少なくSFP+を使わないときだけ。",
+      "AVBを使うには別売の電子ライセンス（AVB4230PX-10000S）が要る。",
+      "管理方法はEngage / AV UIとNETGEAR Insight（クラウド管理）のどちらか一方。切り替えるには初期化が必要。",
+      "電源は内蔵1基で冗長電源はない。止められない現場では予備機や別系統の用意を考える。"
+    ],
+    "japan": "「M4250」や型番、品番「GSM4230PX」で呼ばれる。",
+    "us": "NETGEAR M4250-26G4XF-PoE+ (GSM4230PX)。",
+    "uk": "NETGEAR M4250-26G4XF-PoE+ (GSM4230PX)。",
+    "note": "仕様は資料確認日のNETGEAR公式資料による。AVBの扱いは製品ページ（別売ライセンス）に合わせた。AVBの最大ストリーム数は公式データシート内で数字が食い違うため載せていない。",
+    "related": [
+      "NETGEAR M4250-40G8F-PoE+",
+      "ネットワークスイッチ",
+      "PoEバジェット",
+      "IGMPスヌーピング",
+      "VLAN",
+      "SFP+",
+      "Dante",
+      "AVB",
+      "PTP"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "NETGEAR｜M4250-26G4XF-PoE+ (GSM4230PX) 製品ページ",
+        "url": "https://www.netgear.com/uk/business/wired/switches/fully-managed/gsm4230px/"
+      },
+      {
+        "label": "NETGEAR｜M4250 Datasheet",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_Datasheet.pdf"
+      },
+      {
+        "label": "NETGEAR｜M4250 Installation Guide",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_IG_EN.pdf"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Firmware Version 13.0.7.7",
+        "url": "https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "NETGEAR",
+    "version": "M4250 Firmware 13.0.7.7（2026-12-15公開、GSM4230PX対象の掲載を確認）",
+    "specs": [
+      {
+        "label": "ポート",
+        "value": "1G銅線PoE+（RJ45）×24、1G銅線（RJ45、給電なし）×2、10G SFP+ ×4（1Gも可）"
+      },
+      {
+        "label": "PoE",
+        "value": "PoE+（802.3af/at）。1ポート最大30W、合計480W"
+      },
+      {
+        "label": "AV向けの設定",
+        "value": "ポートごとのプロファイル（Dante、NDI など）、IGMP Plus"
+      },
+      {
+        "label": "管理",
+        "value": "AV UI、メインWeb画面、CLI、NETGEAR Engage"
+      },
+      {
+        "label": "初期IP",
+        "value": "DHCPで取得。直結時は 169.254.100.100、サービスポートは 192.168.0.239"
+      },
+      {
+        "label": "ログイン",
+        "value": "ユーザー名 admin。初回にパスワードを設定"
+      },
+      {
+        "label": "管理用ポート",
+        "value": "サービスポート（RJ45）、コンソール（RJ45 / USB-C、115200bps）"
+      },
+      {
+        "label": "性能",
+        "value": "スイッチング容量 132 Gbps、IGMPグループ 4K、VLAN 4,093"
+      },
+      {
+        "label": "時刻同期",
+        "value": "PTPv2（透過クロック）"
+      },
+      {
+        "label": "AVB",
+        "value": "別売ライセンス（AVB4230PX-10000S）で有効化"
+      },
+      {
+        "label": "電源・サイズ",
+        "value": "電源内蔵（C14）、1U、440 × 400 × 43.2 mm、5.45 kg"
       },
       {
         "label": "保証",

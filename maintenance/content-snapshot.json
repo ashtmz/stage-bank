@@ -24281,12 +24281,64 @@
     ]
   },
   {
+    "id": "network-netgear-m4250-26g4xf",
+    "name": "NETGEAR M4250-26G4XF-PoE+",
+    "category": "network",
+    "kind": "equipment",
+    "definition": "AV機器をつなぐことを前提に作られた、NETGEARのPoE+スイッチ。PoE+の1Gポート24口に加えて、10GのSFP+を4口持ち、Danteなどの設定をプリセットで選べる。",
+    "hash": "ed57ae8228f74de87de0a85fb7cec63450ef194f5791dc4e30e954d407c7b15a",
+    "fields": {
+      "id": "8e65dbba473eb0980ea40b90690aceecff6a6138d8b4e73324c984dc0c38c64a",
+      "name": "36972a89dce437ad44a2c5dca56ceef1dbc1e8decf55b0ce6151a3c688ef80c2",
+      "reading": "6cbd848efa747a260193c7eef65d6736b41dc00a410a0fff0dc402991f426edf",
+      "english": "2a0d39901c71f4723e0073eb678e2cff0e931bb49eefedddd1f0d14d8caddcdc",
+      "aliases": "1f248faab50c44519b5efa673922ff5a097b11a89784cf0c80021fe8d29adea3",
+      "category": "57b8970d2bd78c559a08c62a134238a8ac9bc182c20322c4dcc7690ac409b200",
+      "subcategory": "7d3b43f6695b7dd37965ec672b531a19c468391b0300d4da08ac2177772bc524",
+      "definition": "1ba1ae540514bfa29bdb208fed7feaca14d03cff996ad9c1de252a87edcc43d9",
+      "detail": "6de08917e413089fa3e0820ab0460c152bcff5229c0ba4e5f7fec53a0b0d13fd",
+      "usage": "cd5937e734ee678d49585f5f51c17a08dfcc68dc47e5594308da144d3a9547e3",
+      "examples": "d21cfd1a0f805e3a9743ca37d32e953321d98fe93f614f17977ede318d3ad77d",
+      "pitfalls": "ceb1c18beded5d1750dcd66200abadb2495801698a98140d038fd806e4f3da5b",
+      "japan": "02054706e947eea73797082de82c0cb89114a42c63f6e1d4a7573acd89b86c66",
+      "us": "60a53a12138b66f78c26db546d6947f80d613ccbf6baecadb7bf908cb6dcfba5",
+      "uk": "60a53a12138b66f78c26db546d6947f80d613ccbf6baecadb7bf908cb6dcfba5",
+      "note": "7f4f9e234d8abbe1b72196079ceb119b01a09c2d0987f04ee661ab5b664401cc",
+      "related": "c4192360eaddce4d195da5f488ad3fb12d89adb5e082dc231606f9589b7c75d1",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "df50eaada8224ec3ef9e459b6413ce2774caaa872274637a96ea9134e74f3425",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "9e4295266fa6adf24cb6fa2ba6c5633c6bee891ab3eb710b101c22125cea0c7d",
+      "version": "64ff67c60363987e387c91d38fe8232e37d8fda18f9e8abb1156ef587c01ccc6",
+      "specs": "9d4886c7b0256b9afcb04cdde7d6c1e0dbd00357faf7906fc1e9b01d1e7c1303",
+      "genre": "94efbad3c3ac197418393d9ad20b39c4092b5d3f552139f68b3a088161f29e2a"
+    },
+    "sources": [
+      {
+        "label": "NETGEAR｜M4250-26G4XF-PoE+ (GSM4230PX) 製品ページ",
+        "url": "https://www.netgear.com/uk/business/wired/switches/fully-managed/gsm4230px/"
+      },
+      {
+        "label": "NETGEAR｜M4250 Datasheet",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_Datasheet.pdf"
+      },
+      {
+        "label": "NETGEAR｜M4250 Installation Guide",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_IG_EN.pdf"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Firmware Version 13.0.7.7",
+        "url": "https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7"
+      }
+    ]
+  },
+  {
     "id": "network-netgear-m4250-40g8f",
     "name": "NETGEAR M4250-40G8F-PoE+",
     "category": "network",
     "kind": "equipment",
     "definition": "AV機器をつなぐことを前提に作られた、NETGEARの48ポートのネットワークスイッチ。40ポートからPoE+で給電でき、Danteなどの設定をプリセットで選べる。",
-    "hash": "2d50c6c5abcb0203a75c16b245926bca67711358e66341baddb24f077d53b1a1",
+    "hash": "4f52b0c5f76173899280ec6f3a9208b80adb58b850ef98e4988e31b14374e3fb",
     "fields": {
       "id": "2c8ff405327aeaef9428a085636b62a337415649e14be56296344e35bcb2556c",
       "name": "f0dca9f5e33888fdfb5230cf249d4230fd88d58c70c134128ed82720ddb48d93",
@@ -24304,7 +24356,7 @@
       "us": "6f860a4cee4e3c3c679c133b33f62f011849b23868178cf43f7e0a7977844cba",
       "uk": "6f860a4cee4e3c3c679c133b33f62f011849b23868178cf43f7e0a7977844cba",
       "note": "ad15681cac70665a6e7d5a3d2296fcf6e2c4b3998abfcf5dcba4f0fa6ae49d7d",
-      "related": "40b70297f09e52464255fd9566ee5334508d9c9dd832830401fb4936c3b15d5c",
+      "related": "ede288d7bc2df72c06cae7546aff577aa5924d79af7cf77af9c039e9823124cc",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "ee4d82775a80b68a99bd625c714e6382bc56df584b0fc3d388341ee35fa33100",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
