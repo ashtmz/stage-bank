@@ -8357,6 +8357,106 @@
     "genre": "I/O・インターフェース"
   },
   {
+    "id": "audio-tio1608-d",
+    "name": "Tio1608-D",
+    "reading": "てぃおいちろくぜろはちでぃー",
+    "english": "Yamaha Tio1608-D / Tio1608-D2",
+    "aliases": [
+      "Tio1608",
+      "Tio1608-D2",
+      "ヤマハTio1608"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "YamahaのDante対応ステージボックス（2U）。マイク／ライン16入力・ライン8出力を舞台側に置き、LANケーブル1本で卓とつなぐ。現行は96kHz対応のTio1608-D2。",
+    "detail": "ひとことで言うと「TFやDM3と組むための、手軽なDanteステージボックス」。舞台袖に置いた本体にマイクをさし、卓とはetherCONのLANケーブルでつなぐので、太いアナログマルチがいらない。マイクプリ（ヘッドアンプ）のゲインとファンタム電源は卓から遠隔で操作できる。前面のUNIT IDとQUICK CONFIGスイッチを合わせて卓とつなぐと、ネットワークと音のパッチが自動で組まれる。Danteの機器なので、CL/QLなど他のYamaha卓や、Danteを使うほかのシステムのI/Oとしても使える。",
+    "usage": "小〜中規模のライブ、演劇、イベントで、TFシリーズやDM3の舞台側の入出力として使う。",
+    "examples": [
+      "初めてつなぐとき：前面のUNIT IDを決め、QUICK CONFIGをTFならON、DM3ならOFFにして、卓のDante端子とPrimaryをLANケーブルでつなぐ。TFはQuick Config、DM3はAuto Configでパッチが自動で組まれる。",
+      "TFで台数を増やすとき：TFにDanteカードNY64-Dを挿すと最大3台までつなげる（入力48ch分）。DM3でつなげるのは1台。",
+      "ゲインを決めるとき：卓のINPUT画面（DM3はPATCH画面）から、本体のゲインとファンタム電源を操作する。",
+      "CL/QLやRIVAGE PMなど大きなシステムで使うとき：Dante ControllerでパッチしてI/Oラックとして使う。卓からのゲイン操作に対応するかはYamahaの互換表で確かめる。",
+      "回線を二重にしたいとき：Secondary端子に別のネットワークをつなぐと音声は冗長化できる。"
+    ],
+    "pitfalls": [
+      "Tio1608-D（初代）はYamaha公式で生産完了。現行のTio1608-D2は88.2/96kHzにも対応するが、初代は44.1/48kHzだけ。",
+      "卓からのゲイン・ファンタム操作はPrimary側だけで、Secondary側では効かない。冗長構成でもPrimaryを必ずつなぐ。",
+      "QUICK CONFIGのON/OFFはつなぐ卓で変わる（TFはON、DM3はOFF）。違うとパッチが自動で組まれない。",
+      "Danteの送受信は16送り・8受け。本体の端子数と同じで、それ以上は増えない。",
+      "名前の似たRio1608-D/D2（CL/QL/RIVAGE向けのRシリーズ）や、RUio16FLX-Dとは別の機種。"
+    ],
+    "japan": "型番どおり「Tio1608-D」「Tio1608-D2」と呼ぶ。",
+    "us": "Yamaha Tio1608-D / Tio1608-D2。",
+    "uk": "Yamaha Tio1608-D / Tio1608-D2。",
+    "note": "遅延はYamahaが卓とのDante接続（受信レイテンシー0.25ms片道設定）で測った値。UNIT ID・QUICK CONFIGの手順と対応卓はD2の公式資料で確認したもの。",
+    "related": [
+      "ステージボックス",
+      "Dante",
+      "DM7",
+      "RUio16FLX-D",
+      "ヘッドアンプ",
+      "ファンタム電源"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Yamaha｜Tio1608-D2 Overview",
+        "url": "https://usa.yamaha.com/business/audio/products/interfaces/tio1608-d2/"
+      },
+      {
+        "label": "Yamaha｜Tio1608-D2 仕様書（PDF）",
+        "url": "https://jp.yamaha.com/files/download/other_assets/2/2168582/Tio1608-D2.pdf"
+      },
+      {
+        "label": "Yamaha｜Tio1608-D Specifications（Discontinued）",
+        "url": "https://usa.yamaha.com/business/audio/products/interfaces/tio1608-d/specs.html"
+      },
+      {
+        "label": "ヤマハ｜Tio1608-D（生産完了品）",
+        "url": "https://jp.yamaha.com/products/proaudio/interfaces/tio1608-d/training.html"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-26",
+    "manufacturer": "Yamaha",
+    "specs": [
+      {
+        "label": "入出力",
+        "value": "マイク／ライン入力16（XLR・TRSコンボ）、ライン出力8（XLR）"
+      },
+      {
+        "label": "Dante",
+        "value": "16送り・8受け、Primary／Secondary（etherCON、1000BASE-T）"
+      },
+      {
+        "label": "サンプリング周波数",
+        "value": "D2 44.1〜96kHz / 初代D 44.1・48kHz"
+      },
+      {
+        "label": "マイクプリ",
+        "value": "ゲイン-6〜+66dB（卓から遠隔）、+48Vファンタム（ch単位）"
+      },
+      {
+        "label": "遅延",
+        "value": "D2 96kHzで1.3ms未満・48kHzで2.6ms未満（DM3接続）/ 初代D 3ms未満（TF5＋NY64-D）"
+      },
+      {
+        "label": "対応卓",
+        "value": "TF（NY64-Dで最大3台）、DM3（1台）、CL/QLなどDante卓"
+      },
+      {
+        "label": "電源・大きさ",
+        "value": "100〜240V・50W、2U（480×88×364mm）、5.7kg"
+      }
+    ],
+    "genre": "I/O・インターフェース"
+  },
+  {
     "id": "audio-dm-editor",
     "name": "DM Editor",
     "reading": "でぃーえむえでぃたー",

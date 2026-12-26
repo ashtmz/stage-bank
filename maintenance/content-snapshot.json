@@ -10813,6 +10813,57 @@
     ]
   },
   {
+    "id": "audio-tio1608-d",
+    "name": "Tio1608-D",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "YamahaのDante対応ステージボックス（2U）。マイク／ライン16入力・ライン8出力を舞台側に置き、LANケーブル1本で卓とつなぐ。現行は96kHz対応のTio1608-D2。",
+    "hash": "10f9c763b6933d37c6458ad00f5f603a8e9cf5446ef2074368200f4ed8afe88c",
+    "fields": {
+      "id": "a759ec9d7a9c5b63ea01de0ff2c20d3770a10c77ec0a7c074a8b8427cec2728b",
+      "name": "94be7233171f50c85a592f7c8afc68bb40c58aaad9306e53e552f1b1fb7c8581",
+      "reading": "a9b45f0ff130fda5bf4e26e805b1b105ea1fb08e09980dd3ab36acc5ac234af7",
+      "english": "c1e38db1794249068389d1eaab8719abdbe24d118e068100b55a5f07105bffb1",
+      "aliases": "7d8d1c80d1710adf3d288d3ca0ba8307a53cffc2d4bb1a684990cf39856d137f",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "acabdc94c89fdb0f00c777b975a3ec898148499381d51758b39ad5c2500b0450",
+      "detail": "bbfb340676ccb6b086fdf62fd1abe3d4abd4449eb8e801658679173c92eb86d7",
+      "usage": "dac4354fa4b504fd0b89e7fb2484e367122c1d1ae70422281798c024cf9999c1",
+      "examples": "3d2203766f787e599c39af9de8331a09e4c8364e7a02daaa4f081361ae382fdd",
+      "pitfalls": "4aa6558f4bc2b3d78cdd478b69a11683bd44f17ead44b8c06a19c2416a5fc1df",
+      "japan": "07d5147906aa245ba8c36f37807c7c80bbf8258c38e4f1c565b1a1da99915559",
+      "us": "e77a1da481c903f1e49471670727f576ebfbe28512b335f8ae8419fe6cda5aef",
+      "uk": "e77a1da481c903f1e49471670727f576ebfbe28512b335f8ae8419fe6cda5aef",
+      "note": "8adb47b31233feceb923945cb508bb6e9302a9e0056921d28e2628dd74e94cac",
+      "related": "e79acf764ac68302460e9068c69cf1af0a0505e434556690d85008e02725299b",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "747dac807773c406b0147ba9d8d73c5ed84f8ba8fac4a9c60c2131fcb91a74d2",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "32e22abb29bb17217f058a4979c64a2773f330da14ba5b66df4d628e6d933128",
+      "specs": "33dd64bdf51e6dd57ee0ee16b2bcccc2d7609e30cdc236c9e2170cea580d2723",
+      "genre": "bddde8615b9d37c1c0efacc58c90476bae9e8bcad37d344865a83eda735cda35"
+    },
+    "sources": [
+      {
+        "label": "Yamaha｜Tio1608-D2 Overview",
+        "url": "https://usa.yamaha.com/business/audio/products/interfaces/tio1608-d2/"
+      },
+      {
+        "label": "Yamaha｜Tio1608-D2 仕様書（PDF）",
+        "url": "https://jp.yamaha.com/files/download/other_assets/2/2168582/Tio1608-D2.pdf"
+      },
+      {
+        "label": "Yamaha｜Tio1608-D Specifications（Discontinued）",
+        "url": "https://usa.yamaha.com/business/audio/products/interfaces/tio1608-d/specs.html"
+      },
+      {
+        "label": "ヤマハ｜Tio1608-D（生産完了品）",
+        "url": "https://jp.yamaha.com/products/proaudio/interfaces/tio1608-d/training.html"
+      }
+    ]
+  },
+  {
     "id": "audio-transfer",
     "name": "伝達関数",
     "category": "audio",

@@ -1,5 +1,43 @@
 [
   {
+    "id": "2026-12-27-01",
+    "date": "2026-12-27",
+    "title": "Tio1608-D（Yamaha ステージボックス）を機材に追加",
+    "summary": "Yamaha公式資料を確認し、Tio1608-D／D2を機材ページ（I/O・インターフェース）に追加しました。",
+    "type": "update",
+    "total": 1236,
+    "contentHash": "ee57726c94da451c8ef7a9f03f41a20c6ef1eda303feb85ecfadcf096ccf6a91",
+    "added": [
+      {
+        "id": "audio-tio1608-d",
+        "name": "Tio1608-D",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "YamahaのDante対応ステージボックス（2U）。マイク／ライン16入力・ライン8出力を舞台側に置き、LANケーブル1本で卓とつなぐ。現行は96kHz対応のTio1608-D2。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Yamaha｜Tio1608-D2 Overview",
+        "url": "https://usa.yamaha.com/business/audio/products/interfaces/tio1608-d2/"
+      },
+      {
+        "label": "Yamaha｜Tio1608-D2 仕様書（PDF）",
+        "url": "https://jp.yamaha.com/files/download/other_assets/2/2168582/Tio1608-D2.pdf"
+      },
+      {
+        "label": "Yamaha｜Tio1608-D Specifications（Discontinued）",
+        "url": "https://usa.yamaha.com/business/audio/products/interfaces/tio1608-d/specs.html"
+      },
+      {
+        "label": "ヤマハ｜Tio1608-D（生産完了品）",
+        "url": "https://jp.yamaha.com/products/proaudio/interfaces/tio1608-d/training.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-26-09",
     "date": "2026-12-26",
     "title": "AVB の用語ページを更新",
