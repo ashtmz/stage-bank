@@ -4723,7 +4723,8 @@
       "VLAN",
       "レイテンシー",
       "DS100M",
-      "NETGEAR M4250-40G8F-PoE+"
+      "NETGEAR M4250-40G8F-PoE+",
+      "AVB Tool"
     ],
     "regions": [
       "JP",
@@ -4817,7 +4818,8 @@
     "note": "",
     "related": [
       "AVB",
-      "DS100M"
+      "DS100M",
+      "AVB Tool"
     ],
     "regions": [
       "JP",
@@ -8931,6 +8933,113 @@
       }
     ],
     "genre": "I/O・インターフェース"
+  },
+  {
+    "id": "audio-rme-avb-tool",
+    "name": "AVB Tool",
+    "reading": "えーぶいびーつーる",
+    "english": "RME AVB Tool",
+    "aliases": [
+      "RME AVB Tool",
+      "AVBツール"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "RMEのハーフラック型の変換器。マイク・ライン4ch、MADI、AVB（Milan）の音を1台で行き来させ、ヘッドホンで確かめられる。",
+    "detail": "ひとことで言うと「AVBとMADIの間に置く、現場の何でも屋の小箱」。マイクプリ4ch、ライン出力2ch、ヘッドホン出力、MADI 2系統（同軸BNCとSFP）、AVBのLAN端子1つを持ち、中のルーティングで自由に行き来させる。AVB側ではMilan認証を受けた機器として、音を受ける側にも送る側にもなる。名前に「Tool」と付くがソフトではなくハードウェア。卓に頼らず、前面の画面とつまみ、またはブラウザーの画面で設定できるので、ネットワークの途中の音を聞いて確かめる用途にも向く。",
+    "usage": "MADIの卓とMilanのスピーカー系をつなぐ、舞台上のマイクをAVBへ載せる、AVBの音をヘッドホンで確かめるときに使う。",
+    "examples": [
+      "初めてつなぐとき：AVB対応スイッチにつなぎ、Milan Managerなど別のコントローラーで送り側と受け側を結ぶ。本体だけではストリームを結べない。",
+      "設定を変えるとき：同じネットワークのパソコンやスマホのブラウザーで「avbtool.local」かIPアドレスを開く。USBでつないで設定することもできる。",
+      "MADI卓とつなぐとき：MADIの入力をAVBの送り出しに割り当て、AVBで受けた音をMADIに返す。",
+      "MADIを二重にしたいとき：同軸が切れたら光に自動で切り替える設定がある。送る側の冗長は、両方の出力に同じルーティングを手で組む。",
+      "音を確かめたいとき：前面からどの入力でもヘッドホンに一時的に出し、メーターとストリームの状態表示で原因を探す。",
+      "場面ごとに切り替えるとき：ルーティングやゲインをプリセット（ユーザー15個）に保存して呼び出す。"
+    ],
+    "pitfalls": [
+      "ソフトではなく機材。RMEのパソコン用ソフトの名前と思い込まない。",
+      "ストリームを結ぶコントローラー（ATDECCコントローラー）は内蔵していない。Milan Managerなど別のソフトが要る。",
+      "AVBの音は1GbEのみ。100Mbpsのリンクでは流れない。途中のスイッチもAVB対応品にする。",
+      "1本のストリームの最大チャンネル数はサンプリングレートで変わる（48kHzで16ch、96kHzで12ch、192kHzで8chまで）。",
+      "リモート操作にパスワードはない。同じネットワークにいる人なら誰でも設定を変えられるので、ネットワークを分ける。",
+      "前面のロックはリモートからの変更を止めない。ロック番号を忘れるとRMEのサポートにPUKを頼む必要がある。",
+      "USBは設定用で、パソコンとの音のやり取りはできない。パソコンにAVBで録るならDigiface AVBなど別の機器になる。",
+      "AVB用のLAN端子は1つ。冗長の仕組みはMADI側にある。"
+    ],
+    "japan": "「AVB Tool」。メーカー名を付けて「RME AVB Tool」と呼ぶことが多い。",
+    "us": "RME AVB Tool。",
+    "uk": "RME AVB Tool。",
+    "note": "製品ページの記載はファームウェア1.7.1、2026年9月8日付の説明書はファームウェア2.0.1。消費電力は製品ページに13Wと20Wの2つの値があり、説明書は13W。日本での取扱い店は確認していない。",
+    "related": [
+      "AVB",
+      "Milan",
+      "MADI",
+      "ワードクロック",
+      "ファンタム電源",
+      "SFP",
+      "NETGEAR M4250-40G8F-PoE+",
+      "NETGEAR M4250-26G4XF-PoE+",
+      "NETGEAR M4250-10G2F-PoE+"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "RME｜AVB Tool",
+        "url": "https://rme-audio.de/avb-tool.html"
+      },
+      {
+        "label": "RME｜AVB Tool User's Guide（Firmware 2.0.1）",
+        "url": "https://docs.rme-audio.de/shared/_attachments/AVBTool_E_online.pdf"
+      },
+      {
+        "label": "RME｜MILAN certified firmware",
+        "url": "https://rme-audio.de/milan-firmware.html"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "RME",
+    "version": "ファームウェア2.0.1（2026年9月8日付の説明書）",
+    "genre": "I/O・インターフェース",
+    "specs": [
+      {
+        "label": "アナログ",
+        "value": "XLR/TRSコンボ入力4（マイク・ライン・Hi-Z、ファンタムはXLRのみ）、ライン出力2、ヘッドホン出力1"
+      },
+      {
+        "label": "MADI",
+        "value": "同軸BNCとSFP（光、モジュールは別売）の2系統、各64chまで（48kHz）"
+      },
+      {
+        "label": "AVB",
+        "value": "1GbEのRJ45が1つ。音声ストリームは送り・受け各8本、AAFまたはAM824、全体で128chまで。Milan認証"
+      },
+      {
+        "label": "サンプリングレート",
+        "value": "44.1kHz〜192kHz"
+      },
+      {
+        "label": "遅れ",
+        "value": "AVBの送り出し初期値2ms（ブラウザー画面で変更可）。MADIの入出力は4サンプル"
+      },
+      {
+        "label": "操作",
+        "value": "前面の1.54インチ画面・つまみ・ボタン、ブラウザーのリモート画面、HTTP/JSON・ATDECC"
+      },
+      {
+        "label": "クロック",
+        "value": "ワードクロック入出力（BNC）、SteadyClock FS"
+      },
+      {
+        "label": "大きさ・電源",
+        "value": "ハーフラック 215×44×130mm、1.0kg。外部電源12V 2A（ロック付き）"
+      }
+    ]
   },
   {
     "id": "audio-dm-editor",
