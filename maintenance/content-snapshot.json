@@ -117,7 +117,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "ShureのAxient Digital（AXT Digital）の4チャンネル受信機の国内モデルで、1.2GHz帯（Z16）を受ける版。ワイヤレスマイク4本分の電波を1Uの本体1台で受けて、卓へ音声を送る。",
-    "hash": "1e569ce09bc638ab0637291ab3a4c511d948e509a22e02df0a13253e3adb7295",
+    "hash": "682b72434ce809e44dea3061dbb710f949fbadd3165c1e8d47479dd7a70616f4",
     "fields": {
       "id": "b2f5394ee9377ba369420270d060479f49768f27424b655649ed6c8fbf534d27",
       "name": "f44925b954092a9a67367d5c61b0a26f5a1594aea00230f97c7a78774cac1736",
@@ -135,7 +135,7 @@
       "us": "95d578ec4a39d2af2d9a89c576030db471f35bbd2674f63868aee093176279e8",
       "uk": "6d6cdc650838cfcc96b87c58ffd153b962a505af064bd802b57522c9be80d09b",
       "note": "b35679fe5f581acd463fcf6b123e4537730b85fdb718a4f0373e08ab24f4a986",
-      "related": "62633c863d0e7ff74b8dfa86fc2635a74f5fd4638529098e3a354ac5d84655f8",
+      "related": "535e0f68d1f92e930edca84e87a117cd9dc88fc9bb877df83dbdcaccf3567f56",
       "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
       "sources": "20c0ec70cb4848ef94ea47d4b83ed5e00c2e473eee90aca96816a68a84f66957",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -775,7 +775,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "一組の受信アンテナなどから得た電波を、複数の受信機へ分配する構成。音声信号の分岐とは別の高周波系統。",
-    "hash": "7d4cf4f037354d3cb3140da4de787e624935aaf605232251f64ece6f49f0e3d4",
+    "hash": "ed48d0cab928b9feb7ee9339180e3754d8f6357aecd2600a4e14fb230284ed35",
     "fields": {
       "id": "dcf919a9695fdd4d6f450307c974a37723c39afe86f34fcdca0aa75cdeef2da3",
       "name": "f459eadae08d440b14a556509f5b683b95d55a6c1927491f661b57ac1d30cf9e",
@@ -790,7 +790,7 @@
       "us": "6711a374ee540d03544476915f1531dd3bd4f09f7fc10db3c69b0cef4142476c",
       "uk": "6711a374ee540d03544476915f1531dd3bd4f09f7fc10db3c69b0cef4142476c",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "f5703f6f376933257136fc52f54fd5ef1fb5f44a44c0d140d98fd8a90728c073",
+      "related": "3e937af63e5c9cc070880fa402378a0c3cc5c4b8b8c7cdca9b2175e03f49d19a",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "9399e90f818cc2dff8756342b754df08c31d71d355dba12e595fc1dd54a823f5",
       "kind": "9c8c8be40fd165e634b628adb702feaf2e8ec4bfa2740ed216742cd0619b861a",
@@ -9904,6 +9904,61 @@
     ]
   },
   {
+    "id": "audio-shure-ua845uwb",
+    "name": "UA845UWB",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "Shureのワイヤレス受信機用アンテナ分配器（1U）。アンテナ1組（A・B）の電波を受信機4台＋カスケード1系統へ分け、受信機の電源もまとめて配れる。国内の現行品はUA845UWB-J。",
+    "hash": "19bb4e9372aca8d9c44b7c34c384115395cba996e494283fbf6b7fd567fbb1fc",
+    "fields": {
+      "id": "bc6e61316e4add8eb4ec4f07422e1afb8509d13655cd37dc4648e3789956c662",
+      "name": "3fa750b3cc0ff9dc46184b32750c92f6ef8868c5ce445c4cd857f34f46cc608a",
+      "reading": "57a8707770ee2304097f538edfe98afaf6c541eaf9239658e4800af885ca6af9",
+      "english": "5e5126c9cc43b3c9bf829a73f4c3f50e935e45415a486c72a2ee5682b96874a6",
+      "aliases": "9548ae4d79d0d32c2197cd130178352c0dce3969c81a3619736abaca5b0d936e",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "1987ec92fbb761fec4fe22906ea205a51788443e1c2d72054615811b2c532665",
+      "detail": "f7f5f4be65a6be6294b382a1d9398397ba5442be42af86035225f243e3b3e17c",
+      "usage": "aa4b5928c552ba5d9a5ad6bfb60e7f89a84b11b2df3cdf0391717204d88fb0b3",
+      "examples": "84495752f35180eec1fcd422c879217409ab9b175bde970b4b789bf0f6f15d48",
+      "pitfalls": "c611eefa0862ae9354d4a7a9bb8ba6931cc6d2c1b8937eba27986395a7595c80",
+      "japan": "d98eb99f9439fcd096e4a18a06d7600efee62b819961327fbca9a92c52a848f9",
+      "us": "5e7d7f9874a2a02959b5c1bbc57700ae85ed5283577a59a81df6c2ec71cdc383",
+      "uk": "42fb6179361a05b4c3b4bb94c9d16dfb16c519fbeab4057b812fca612dc34afa",
+      "note": "8b3a7eeac2bbc331f60b66ddbabd01ab93628f61fc6a5e884c151a271d2d395c",
+      "related": "1a35d68726209cd91dade167677dfb2fc3d056688eed96e4d5262125b3658cd3",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "ad60f2c011771ee9aae678b4cfefe7c1c46d86a0bc70b9273e28982f42f342a8",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "758b5e6c8377990014b26e6e6ce5e243bbbe880cb63c9153537cccd6371f6a3a",
+      "specs": "0cb9918351ce07f2857de637de76eef630d25b0146c609a16b7b2b15228d9845",
+      "genre": "5046701fc3f30e88ee8415bb06bbe2942c0fbd933805821547bfd1b34830fe6d"
+    },
+    "sources": [
+      {
+        "label": "Shure｜UA845UWB 広帯域アンテナ分配システム（日本）",
+        "url": "https://www.shure.com/ja-JP/products/accessories/ua845uwb"
+      },
+      {
+        "label": "Shure｜UA845UWB Antenna Distribution System（米国）",
+        "url": "https://www.shure.com/en-US/products/accessories/ua845uwb"
+      },
+      {
+        "label": "Shure｜UA845UWB User Guide（Version 2、2019年）",
+        "url": "https://media.musson.com/mti/docs/u/a/ua845uwb_guide_en-us.pdf"
+      },
+      {
+        "label": "Shure｜UA845 UHF Antenna Distribution System User Guide（旧モデル、2004年）",
+        "url": "https://www.fullcompass.com/common/files/2462-UA845UsersGuide.pdf"
+      },
+      {
+        "label": "Shure｜UA845SWB（旧モデル、生産終了）",
+        "url": "https://www.shure.com/en-IN/products/accessories/ua845swb"
+      }
+    ]
+  },
+  {
     "id": "audio-sidechain",
     "name": "サイドチェーン",
     "category": "audio",
@@ -11398,7 +11453,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "ShureのアナログワイヤレスUHF-Rシリーズの2チャンネル受信機。ワイヤレスマイク2本分の電波を1Uの本体1台で受け、卓へ音声を送る。生産終了品。",
-    "hash": "775b7d277b8118de5bff46fa3b83e9bc9d1d95d3939ca177285cddc4f955f8a3",
+    "hash": "59cf8dd24663217fcb701cee24e74fde67fc00840a365cc63625deb636675799",
     "fields": {
       "id": "61281e039d7c00a30011912ba5f0196a994eeed386f93fcf567e3f7606a157da",
       "name": "42246a14a61fbc8a4df6dea0137e56b73ea9554d2add23b6fa6ce1f3cd756ae1",
@@ -11416,7 +11471,7 @@
       "us": "f8a0945f46ed01a40160aaf8f97d79ea6917294e94e241e3c7aafab0bdeb4223",
       "uk": "af01f5227d1b95d8f566f7147d1a67e166b591c87d53ef84c5cd7c4b04abb08e",
       "note": "d5f1d26a5eda4958e654e6d617ea155067e7905e102f9e5e6269e529df7a8677",
-      "related": "d45672b1929d3995a14813f96fefa30fbcd09ceb70fd2874218abf67f5e02c2d",
+      "related": "0617593c46ec98858a719f1dfafbdc852eb9b95f50c01c06d5e246bc9e130fb4",
       "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
       "sources": "403676039b956e557e30738d9c960bc550b37f9126830a46f44c49533167f8a9",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
