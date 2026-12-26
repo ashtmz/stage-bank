@@ -7934,6 +7934,113 @@
     "genre": "I/O・インターフェース"
   },
   {
+    "id": "video-cb-tc5b",
+    "name": "TC-5B",
+    "reading": "てぃーしーふぁいぶびー",
+    "english": "CB Electronics TC-5B timecode interface",
+    "aliases": [
+      "CB TC-5B",
+      "TC-5B-Midi",
+      "TC-5B-RS422",
+      "TC5B",
+      "CB Electronics TC-5B"
+    ],
+    "category": "video",
+    "subcategory": "機材・ソフト",
+    "definition": "英国CB Electronicsのタイムコード機器。LTC（XLR）とMTC（MIDI・USB）を読み取り・生成し、互いに変換する。音響・映像・照明の機器をタイムコードで合わせるときの間に入れる箱。",
+    "detail": "ひとことで言うと「LTCとMTCの通訳をする小さな箱」。XLRで来たLTCをそのまま通しながら、USBやMIDI端子へMTCとして渡せる（逆向きも可）。パソコンなしでも変換でき、本体だけでタイムコードを生成することもできる。USBには2つのMIDIポートがあり、設定ソフトとDAWなどの再生ソフトを同時につなげる。生成するタイムコードはワードクロックや映像の同期信号に合わせられる。Rosendahl MIF4の置き換えを想定した機種で、MIF4の切り替えコマンドにも対応する。",
+    "usage": "再生用パソコン（DAW・映像サーバー）と照明卓・音響卓のあいだで、LTCとMTCを変換してタイムコードを渡す。",
+    "examples": [
+      "初めてつなぐとき：LTCはXLR、MTCはUSB（またはMIDI端子）。電源はUSBから取る。変換だけならパソコンの設定ソフトがなくても前面パネルで設定できる。",
+      "再生ソフトのタイムコードを照明卓へ送るとき：ソフトが出すMTCをUSBで受け、LTCにしてXLRから卓へ送る。",
+      "卓からのLTCをパソコンで受けるとき：XLRでLTCを受けて、USBのMTCとしてソフトへ渡す。XLR出力からはLTCを次の機器へ送れる。",
+      "同期を合わせるとき：生成するタイムコードを、ワードクロック・SD/HDの映像同期・入力ソースのどれかに合わせる。迷ったら入力ソースに合わせる。",
+      "ラックに入れるとき：ハーフラック幅なので、ラック耳で1Uに2台並べられる。",
+      "再生を止めているのに受け側が反応してしまうとき：止まった値のタイムコード（stationary code）を出す設定（StAt）を切る。"
+    ],
+    "pitfalls": [
+      "TC-5B-Midiは販売終了。後継はTC-5net-Midi（イーサネットなしの版がそのまま後継。イーサネット付きはArt-NetとRTP-MIDIでタイムコードを送れる）。",
+      "TC-5B-RS422は別機種。MIDI端子の代わりにRS-422を持ち、Sony P2で収録機などを追いかける（チェース）用途。",
+      "上位のTC-7 Midiは1UでLTC入力2系統と分配を持つ。TC-5Bは1系統。",
+      "TC Electronic（エフェクター等のメーカー）の製品ではない。「CB」はメーカー名CB Electronicsの略。",
+      "フロントの表示は24・25が目立つが、30fpsと29.97fpsドロップも読める。"
+    ],
+    "japan": "国内では「CBのTC-5B」と呼ばれることがある。国内代理店は確認できなかった。",
+    "us": "CB Electronics TC-5B。",
+    "uk": "CB Electronics TC-5B（英国のメーカー）。",
+    "note": "生成・同期・GPIOの細かい仕様は確認日の公式ページによる。寸法・質量・対応フレームレートの一覧は公式ページに記載がない。",
+    "related": [
+      "LTC",
+      "MTC",
+      "タイムコード",
+      "MIDI",
+      "ワードクロック",
+      "Art-Net"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "CB Electronics｜TC-5（TC-5B-RS422 / TC-5B-Midi）",
+        "url": "https://www.cbelectronics.co.uk/tc5"
+      },
+      {
+        "label": "CB Electronics｜Timecode Products",
+        "url": "https://www.cbelectronics.co.uk/timecode-products"
+      },
+      {
+        "label": "CB Electronics｜TC-5/7-Midi FAQs",
+        "url": "https://www.cbelectronics.co.uk/tc5bmidi-faqs"
+      },
+      {
+        "label": "CB Electronics｜TC-5net Midi",
+        "url": "https://www.cbelectronics.co.uk/tc5net"
+      },
+      {
+        "label": "HHB｜CB Electronics TC-5B-MIDI",
+        "url": "https://www.hhb.co.uk/prod/cb-electronics/tc-5b-midi/"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "CB Electronics",
+    "specs": [
+      {
+        "label": "タイムコード",
+        "value": "LTC入出力（XLR）、MTC（MIDI 5ピンDIN入出力・USB）、LTC⇔MTC変換、生成"
+      },
+      {
+        "label": "USB",
+        "value": "USB-MIDI 2ポート（設定ソフトと別アプリを同時接続）、電源もUSBから"
+      },
+      {
+        "label": "同期",
+        "value": "ワードクロック、SD/HD映像同期、入力ソース、内部クロック"
+      },
+      {
+        "label": "制御",
+        "value": "MMC、GPIO 7＋GPI 9、リアルタイムクロック"
+      },
+      {
+        "label": "表示",
+        "value": "0.56インチ（14mm）LED"
+      },
+      {
+        "label": "大きさ",
+        "value": "ハーフラック幅（ラック耳で1Uに2台）"
+      },
+      {
+        "label": "状況",
+        "value": "TC-5B-Midiは販売終了（後継TC-5net-Midi）、TC-5B-RS422は販売中"
+      }
+    ],
+    "genre": "I/O・インターフェース"
+  },
+  {
     "id": "video-griffyn4k50",
     "name": "Christie Griffyn 4K50-RGB",
     "reading": "くりすてぃーぐりふぃんよんけーごじゅうあーるじーびー",
