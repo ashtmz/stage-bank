@@ -7668,6 +7668,128 @@
     "genre": "スピーカー・音響処理"
   },
   {
+    "id": "audio-galileo-galaxy",
+    "name": "GALAXY",
+    "reading": "ぎゃらくしー",
+    "english": "Meyer Sound Galileo GALAXY Network Platform",
+    "aliases": [
+      "Galileo GALAXY",
+      "ギャラクシー",
+      "GALAXY 408",
+      "GALAXY 816",
+      "GALAXY 816-AES3"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "Meyer Soundのスピーカー用プロセッサー。卓からの信号を受けて、スピーカーごとに音量・ディレイ・EQを整えて送り出す。音声はMilan（AVB）のネットワークでも受け渡しできる。",
+    "detail": "ひとことで言うと「Meyerのスピーカーシステムを鳴らし分ける司令塔」。メイン、サブ、フロントフィル、ディレイなど系統ごとに出力を分け、それぞれの音量・ディレイ・EQを合わせる。入力を出力に配るマトリクスは交点ごとに音量とディレイを持てるので、別の配線なしに配り方を変えられる。アナログ入出力に加えてMilan（AVB）で音声を送受信でき、ネットワークにつないだ複数台をCompass（パソコン）やCompass Go（iPad）でまとめて操作する。ラインアレイの中低域の広がりを整えるLow-Mid Beam Control、遠くのスピーカーの高域の減衰を補う大気補正も持つ。",
+    "usage": "Meyer Soundのスピーカーを使う公演・劇場・ツアーで、卓とアンプ内蔵スピーカーの間に置いて使う。",
+    "examples": [
+      "初めてつなぐとき：2つあるRJ-45のうちポート1を主系、ポート2を予備系としてスイッチにつなぎ、CompassのFind Devicesで見つける。",
+      "系統を組むとき：出力ごとにメイン・サブ・フロントフィルなどを割り当て、マトリクスで入力をどの出力にどれだけ送るか決める。",
+      "スピーカーの位置合わせ：出力ディレイとProduct Integrationで、種類の違うスピーカー同士のつながりを整える。",
+      "本番中に場面を変えるとき：設定をスナップショット（最大255）として本体に保存しておき、呼び出す。",
+      "卓からネットワークで送るとき：入力をAVBに切り替え、Milan対応の卓やI/OからAVBで受ける。",
+      "測定するとき：SIM 3のバスポート（装備している場合）から、SIM測定器に信号を引き出せる。"
+    ],
+    "pitfalls": [
+      "AES3で使う入力は対になったアナログ入力を使えなくする（AをAES3にするとBは使えない）。対の端子には何もつながない。",
+      "ネットワークはギガビット・CAT5e以上が前提。AVBで使うときはスイッチもAVB（Milan）に対応している必要がある。",
+      "入力はアナログ・AES3・AVBで、Danteの口はない。Dante機器と組むときは別に変換が要る。",
+      "3機種で入出力が違う。408は1Uで出力8、816は2Uで出力16、816-AES3は出力1〜8がAES3（16ch）で9〜16がアナログ。",
+      "ファームウェア更新中は音が止まる。本番前に済ませておく。",
+      "Low-Mid Beam ControlはMeyerのラインアレイ（最大32台）向けで、MAPPで事前に設計してから使う。種類の違うスピーカーを混ぜた列には向かない。",
+      "「Galileo」は旧型（入力6まで）のプロセッサーにも使われた名前で、GALAXYはその次の世代。Meyerのネットワーク処理基盤NADIAとは役割が違う。"
+    ],
+    "japan": "製品名どおり「GALAXY」「ギャラクシー」。",
+    "us": "Galileo GALAXY、または単にGALAXY。",
+    "uk": "Galileo GALAXY、または単にGALAXY。",
+    "note": "2016年発表（InfoComm 2016）。確認日の公式製品ページは販売中の扱いで、販売終了の表示はなかった。国内代理店の資料は確認できていない。消費電力のワット表示は公式資料になく、電流値のみ。",
+    "related": [
+      "Milan",
+      "AVB",
+      "AES3",
+      "ワードクロック",
+      "マトリクス",
+      "ラインアレイ",
+      "NADIA"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Meyer Sound｜Galileo GALAXY",
+        "url": "https://meyersound.com/product/galileo-galaxy/"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY Network Platform",
+        "url": "https://docs.meyersound.com/products/en/galileo-galaxy-network-platform.html"
+      },
+      {
+        "label": "Meyer Sound｜GALAXY Enclosures and I/O",
+        "url": "https://docs.meyersound.com/products/en/galaxy-enclosures-and-i-o.html"
+      },
+      {
+        "label": "Meyer Sound｜Datasheet — Galileo GALAXY 816",
+        "url": "https://docs-prod.meyersound.com/products/en/datasheet---galileo-galaxy-816.html"
+      },
+      {
+        "label": "Meyer Sound｜User Guide — Galileo GALAXY",
+        "url": "https://docs.meyersound.com/products/en/user-guide---galileo-galaxy.html"
+      },
+      {
+        "label": "Meyer Sound｜Low-Mid Beam Control",
+        "url": "https://docs.meyersound.com/products/en/low-mid-beam-control.html"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY 発表（2016年）",
+        "url": "https://meyersound.com/news/galileo-galaxy-infocomm"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "Meyer Sound",
+    "specs": [
+      {
+        "label": "機種",
+        "value": "GALAXY 408（1U）、GALAXY 816（2U）、GALAXY 816-AES3（2U）"
+      },
+      {
+        "label": "入力",
+        "value": "処理付き8（アナログ / AES3 / AVBを選択。408はうち4がAVBのみ）＋処理なしのAVBマトリクス入力24"
+      },
+      {
+        "label": "出力",
+        "value": "408：アナログ8、816：アナログ16、816-AES3：AES3 16ch＋アナログ8。AVB送出は8chストリーム×6"
+      },
+      {
+        "label": "処理",
+        "value": "96kHz。入力EQ 5バンド、出力EQ 10バンド、U-Shaping 5バンド、ディレイ、ハイ・ローパス、Low-Mid Beam Control、大気補正"
+      },
+      {
+        "label": "遅延",
+        "value": "アナログ入力→アナログ出力で0.6ms"
+      },
+      {
+        "label": "ネットワーク・操作",
+        "value": "Milan認証（AVB）、RJ-45×2（主・予備）、Compass / Compass Go、Crestron・AMXからの制御"
+      },
+      {
+        "label": "電源・質量",
+        "value": "PowerCON、100〜264V。816は7.6kg"
+      },
+      {
+        "label": "その他",
+        "value": "816-AES3はワードクロック入力（BNC）。SIM 3バスポートは装備している場合のみ"
+      }
+    ],
+    "genre": "スピーカー・音響処理"
+  },
+  {
     "id": "audio-dvs-pro",
     "name": "Dante Virtual Soundcard PRO",
     "reading": "だんてばーちゃるさうんどかーどぷろ",
