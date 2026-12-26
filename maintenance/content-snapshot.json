@@ -2696,6 +2696,53 @@
     ]
   },
   {
+    "id": "audio-dante-avio-analog",
+    "name": "ADP-DAI / ADP-DAO",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "AudinateのDante AVIOアダプター。ADP-DAIはアナログのライン信号をDanteに入れ、ADP-DAOはDanteの音をアナログで出す。LANケーブル1本で電源も音も通る小さな変換器。",
+    "hash": "1afaa73ac15806fead5bac44084f6d676aa71b9a022d750abe27eb48921ba417",
+    "fields": {
+      "id": "2dadaa623f9b79016775003a961fefefff715df2660326b16abf6482cb820f1d",
+      "name": "6bbe410b6eadcd5d6f432444d4dfbe16dd6cf31a41a7ae62aef2a49a4a42c3f2",
+      "reading": "9dbe6ab314854923036c1c0635c3777bed19dd2d39bb69b39579a36574c89765",
+      "english": "bab364f945baaafc5db193e124282e8468ebf4da82f8bffa05b43d1e659e2608",
+      "aliases": "2e1e8704753576d21095242411d734c93a4c9671b3891ceaac2da53a77277675",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "f95713582c7b29bdf589bcf9a183260d8ccc9b17ab3e48691a0d3b20664057ef",
+      "detail": "bff5c1679c6a1a6c5c3195f19a20e15c53ac218091e57f018cf17fc694f7730c",
+      "usage": "d161af0429a5fcfc1562c754ae23cdc0545a8cde0f72db26fb6699a4739563e3",
+      "examples": "8daf019c3835d4b42283d3b9a8d83ed406021d52299aacc1feb974fe9b556a99",
+      "pitfalls": "7266d4f69baabc6a2044adf47ea778045cf6c417515c1c6136595196034bd58f",
+      "japan": "d96e1d50ba2d9fae104c7ca1c96007e5dcd1b1a100b4de42a0bba3ffd4c88e7a",
+      "us": "6e4160894da4db51d1e9c48fe911363e6078dbff15c46fb252f25261af1aa392",
+      "uk": "6e4160894da4db51d1e9c48fe911363e6078dbff15c46fb252f25261af1aa392",
+      "note": "6c85ba8f7f166abee84758938719f3fa8525c10b92e8f2ca83de09d568b2da35",
+      "related": "8306e4eea85ee60d954d0302f3d3538c4c33c95bed81c9cab2abc64d0011efd2",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "88a0de4b4df9ba70a950f5cd6b610b2fa1a416b41d6d21567fe1f2b3cfe57f09",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "92bc9402c398b41257ebec1c62517af0294278ce96c68a2032638286a5bf1600",
+      "specs": "e2c869b84f495acf182e86046566cfb46cc954f6916bcd28e16e13d2ba92ddf9",
+      "genre": "bddde8615b9d37c1c0efacc58c90476bae9e8bcad37d344865a83eda735cda35"
+    },
+    "sources": [
+      {
+        "label": "Audinate｜Dante AVIO Analog Datasheet",
+        "url": "https://www.getdante.com/docs/dante-avio-analog-datasheet"
+      },
+      {
+        "label": "Audinate｜Dante AVIO Adapters (Live)",
+        "url": "https://www.getdante.com/products/adapters/dante-avio-adapters/live/"
+      },
+      {
+        "label": "Dante Support｜Getting Started with Dante AVIO",
+        "url": "https://support.getdante.com/hc/en-gb/articles/5452636684319-Getting-Started-with-Dante-AVIO"
+      }
+    ]
+  },
+  {
     "id": "audio-dante-connect",
     "name": "Dante Connect",
     "category": "audio",

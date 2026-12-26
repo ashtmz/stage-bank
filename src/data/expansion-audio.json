@@ -8710,6 +8710,107 @@
     "genre": "I/O・インターフェース"
   },
   {
+    "id": "audio-dante-avio-analog",
+    "name": "ADP-DAI / ADP-DAO",
+    "reading": "えーでぃーぴーでぃーえーあい でぃーえーおー",
+    "english": "Audinate Dante AVIO Analog Input / Output Adapter",
+    "aliases": [
+      "ADP-DAI",
+      "ADP-DAO",
+      "ADP-DAI-AU-2X0",
+      "ADP-DAI-AU-1X0",
+      "ADP-DAO-AU-0X2",
+      "ADP-DAO-AU-0X1",
+      "Dante AVIO",
+      "AVIOアダプター"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "AudinateのDante AVIOアダプター。ADP-DAIはアナログのライン信号をDanteに入れ、ADP-DAOはDanteの音をアナログで出す。LANケーブル1本で電源も音も通る小さな変換器。",
+    "detail": "ひとことで言うと「アナログ機器をDanteにつなぐための、ケーブル型の小さな変換器」。片側がRJ45、反対側がXLRで、入力用（DAI、XLRメス）と出力用（DAO、XLRオス）がある。どちらも1chと2ch版がある。電源はPoEで取るので、PoE対応スイッチにさせばそれだけで動く。ワイヤレス受信機や卓のライン出力をDanteに乗せたり、Danteの音をパワーアンプやパワードスピーカーに届けたりするのに使う。設定はほかのDante機器と同じくDante Controllerで行い、AES67やDante Domain Managerにも対応する。",
+    "usage": "Danteの卓やシステムに、Dante非対応のワイヤレス受信機・再生機・パワードスピーカーなどを数ch足すときに使う。",
+    "examples": [
+      "初めてつなぐとき：RJ45をPoE対応スイッチにさす。PoEのないスイッチなら間にPoEインジェクターを入れる。RJ45側のLEDが2つとも緑になれば通信できている。",
+      "入れる音・出す音を決めるとき：Dante ControllerのRoutingで、DAIの送りを卓の入力へ、卓の出力をDAOの受けへパッチする。",
+      "レベルを合わせるとき：つなぐ機器に合わせて、基準レベル（+24dBu、+4dBu、0dBu、0dBV、-10dBVなど）をDante Controllerで選ぶ。",
+      "ワイヤレス受信機をDanteに入れるとき：受信機のXLR出力にDAIをさせば、受信機の近くで変換できて長いアナログ線がいらない。",
+      "パワードスピーカーに送るとき：スピーカーの入力にDAOをさし、LANだけ引けば遠い客席側にも音を届けられる。"
+    ],
+    "pitfalls": [
+      "ライン信号用。マイクを直接つないで使うものではない（マイクプリやファンタム電源の仕様は公式資料にない）。",
+      "LAN端子は1つだけなので、Primary/Secondaryの二重化はできない。",
+      "PoEがないと動かない。PoE非対応のスイッチにさしても電源が入らない。",
+      "入力は「DAI」でXLRメス、出力は「DAO」でXLRオス。型番末尾の2X0（2入力）・0X2（2出力）・1X0・0X1でch数と向きがわかる。",
+      "Audinateにはねじ止め端子などの「Dante AVIO Install」シリーズもあるが、型番も形も別の製品。"
+    ],
+    "japan": "型番どおり「ADP-DAI」「ADP-DAO」、または「Dante AVIO（アナログ）」と呼ぶ。",
+    "us": "Audinate Dante AVIO Analog Input / Output Adapter。",
+    "uk": "Audinate Dante AVIO Analog Input / Output Adapter。",
+    "note": "基準レベル、サンプリング周波数、遅延、PoEクラスはAudinateのデータシートで確認したもの。出力アダプターの消費電力はデータシートに記載がない。",
+    "related": [
+      "Dante",
+      "AES67",
+      "PoE",
+      "ラインレベル",
+      "dBu",
+      "Tio1608-D"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Audinate｜Dante AVIO Analog Datasheet",
+        "url": "https://www.getdante.com/docs/dante-avio-analog-datasheet"
+      },
+      {
+        "label": "Audinate｜Dante AVIO Adapters (Live)",
+        "url": "https://www.getdante.com/products/adapters/dante-avio-adapters/live/"
+      },
+      {
+        "label": "Dante Support｜Getting Started with Dante AVIO",
+        "url": "https://support.getdante.com/hc/en-gb/articles/5452636684319-Getting-Started-with-Dante-AVIO"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-26",
+    "manufacturer": "Audinate",
+    "specs": [
+      {
+        "label": "型番",
+        "value": "入力 ADP-DAI-AU-1X0（1ch）・2X0（2ch） / 出力 ADP-DAO-AU-0X1（1ch）・0X2（2ch）"
+      },
+      {
+        "label": "端子",
+        "value": "RJ45 ＋ XLR（入力はメス、出力はオス）"
+      },
+      {
+        "label": "最大レベル（バランス）",
+        "value": "入力 +24dBu / 出力 +18dBu。+4dBu・0dBu・0dBV・-10dBVにも切り替え"
+      },
+      {
+        "label": "Dante",
+        "value": "44.1〜96kHz、16/24/32bit、AES67・Dante Domain Manager対応"
+      },
+      {
+        "label": "遅延",
+        "value": "Dante Controllerで設定（入力アダプターは1・2・5msから選ぶ）"
+      },
+      {
+        "label": "電源",
+        "value": "PoE（IEEE 802.3af）。入力はClass 1・2W未満"
+      },
+      {
+        "label": "音質",
+        "value": "20Hz〜20kHz（±0.5dB）、ダイナミックレンジ100dB以上"
+      }
+    ],
+    "genre": "I/O・インターフェース"
+  },
+  {
     "id": "audio-dm-editor",
     "name": "DM Editor",
     "reading": "でぃーえむえでぃたー",

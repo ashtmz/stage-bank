@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-27-05",
+    "date": "2026-12-27",
+    "title": "ADP-DAI / ADP-DAO（Audinate Dante AVIO）を機材に追加",
+    "summary": "Audinate の Dante AVIO アナログ入力・出力アダプターを、公式データシートで確認して機材ページに追加しました。",
+    "type": "update",
+    "total": 1240,
+    "contentHash": "70ceffcd1a6bb1c80da907e139e3e39ebccb36bd8021088f182454a31ebc3063",
+    "added": [
+      {
+        "id": "audio-dante-avio-analog",
+        "name": "ADP-DAI / ADP-DAO",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "AudinateのDante AVIOアダプター。ADP-DAIはアナログのライン信号をDanteに入れ、ADP-DAOはDanteの音をアナログで出す。LANケーブル1本で電源も音も通る小さな変換器。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Audinate｜Dante AVIO Analog Datasheet",
+        "url": "https://www.getdante.com/docs/dante-avio-analog-datasheet"
+      },
+      {
+        "label": "Audinate｜Dante AVIO Adapters (Live)",
+        "url": "https://www.getdante.com/products/adapters/dante-avio-adapters/live/"
+      },
+      {
+        "label": "Dante Support｜Getting Started with Dante AVIO",
+        "url": "https://support.getdante.com/hc/en-gb/articles/5452636684319-Getting-Started-with-Dante-AVIO"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-04",
     "date": "2026-12-27",
     "title": "M4250-26G4XF-PoE+（NETGEAR GSM4230PX）を機材に追加",
