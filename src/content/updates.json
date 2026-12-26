@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-27-10",
+    "date": "2026-12-27",
+    "title": "PlayAUDIO1U（iConnectivity）を機材に追加",
+    "summary": "2台のパソコンを自動で切り替えるライブ再生用オーディオ／MIDIインターフェース PlayAUDIO1U を、メーカー資料を確認して機材ページ（I/O・インターフェース）に追加しました。",
+    "type": "update",
+    "total": 1245,
+    "contentHash": "a7d435129bd05be1d316cb9726fb98d404123d3f51260ba0520236bd795719be",
+    "added": [
+      {
+        "id": "audio-playaudio1u",
+        "name": "PlayAUDIO1U",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "iConnectivityのライブ再生用オーディオ／MIDIインターフェース（1U）。2台のパソコンをUSB-Cでつなぎ、メインが止まったら予備へ自動で切り替えて音を出し続ける。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "iConnectivity｜PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/playaudio1u"
+      },
+      {
+        "label": "iConnectivity｜Creating a Redundant Playback Rig with PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/blog/creating-a-redundant-playback-rig-with-playaudio1u"
+      },
+      {
+        "label": "iConnectivity｜PlayAUDIO1U User Guide（PDF）",
+        "url": "https://www.iconnectivity.com/s/PlayAUDIO1U-user-guide-2026-03-18.pdf"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-09",
     "date": "2026-12-27",
     "title": "UA845UWB（Shure）を機材に追加",

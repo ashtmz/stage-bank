@@ -8674,6 +8674,53 @@
     ]
   },
   {
+    "id": "audio-playaudio1u",
+    "name": "PlayAUDIO1U",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "iConnectivityのライブ再生用オーディオ／MIDIインターフェース（1U）。2台のパソコンをUSB-Cでつなぎ、メインが止まったら予備へ自動で切り替えて音を出し続ける。",
+    "hash": "f72d8691fef985a3ca111129709a68aceca2b9e4d243714fe55822545c400808",
+    "fields": {
+      "id": "379b17f4fdd47e013ae949f37ceab06075c9745101e1d4e07c0b621fa7b67d30",
+      "name": "067d8ed1657071e0addf0f8d40f093bee2f3db4c76c1f59627b8e8159166ab93",
+      "reading": "d3592db6db19d5653f1113ae9d7f7c27ed911e56c74fd89083918b4146c071c0",
+      "english": "ad8ba15ab50387adbf08ee725adabfa86d3729d8ac67a84e9e324954769ac4fb",
+      "aliases": "50a58cb04d42a3cee85bc51f855a2310577096f9c6db8d5769c1714a52366efe",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "4ebc457187279afc15d9df8ece56375039eca315e97e265d09c02258a11ced1a",
+      "detail": "d30da6cf9b333f48cc8365096dcb755da1f325bbbecab0552a8731549cdc802f",
+      "usage": "de1bf7f6d57ddfaa7f9aadb4d5ae20d3b63b1c4791d0edf642da46ac57fb5f69",
+      "examples": "4e529455b044b518a9c8130a8a2b13b1fa37d9208e2bee6d0dd3c109fe2da49b",
+      "pitfalls": "80ccfbca196dabc7491166cec92080c974c06514e71ed4e203c67194ad63ccae",
+      "japan": "5095cae71a5725affd933566bf19692eedf244bd38778e11a7a5b43371ff535d",
+      "us": "dacc6f30dde604d92de17fae3a8ea32db91e19879581dbb33bfbdfcf2ef49777",
+      "uk": "dacc6f30dde604d92de17fae3a8ea32db91e19879581dbb33bfbdfcf2ef49777",
+      "note": "7f7acd365a3bdad167adf2de76ce7968f63aabadc97270e2c8dc6c692b71b068",
+      "related": "5d4efc95a5de98ff05e7541f0d2ae4a3c5b3ed0901c2085d3832bc26f9c48507",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "bb481114758ec742c978fdb8ffa5129fa5fa667d780ffabde279e7105dd89d78",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "1b5d993913a8f7bdb6c573955fce6144a70e771a58ed9a608a317b97dcbcd066",
+      "specs": "7c23aadf7853d037427fb8e933ba054dfd90401342daff29374f5350b0d1913a",
+      "genre": "bddde8615b9d37c1c0efacc58c90476bae9e8bcad37d344865a83eda735cda35"
+    },
+    "sources": [
+      {
+        "label": "iConnectivity｜PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/playaudio1u"
+      },
+      {
+        "label": "iConnectivity｜Creating a Redundant Playback Rig with PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/blog/creating-a-redundant-playback-rig-with-playaudio1u"
+      },
+      {
+        "label": "iConnectivity｜PlayAUDIO1U User Guide（PDF）",
+        "url": "https://www.iconnectivity.com/s/PlayAUDIO1U-user-guide-2026-03-18.pdf"
+      }
+    ]
+  },
+  {
     "id": "audio-polarity",
     "name": "極性",
     "category": "audio",
