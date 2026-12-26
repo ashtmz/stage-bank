@@ -4942,7 +4942,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Meyer Soundのスピーカー用プロセッサー。卓からの信号を受けて、スピーカーごとに音量・ディレイ・EQを整えて送り出す。音声はMilan（AVB）のネットワークでも受け渡しできる。",
-    "hash": "59f8d702df2cfcbf2bd95008dfd2fe08e4831e0d8df5549a07816c44c0f9a734",
+    "hash": "ed75eed86a2bf904d5839dfe66bf951f5524d39ca7988452d7c600198212a503",
     "fields": {
       "id": "79fdc780063fc42df71ad18be26a183930a9ebe3022a7dd55e0f9610663f109d",
       "name": "cf2e1bca22286ba51f895f9d2b32b6b23fb623d0fc67898e8d2059c0f6ac3dbd",
@@ -4960,7 +4960,7 @@
       "us": "ce7307dbadb6ceeb26c850026dfa3f06ec1af7ef0f01834ccf18ed52b181c8c5",
       "uk": "ce7307dbadb6ceeb26c850026dfa3f06ec1af7ef0f01834ccf18ed52b181c8c5",
       "note": "1dc0fa84c75f9a3991dd6aee0aba654ececf48365d5c6d964338814d3b0f17f3",
-      "related": "4e1555fc876974542c5ab8d259024badfe2376c5be888332b221154a0c88f75d",
+      "related": "0ea5abf09f8abb325bfc454245e5e0a79cc4c9b0d9c1cf18ee465027e5c8b39e",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "c396ce2f2af2e6d8102fb4ac372a39e057330fbb47ab08c385455e21ab338036",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -6951,6 +6951,61 @@
       {
         "label": "NTi Audio｜Calibration & Service",
         "url": "https://old25.nti-audio.com/en/support/calibration-service"
+      }
+    ]
+  },
+  {
+    "id": "audio-meyer-sim",
+    "name": "SIM",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "Meyer Soundの音響測定システム。卓やプロセッサーの出力（基準）と測定点の信号を比べて、スピーカーや客席での周波数特性と位相を測る。名前は「Source Independent Measurement（音源によらない測定）」の略。",
+    "hash": "15ed34b97960b32dcd0cef37165f8b088f091058672b6f9319c8f5ec6212df31",
+    "fields": {
+      "id": "26404d00d4e69e33190dd15bd6e092d0a978f5efb8d1a65074f94f5c29626caf",
+      "name": "286102e9476d37f3b042e182c4e00ff7a436a4946a5befb6a9eba47c8f5012be",
+      "reading": "aaabe8932504ed38008917c59d1fed579596908efd5ddc242c535766c2132a8a",
+      "english": "59fe80e09635c18750964498e894db04c79333b3b698987cdcf60e1e2a5fb303",
+      "aliases": "ceaa00bdcb8849c9b9a8c078de43312dafcaa8086af915f32d83470a559f6bca",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "8e1e579c2a6689e6e9d9b0459825984c7db4d526772351b97e661fa55695516a",
+      "detail": "662a63985bab80192c3bcf4ccf20476a4d927e04afbd479791c74a248a4e9808",
+      "usage": "ad65a4fa4f5c20da2bbdf60652739dfac7f6b8ee2165ac07f44380f428efc682",
+      "examples": "41b5b7599be106821e1bea6c1d1837b41737b1803fc18dd7c9ae6bb9990b8e10",
+      "pitfalls": "d57778637c8625ef3bade8f7ad233eb343b44775fec6349b541ff3ca6f7f5945",
+      "japan": "bcb98f83fad7746b7233fada05c236901c8e58c4423ede52a8df2cec9ebd34be",
+      "us": "8f087c0b7c7bd78138f6566f45a66294bb74795858b1a9f339f0d62199e12cf5",
+      "uk": "8f087c0b7c7bd78138f6566f45a66294bb74795858b1a9f339f0d62199e12cf5",
+      "note": "f3f4711854608655c5cfe268fa18c539bf261557b34512d99af8b23e3d9bac3e",
+      "related": "7e5afce8b062bb670177bd870d925e4553e66938e8ef94ef23caab753cc4799b",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "a77f8d9de86b8443221cb4cc484819f02047868d9081c142dbde980978f80ad4",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "d783c28cf66c4194539a94753bdfa400b23b9027a7acbc16de2061f107c3be9c",
+      "specs": "e4c5b33f7c249eb12b718365a1cf2f73b53327cd96c05f47de6f55c292191ecc",
+      "genre": "9a8fb17fea048ea76f7fd3e73595df02a1a998967a057f7be118f6123a58e7c5"
+    },
+    "sources": [
+      {
+        "label": "Meyer Sound｜Legacy Products（SIM 3、SIM System II）",
+        "url": "https://docs.meyersound.com/products/en/legacy.html"
+      },
+      {
+        "label": "Meyer Sound｜SIM II Inducted Into the TECnology Hall of Fame",
+        "url": "https://meyersound.com/video/sim-ii/"
+      },
+      {
+        "label": "Meyer Sound｜GALAXY Enclosures and I/O",
+        "url": "https://docs.meyersound.com/products/en/galaxy-enclosures-and-i-o.html"
+      },
+      {
+        "label": "Live Design｜Examining Meyer Sound's SIM 3",
+        "url": "https://www.livedesignonline.com/audio-examining-meyer-sound-s-sim-3"
+      },
+      {
+        "label": "Bob Hodas｜SIM FAQs",
+        "url": "https://www.bobhodas.com/sim-faqs.php"
       }
     ]
   },

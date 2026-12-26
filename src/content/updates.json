@@ -1,5 +1,83 @@
 [
   {
+    "id": "2026-12-27-11",
+    "date": "2026-12-27",
+    "title": "SIM（Meyer Sound）を機材に追加",
+    "summary": "Meyer Soundの音響測定システムSIM（SIM 3・SIM System II）を、新しいジャンル「測定機器」に追加しました。",
+    "type": "update",
+    "total": 1246,
+    "contentHash": "e8bfe0f8bf7d18257d69f51d17ed3e2ae397c9da8d03a80499ee78ba219b71f1",
+    "added": [
+      {
+        "id": "audio-meyer-sim",
+        "name": "SIM",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Meyer Soundの音響測定システム。卓やプロセッサーの出力（基準）と測定点の信号を比べて、スピーカーや客席での周波数特性と位相を測る。名前は「Source Independent Measurement（音源によらない測定）」の略。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-galileo-galaxy",
+        "name": "GALAXY",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Meyer Soundのスピーカー用プロセッサー。卓からの信号を受けて、スピーカーごとに音量・ディレイ・EQを整えて送り出す。音声はMilan（AVB）のネットワークでも受け渡しできる。",
+        "previousName": "GALAXY",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Meyer Sound｜Galileo GALAXY",
+        "url": "https://meyersound.com/product/galileo-galaxy/"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY Network Platform",
+        "url": "https://docs.meyersound.com/products/en/galileo-galaxy-network-platform.html"
+      },
+      {
+        "label": "Meyer Sound｜GALAXY Enclosures and I/O",
+        "url": "https://docs.meyersound.com/products/en/galaxy-enclosures-and-i-o.html"
+      },
+      {
+        "label": "Meyer Sound｜Datasheet — Galileo GALAXY 816",
+        "url": "https://docs-prod.meyersound.com/products/en/datasheet---galileo-galaxy-816.html"
+      },
+      {
+        "label": "Meyer Sound｜User Guide — Galileo GALAXY",
+        "url": "https://docs.meyersound.com/products/en/user-guide---galileo-galaxy.html"
+      },
+      {
+        "label": "Meyer Sound｜Low-Mid Beam Control",
+        "url": "https://docs.meyersound.com/products/en/low-mid-beam-control.html"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY 発表（2016年）",
+        "url": "https://meyersound.com/news/galileo-galaxy-infocomm"
+      },
+      {
+        "label": "Meyer Sound｜Legacy Products（SIM 3、SIM System II）",
+        "url": "https://docs.meyersound.com/products/en/legacy.html"
+      },
+      {
+        "label": "Meyer Sound｜SIM II Inducted Into the TECnology Hall of Fame",
+        "url": "https://meyersound.com/video/sim-ii/"
+      },
+      {
+        "label": "Live Design｜Examining Meyer Sound's SIM 3",
+        "url": "https://www.livedesignonline.com/audio-examining-meyer-sound-s-sim-3"
+      },
+      {
+        "label": "Bob Hodas｜SIM FAQs",
+        "url": "https://www.bobhodas.com/sim-faqs.php"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-10",
     "date": "2026-12-27",
     "title": "PlayAUDIO1U（iConnectivity）を機材に追加",
