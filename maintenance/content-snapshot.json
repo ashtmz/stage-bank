@@ -4937,6 +4937,69 @@
     ]
   },
   {
+    "id": "audio-galileo-galaxy",
+    "name": "GALAXY",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "Meyer Soundのスピーカー用プロセッサー。卓からの信号を受けて、スピーカーごとに音量・ディレイ・EQを整えて送り出す。音声はMilan（AVB）のネットワークでも受け渡しできる。",
+    "hash": "59f8d702df2cfcbf2bd95008dfd2fe08e4831e0d8df5549a07816c44c0f9a734",
+    "fields": {
+      "id": "79fdc780063fc42df71ad18be26a183930a9ebe3022a7dd55e0f9610663f109d",
+      "name": "cf2e1bca22286ba51f895f9d2b32b6b23fb623d0fc67898e8d2059c0f6ac3dbd",
+      "reading": "abf768d8c906a3b73bed4b5073625dddfba4c645e922e2888dfada8aefdf7da7",
+      "english": "6ae70865991ebdcee1aebdb56402fbc7533a5a133a556fcd9f82776ed717b0b8",
+      "aliases": "585153eae88249cc4e3f117f3eba06fb2d74c7b2e7abfb01acfdf2c33d0df846",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "91bd62dfaa67d1effa2b8ad8c58c7a437ea8e173a5874c0ae8131c5eeeb43f6f",
+      "detail": "368e5c21ca429d47ad3b551af3fbbc64ee687ec19541f133413a30ebe4d0c9ca",
+      "usage": "105dffad6c6fc818a395706e28258439d40232d75a2e7b8e947f185ed442e928",
+      "examples": "4b1857e72ab400ab4b95122a2ce83a085295155c589f5c76b2c178939d392dcd",
+      "pitfalls": "f7ec37fa535cd9a94bef2a8239561b85d4a04cbf6ebcb1e520f78f4179167fe1",
+      "japan": "14c2b1b5cc38f4d75cf8b0ec341ad28e707c2c17cb3615a8ce3c8bf31f8538d9",
+      "us": "ce7307dbadb6ceeb26c850026dfa3f06ec1af7ef0f01834ccf18ed52b181c8c5",
+      "uk": "ce7307dbadb6ceeb26c850026dfa3f06ec1af7ef0f01834ccf18ed52b181c8c5",
+      "note": "1dc0fa84c75f9a3991dd6aee0aba654ececf48365d5c6d964338814d3b0f17f3",
+      "related": "4e1555fc876974542c5ab8d259024badfe2376c5be888332b221154a0c88f75d",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "c396ce2f2af2e6d8102fb4ac372a39e057330fbb47ab08c385455e21ab338036",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "d783c28cf66c4194539a94753bdfa400b23b9027a7acbc16de2061f107c3be9c",
+      "specs": "7069ff2663195c6091c1c8aaa070945dffde583020b016f840532293bbc21e9a",
+      "genre": "55b8a42cdc84dd961d625f53d2121bc81fcdaf01f2f6dbb4b378dcbfe242e1d6"
+    },
+    "sources": [
+      {
+        "label": "Meyer Sound｜Galileo GALAXY",
+        "url": "https://meyersound.com/product/galileo-galaxy/"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY Network Platform",
+        "url": "https://docs.meyersound.com/products/en/galileo-galaxy-network-platform.html"
+      },
+      {
+        "label": "Meyer Sound｜GALAXY Enclosures and I/O",
+        "url": "https://docs.meyersound.com/products/en/galaxy-enclosures-and-i-o.html"
+      },
+      {
+        "label": "Meyer Sound｜Datasheet — Galileo GALAXY 816",
+        "url": "https://docs-prod.meyersound.com/products/en/datasheet---galileo-galaxy-816.html"
+      },
+      {
+        "label": "Meyer Sound｜User Guide — Galileo GALAXY",
+        "url": "https://docs.meyersound.com/products/en/user-guide---galileo-galaxy.html"
+      },
+      {
+        "label": "Meyer Sound｜Low-Mid Beam Control",
+        "url": "https://docs.meyersound.com/products/en/low-mid-beam-control.html"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY 発表（2016年）",
+        "url": "https://meyersound.com/news/galileo-galaxy-infocomm"
+      }
+    ]
+  },
+  {
     "id": "audio-gate",
     "name": "ノイズゲート",
     "category": "audio",

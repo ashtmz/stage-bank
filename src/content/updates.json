@@ -1,5 +1,55 @@
 [
   {
+    "id": "2026-12-27-06",
+    "date": "2026-12-27",
+    "title": "GALAXY（Meyer Sound）を機材に追加",
+    "summary": "Meyer Soundのスピーカー用プロセッサーGALAXY（408・816・816-AES3）を機材ページに追加しました。",
+    "type": "update",
+    "total": 1241,
+    "contentHash": "2cb855c0d997ccb3c0230ac704ff472578e3a2eda9d4e2dde6ff7c825ea9e89c",
+    "added": [
+      {
+        "id": "audio-galileo-galaxy",
+        "name": "GALAXY",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Meyer Soundのスピーカー用プロセッサー。卓からの信号を受けて、スピーカーごとに音量・ディレイ・EQを整えて送り出す。音声はMilan（AVB）のネットワークでも受け渡しできる。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Meyer Sound｜Galileo GALAXY",
+        "url": "https://meyersound.com/product/galileo-galaxy/"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY Network Platform",
+        "url": "https://docs.meyersound.com/products/en/galileo-galaxy-network-platform.html"
+      },
+      {
+        "label": "Meyer Sound｜GALAXY Enclosures and I/O",
+        "url": "https://docs.meyersound.com/products/en/galaxy-enclosures-and-i-o.html"
+      },
+      {
+        "label": "Meyer Sound｜Datasheet — Galileo GALAXY 816",
+        "url": "https://docs-prod.meyersound.com/products/en/datasheet---galileo-galaxy-816.html"
+      },
+      {
+        "label": "Meyer Sound｜User Guide — Galileo GALAXY",
+        "url": "https://docs.meyersound.com/products/en/user-guide---galileo-galaxy.html"
+      },
+      {
+        "label": "Meyer Sound｜Low-Mid Beam Control",
+        "url": "https://docs.meyersound.com/products/en/low-mid-beam-control.html"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY 発表（2016年）",
+        "url": "https://meyersound.com/news/galileo-galaxy-infocomm"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-05",
     "date": "2026-12-27",
     "title": "ADP-DAI / ADP-DAO（Audinate Dante AVIO）を機材に追加",
