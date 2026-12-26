@@ -8349,7 +8349,6 @@
         "label": "Yamaha｜DM5 and R Series Utility I/O Announcement",
         "url": "https://www.yamaha.com/en/news_release/2026/26091001/"
       }
-<<<<<<< Updated upstream
     ],
     "kind": "equipment",
     "verifiedAt": "2026-12-26",
@@ -8378,8 +8377,6 @@
       }
     ],
     "genre": "ソフトウェア・サービス"
-=======
-    ]
   },
   {
     "aliases": [],
@@ -8430,6 +8427,5 @@
         "url": "https://data.yamaha.com/en/download/files/2221077/"
       }
     ]
->>>>>>> Stashed changes
   }
 ]
