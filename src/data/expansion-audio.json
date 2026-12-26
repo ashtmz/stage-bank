@@ -4806,20 +4806,30 @@
     "reading": "みらん",
     "english": "Milan",
     "aliases": [
-      "Milan-AVB"
+      "Milan-AVB",
+      "MILAN"
     ],
     "category": "audio",
     "subcategory": "デジタル音声伝送",
-    "definition": "AVBを基に、プロ音響機器間の互換性に必要な要件やパラメーターを定める仕様。対応機器と認証の枠組みを持つ。",
-    "usage": "",
-    "japan": "日本の音響資料では「Milan」などの表記を使う。",
-    "us": "Milan。技術・製品名の意味で使用。",
-    "uk": "Milan。技術・製品名の意味で使用。",
-    "note": "",
+    "definition": "AVBを土台に、メーカーの違うプロ音響機器どうしが確実につながるよう、音声形式・時計・接続・冗長の決まりをそろえた仕様。Avnu Allianceが管理し、認証制度がある。",
+    "usage": "卓・プロセッサー・アンプ・スピーカーをMilan認証の機器でそろえ、AvnuのAVB認証スイッチでつないで音を送る。",
+    "japan": "「ミラン」と読む。「Milan-AVB」「MILAN」と書く資料もある。",
+    "us": "Milan。Milan-AVBとも書く。",
+    "uk": "Milan。Milan-AVBとも書く。",
+    "note": "Avnuが無料で配布している仕様書はConsolidated Revision v1.2（全仕様を1冊にまとめた版。公開日は確認していない）。2018年6月のInfoComm 2018でAvnu Allianceが発表した。",
     "related": [
       "AVB",
+      "PTP",
+      "Dante",
+      "AES67",
+      "Dante冗長伝送",
+      "ネットワークスイッチ",
+      "GALAXY",
       "DS100M",
-      "AVB Tool"
+      "AVB Tool",
+      "NETGEAR M4250-40G8F-PoE+",
+      "NETGEAR M4250-26G4XF-PoE+",
+      "NETGEAR M4250-10G2F-PoE+"
     ],
     "regions": [
       "JP",
@@ -4829,23 +4839,96 @@
     ],
     "sources": [
       {
-        "label": "Avnu Alliance｜Milan",
-        "url": "https://avnu.org/Milan/"
+        "label": "Milan AV｜Milan",
+        "url": "https://milanav.com/"
       },
       {
         "label": "Milan AV｜Milan FAQs",
         "url": "https://milanav.com/milan-faqs/"
+      },
+      {
+        "label": "Milan AV｜How does it work",
+        "url": "https://milanav.com/how-does-it-work/"
+      },
+      {
+        "label": "Milan AV｜Getting Started",
+        "url": "https://milanav.com/getting-started/"
+      },
+      {
+        "label": "Milan AV｜Certification",
+        "url": "https://milanav.com/certification/"
+      },
+      {
+        "label": "Milan AV｜Software",
+        "url": "https://milanav.com/software"
+      },
+      {
+        "label": "Avnu Alliance｜Milan Specification Consolidated Revision v1.2",
+        "url": "https://avnu.org/?p=6735"
+      },
+      {
+        "label": "Avnu Alliance｜Milan Certification（概要PDF）",
+        "url": "https://avnu.org/wp-content/uploads/2014/05/Avnu-Milan-Certification-One-Pager-FINAL.pdf"
+      },
+      {
+        "label": "Meyer Sound｜AVB and Milan Overview",
+        "url": "https://docs.meyersound.com/products/en/avb-and-milan-overview.html"
+      },
+      {
+        "label": "Meyer Sound｜Managing AVB Networks",
+        "url": "https://docs.meyersound.com/products/en/user-guide---managing-avb-networks.html"
       }
     ],
     "kind": "technology",
-    "detail": "時間同期、メディア形式、接続管理、冗長などの条件をそろえることで、異なるメーカーの機器を組み合わせやすくする。AVBの名前だけでなく、終端機器とスイッチの認証や対応範囲を確認する。認証は機器間の共通要件をそろえるための枠組みとなる。音声の伝送互換があっても、各製品固有のパラメーターを相互操作できるとは限らない。",
+    "detail": "ひとことで言うと「AVBをプロ音響で迷わず使うための決めごと集」。AVBは選択肢の多いIEEE規格のまとまりで、メーカーごとに選び方が違うとつながらないことがあった。Milanは音声形式をAAFに、サンプリングレートとストリームのチャンネル数を決まった値に絞り、時計の配り方、コントローラーからの発見・接続・制御（IEEE 1722.1）、2系統のネットワークによる冗長までを決めている。認証を受けた機器どうしなら、メーカーが違っても音のやり取りができることをAvnuが保証する。ネットワークの土台はAVBのままなので、スイッチは今までどおりAVB対応品を使う。",
+    "specs": [
+      {
+        "label": "土台の規格",
+        "value": "IEEE 802.1BA（AVB）、802.1AS（gPTP、時計合わせ）、802.1Q（帯域予約）、1722（音の運び方）、1722.1（発見・接続・制御）"
+      },
+      {
+        "label": "音声形式",
+        "value": "AAF（PCM）、48kHzまたは96kHz、1本のストリームに1・2・4・6・8ch、音声24bit（パケット上は32bit）"
+      },
+      {
+        "label": "受け側の条件",
+        "value": "上のチャンネル数すべてと、2つのサンプリングレートのうち少なくとも1つを受けられること"
+      },
+      {
+        "label": "時計",
+        "value": "gPTPで全機器の時刻をそろえ、音の時計はクロック専用のストリーム（CRF）か音声ストリームから取り出す"
+      },
+      {
+        "label": "遅れの目安",
+        "value": "初期値2ms。1GbEで約12ホップ、100Mbpsで約7ホップまで（Meyer Soundの資料）"
+      },
+      {
+        "label": "冗長",
+        "value": "プライマリとセカンダリの独立した2つのネットワーク（スイッチ・ケーブル・時計がすべて別）。片方が壊れても音を止めずに続ける"
+      },
+      {
+        "label": "認証",
+        "value": "機器はAvnuのMilan認証（第三者の試験機関が試験）。スイッチはAvnuのAVB認証で足りる。一覧はAvnuのCertified Product Registry"
+      }
+    ],
     "examples": [
-      "メーカーの異なる卓とプロセッサーの接続を調べる。"
+      "機器を選ぶとき：本体やカタログのMILANマークか、Avnuの認証製品一覧で認証を確かめる。「AVB対応」の表記だけでは足りない。",
+      "スイッチを選ぶとき：Milan専用のスイッチ認証はないので、AvnuのAVB認証を受けたスイッチを選ぶ。小さな系ならスイッチの設定はほぼ要らない。",
+      "音をつなぐとき：Milan Manager、Hive、Meyer SoundのNebraなどのコントローラーで、送り側（トーカー）と受け側（リスナー）をマトリクスで結ぶ。結んだ接続はコントローラーを外しても残る。",
+      "止められない現場：プライマリとセカンダリの2系統をスイッチもケーブルも別々に組み、それぞれ機器の1番・2番のAVB端子につなぐ。",
+      "メーカーをまたぐとき：MeyerのGALAXY、d&bのDS100M、RMEのAVB Toolのように、メーカーの違う機器の音を変換なしでやり取りする。"
     ],
     "pitfalls": [
-      "AVB対応とMilan認証は同じ表記ではない。機器が利用する仕様・版を確認する。"
+      "AVB対応とMilan認証は同じではない。Avnu AVB認証だけの機器はMilanとして動いても、Milanの冗長構成に対応しないことがある（例：Meyer SoundのCAL）。",
+      "古いAM824形式で送る機器とAAFのMilan機器は、そのままではつながらない。ファームウェアやソフトの版で形式が変わる機器もあるので、版をそろえる。",
+      "「Milan対応」「Milan互換」と書くだけの製品もある。認証の有無はAvnuの認証製品一覧で確かめる。",
+      "受け側は48kHzか96kHzのどちらか一方だけでもよいので、受けられない組み合わせが出る。系全体のサンプリングレートを先に決める。",
+      "冗長構成で、Milan認証でない機器を両方のネットワークにまたいでつなぐと、2系統の時計が1つにまとまり冗長が成り立たないことがある。",
+      "LAN端子が1つの機器（スピーカー内蔵の受け口など）は冗長構成に入れられない。",
+      "DanteやAES67とは直接音をやり取りできず、変換器が要る。同じスイッチに一緒に載せることは設計次第でできる。",
+      "認証が保証するのは音のやり取りと接続まで。EQやプリセットなどメーカー固有の設定を、別メーカーのソフトから操作できるとは限らない。"
     ],
-    "verifiedAt": "2026-11-03"
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "audio-aes67-term",
