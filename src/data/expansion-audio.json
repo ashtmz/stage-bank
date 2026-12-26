@@ -7516,6 +7516,7 @@
     "note": "仕様は資料確認日のAllen & Heath公式資料による。データシート内でSLinkのチャンネル数に64×64と128×128の両方の記載があり、ここではリファレンスガイドのgigaACE/GX方式の値（128×128）を採用した。",
     "related": [
       "Quantum225",
+      "Qu-5",
       "DM7",
       "ステージボックス",
       "Dante",
@@ -7624,6 +7625,147 @@
       {
         "label": "サイズ・重さ",
         "value": "440 × 514.9 × 198 mm、10.5kg"
+      }
+    ],
+    "genre": "ミキサー・コンソール"
+  },
+  {
+    "id": "audio-allen-heath-qu5",
+    "name": "Qu-5",
+    "reading": "きゅーふぁいぶ",
+    "english": "Allen & Heath Qu-5",
+    "aliases": [
+      "Qu5",
+      "Qu-5D",
+      "Allen & Heath Qu-5",
+      "A&H Qu-5",
+      "アレン&ヒース Qu-5"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "Allen & Heathの小型デジタルミキサー。2025年に出た新しいQuシリーズ（Qu-3／5／6／7）の16フェーダー機で、本体にマイク入力16系統と96kHz処理、SDカードへのマルチトラック録音をまとめている。Danteを内蔵したQu-5Dもある。",
+    "detail": "ひとことで言うと「昔のQu-16と同じ大きさのまま、中身を96kHzの新しい処理に入れ替えた卓」。卓の中で扱える入力はモノ32ch＋ステレオ3chの38系統で、本体の端子より多い分はSLink端子につなぐ拡張ラック（DX・GX・dSnake方式の機器）で足す。ミックスはモノ6＋ステレオ6の12系統（AUXかグループに切替）、マトリクスはモノ4系統、エフェクトは専用リターン付きの6台。チャンネルごとの小さな表示と色の変わるメーター、7インチのタッチ画面、ソフトキー8つを持つ。録音は3通りあり、SDカードにマルチトラック、USB-AのメモリにステレオWAV、USB-Cでパソコンと32×32のやりとりができる。32chの自動マイクミキサー、ハウリングを探して抑えるFeedback Assistant、ゲイン合わせを助けるGain Assistantも標準で入っている。",
+    "usage": "小〜中規模のライブ、ホールや会議室、式典、学校や教会などで、FOHやモニターの卓として使う。Danteの機器とつなぐ現場ではQu-5Dを選ぶ。",
+    "examples": [
+      "初めてつなぐとき：本体のマイク入力16系統はフェーダーと1対1で並ぶので、そのまま使い始められる。足りない分はSLinkに拡張ラックをつなぐ。",
+      "ステージボックスを選ぶとき：SLinkは相手で方式が変わる。DX系は96kHzで32×32、GX・gigaACE系は96kHzで128×128、dSnake方式は48kHzで40入力。ケーブルはdSnake・DXならCAT5e以上のシールド付きで100mまで、GX・gigaACEならCAT6a以上で80mまで。",
+      "ミックスの割り当てを決めるとき：12系統のうち前半6つはモノ、後半6つはステレオ。モノはウェッジ、ステレオはイヤモニや客席の補助スピーカーに、と分けると数えやすい。",
+      "Danteの機器とつなぐとき（Qu-5D）：専用のetherCON端子で16×16（48／96kHz）。足りなければ32×32へ広げる追加購入がある（ファームV1.2.0以降）。",
+      "録音するとき：マルチトラックはSDカードへ、48kHzなら32ch、96kHzなら16ch。パソコンで録るならUSB-Cで32×32。客席の確認用にはUSB-AのメモリにステレオWAVで録る。",
+      "場面転換が多い公演のとき：シーン（1ショーで300個）に記憶して呼び出す。変えたくない所はチャンネルのセーフかリコールフィルターで守る。",
+      "会議や式典でマイクが多いとき：自動マイクミキサー（32ch）で、話している人のマイクだけ自然に上がるようにする。",
+      "卓を離れて調整するとき：本体に無線LANはないので、ネットワーク端子にルーターやアクセスポイントをつなぐ。客席からはQu-MixPad、演者は自分のモニターをQu4Youで調整する。"
+    ],
+    "pitfalls": [
+      "旧世代のQu（Qu-16／24／32、Qu-Pac、Qu-SB）とは別の機種。見た目と大きさは似ているが、処理は48kHzから96kHzに変わり、アプリもQu-Pad・Qu-YouからQu-MixPad・Qu4Youに変わった。",
+      "SQ-5とも違う。SQ-5は入力48ch・ステレオ12ミックス・FX8台・6レイヤーで、カード用のI/Oポートがある。Qu-5は入力38系統・FX6台・4レイヤーで、拡張端子はSLinkだけ（Qu-5DはDante端子が加わる）。",
+      "同じシリーズのQu-3（8フェーダー）、Qu-6（24フェーダー・マイク入力24）、Qu-7（32フェーダー・マイク入力32）と取り違えない。「D」付きはDante内蔵の型。",
+      "38系統は卓の中で扱える数で、本体のマイク入力は16（ほかにステレオライン入力2、トークバック入力1）。",
+      "USBからの再生はUSB-CかUSB-A（Qu-Drive）のどちらか一方。両方挿すとQu-Driveが優先される。",
+      "新しいファームウェアで保存したショーやシーンは、古いファームウェアの卓では読めない。借りた卓とは版をそろえる。",
+      "アプリとファームウェアは版の最初の2つの数字をそろえる。違うとアプリはLegacyモードになり、使えない機能が出る。Qu-MixPadは同時に2台まで（アプリ全体で8台まで）。",
+      "SDカードはSDHC（32GBまで、UHS-I・Class 10）が推奨。USBメモリは卓のフォーマット機能で初期化してから使う。"
+    ],
+    "japan": "「Qu5」「Qu-5」と表記される。国内の販売店では2025年7月に案内があり、発売は2025年9月中旬予定とされた。",
+    "us": "Allen & Heath Qu-5。",
+    "uk": "Allen & Heath Qu-5。メーカーは英国の会社。",
+    "note": "仕様は資料確認日のAllen & Heath公式資料による。旧世代のQu（Qu-16など）のショーファイルを読み込めるかと、国内の輸入代理店は確認できなかった。",
+    "related": [
+      "SQ-5",
+      "DM7",
+      "ステージボックス",
+      "Dante",
+      "Dante冗長伝送",
+      "etherCON",
+      "シーン",
+      "リコールセーフ",
+      "DCA・VCA",
+      "マトリクス",
+      "ミュートグループ",
+      "マルチトラック録音",
+      "ハウリング",
+      "RTA",
+      "AES3",
+      "トークバック",
+      "PFL",
+      "MIDI"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Allen & Heath｜Qu-5 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/qu/qu-5/"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5／Qu-5D Technical Datasheet Iss2",
+        "url": "https://www.allen-heath.com/content/uploads/2026/10/Qu-5_Qu-5D_TechnicalDatasheet_Iss2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/articles/39796618451729-Qu-5-6-7-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Introduction",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/48348136594449-Qu-5-6-7-Introduction"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Firmware Release Notes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/46651873171473-Qu-5-6-7-Firmware-Release-Notes"
+      },
+      {
+        "label": "島村楽器｜ALLEN & HEATH Qu-5 / Qu-6 / Qu-7 紹介",
+        "url": "https://www.shimamura.co.jp/update/dtm-recording/2025/07/dl-161013/"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "Allen & Heath",
+    "version": "Firmware V1.2.2（公式リリースノートで確認）",
+    "specs": [
+      {
+        "label": "入力処理",
+        "value": "38系統（モノ32＋ステレオ3）、96kHz（XCVIコア）"
+      },
+      {
+        "label": "ミックス",
+        "value": "12系統（モノ6＋ステレオ6、AUX/グループ切替）＋メインLR、マトリクス モノ4、FXセンド4"
+      },
+      {
+        "label": "エフェクト・グループ",
+        "value": "マルチFX 6（専用ステレオリターン付き）、DCA 8、ミュートグループ 8"
+      },
+      {
+        "label": "操作部",
+        "value": "100mmモーターフェーダー16＋1、4レイヤー、ソフトキー8、7インチタッチ画面"
+      },
+      {
+        "label": "本体の端子",
+        "value": "マイク/ライン入力16（コンボ）、ステレオライン入力2、トークバック入力1、XLR出力12＋TRS出力2、AES3出力、ヘッドホン"
+      },
+      {
+        "label": "拡張接続",
+        "value": "SLink（gigaACE・GX 96kHz 128×128／DX 96kHz 32×32／dSnake 48kHz 40入力）、Qu-5DのみDante 16×16（追加購入で32×32）"
+      },
+      {
+        "label": "録音・USB",
+        "value": "SDカード マルチトラック（48kHzで32ch／96kHzで16ch）、USB-A ステレオ録音再生、USB-C 32×32＋MIDI"
+      },
+      {
+        "label": "遅延",
+        "value": "0.7ms未満（本体マイク入力→メインLR）"
+      },
+      {
+        "label": "電源",
+        "value": "100–240V AC、最大70W（Qu-5D 75W）"
+      },
+      {
+        "label": "サイズ・重さ",
+        "value": "440 × 476 × 213 mm、10kg"
       }
     ],
     "genre": "ミキサー・コンソール"
