@@ -1072,7 +1072,8 @@
     "related": [
       "PoE",
       "PoEバジェット",
-      "有効電力"
+      "有効電力",
+      "フェイルオーバー"
     ],
     "regions": [
       "JP",
@@ -1593,6 +1594,93 @@
     ],
     "kind": "technology",
     "verifiedAt": "2026-11-03"
+  },
+  {
+    "id": "network-failover",
+    "name": "フェイルオーバー",
+    "reading": "ふぇいるおーばー",
+    "english": "Failover",
+    "aliases": [
+      "Failover",
+      "フェールオーバー"
+    ],
+    "category": "network",
+    "subcategory": "通信機器・管理",
+    "definition": "使っている系統が止まったとき、待っていた予備の系統へ機器が自動で切り替えて動き続けること。予備を持つこと（冗長）そのものではなく、予備へ移る動きを指す。",
+    "usage": "再生用パソコン、音声ネットワーク、ワイヤレスなど止められない系統を、主系が落ちたら予備へ自動で移るように組む。",
+    "japan": "「フェイルオーバー」「フェールオーバー」の両方の表記がある。現場では「自動切り替え」と言い換えることも多い。",
+    "us": "Failover。IT分野と共通の用語として使用。",
+    "uk": "Failover。IT分野と共通の用語として使用。",
+    "note": "米国NISTの用語集（SP 800-53 Rev. 5より）では、動いていた系統が止まったときに冗長系や待機系へ、多くは人の操作なしに自動で切り替える能力と説明している。予備から主系へ戻すことはフェイルバックと呼び、自動で戻るかどうかは機器によって違う。",
+    "related": [
+      "Dante冗長伝送",
+      "Milan",
+      "AVB",
+      "ST 2022-7",
+      "PlayAUDIO1U",
+      "AXT400J",
+      "Quantum225",
+      "ANX4",
+      "UPS",
+      "ネットワークスイッチ",
+      "ドロップアウト"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "NIST CSRC｜Glossary: failover",
+        "url": "https://csrc.nist.gov/glossary/term/failover"
+      },
+      {
+        "label": "Audinate｜Routing Media",
+        "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/routing_media.htm"
+      },
+      {
+        "label": "Audinate｜Redundant Networks（Dante Domain Manager）",
+        "url": "https://dev.audinate.com/GA/ddm/userguide/webhelp/content/redundant_networks.htm"
+      },
+      {
+        "label": "Meyer Sound｜Network Configurations",
+        "url": "https://docs.meyersound.com/products/en/network-configurations.html"
+      },
+      {
+        "label": "iConnectivity｜Creating a Redundant Playback Rig with PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/blog/creating-a-redundant-playback-rig-with-playaudio1u"
+      },
+      {
+        "label": "Shure｜AXT400 User Guide",
+        "url": "https://www.manualslib.com/manual/1767623/Shure-Axt400.html"
+      },
+      {
+        "label": "AWS Elemental MediaLive｜SMPTE 2022-7",
+        "url": "https://docs.aws.amazon.com/medialive/latest/ug/multicast-2022-7.html"
+      }
+    ],
+    "kind": "technology",
+    "detail": "ひとことで言うと「止まったら機器が自分で予備へ移る仕組み」。冗長は予備を用意しておく備えで、フェイルオーバーはその予備へ実際に移る動き。人が異常に気づいて操作する手動の切り替えとは違い、機器が異常を見つけて自分で移る。移り方は大きく二通りある。DanteやMilanの冗長、ST 2022-7のように同じ信号を2系統で常に流し、受け側が残ったほうを使う方式は、片方が落ちても流れが止まらない。PlayAUDIO1Uのように主系を見張り、異常を見つけてから予備へ切り替える方式は、何を異常とみなすかと、移る瞬間に何が起きるかを確かめておく。",
+    "examples": [
+      "再生パソコンを二重化するとき：PlayAUDIO1Uにパソコン2台をつなぎ、A側が流すトーンが途切れたらBの音へ自動で移す。卓側は何も操作しなくてよい。",
+      "Dante機器のとき：Dante冗長伝送で同じ音をプライマリとセカンダリへ同時に送る。片方のネットワークが落ちても、もう片方で音が流れ続ける。",
+      "Milan機器のとき：スイッチ・ケーブル・時計まで別々の2つのネットワークを組む。両方に音が流れているので、片方が壊れても音は止まらない（Meyer Soundの資料）。",
+      "IP映像のとき：ST 2022-7では同じストリームを別経路で2本送り、受け側がパケットごとに欠けた分をもう一方で埋める。",
+      "ワイヤレスマイクのとき：AXT400Jの周波数ダイバーシティは1本のマイクを2つの周波数で受け、混信した側を避けて音を出す。スペクトラムマネージャーAXT600と組めば、予備の周波数へ手動でも自動でも移れる。",
+      "電源のとき：Quantum225のように本体内で電源を二重にした卓や、ANX4のDCモジュール版の冗長電源は、片方の電源が止まってももう片方で動き続ける。卓そのものの予備には、ミラーリングした2台目を使う。"
+    ],
+    "pitfalls": [
+      "予備があるだけではフェイルオーバーではない。自動で移る仕組みがなければ、それは手で切り替えるための予備。",
+      "試していない予備は当てにならない。リハーサルで主系のケーブルを抜くなどして、本当に移るか、移った先で正しい音や映像が出るかを確かめる。",
+      "2系統が同じスイッチ、同じ電源タップ、同じ電源回路を通っていると、そこが壊れたとき両方が止まる（単一障害点）。系統図で共有している場所を探す。",
+      "方式によっては、移る瞬間に音や映像が一瞬乱れる。常に2系統へ流す方式か、異常を見つけてから移る方式かを機器ごとに確かめる。",
+      "予備側の中身がそろっていないと、移った先で違う音が出る。PlayAUDIO1Uなら2台のパソコンで同じセッション・同じ出力の割り当てにしておく。",
+      "移ったことに気づかないまま続けると、予備も落ちたときに打つ手がない。切り替わりを表示や警告で分かるようにし、主系を直しておく。",
+      "主系へ自動で戻るか（フェイルバック）は機器ごとに違う。PlayAUDIO1Uの公式ブログには戻り方の説明がない。"
+    ],
+    "verifiedAt": "2026-12-27"
   },
   {
     "id": "network-ethernet",

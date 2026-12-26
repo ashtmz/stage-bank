@@ -4829,7 +4829,8 @@
       "AVB Tool",
       "NETGEAR M4250-40G8F-PoE+",
       "NETGEAR M4250-26G4XF-PoE+",
-      "NETGEAR M4250-10G2F-PoE+"
+      "NETGEAR M4250-10G2F-PoE+",
+      "フェイルオーバー"
     ],
     "regions": [
       "JP",
@@ -5083,7 +5084,8 @@
     "note": "",
     "related": [
       "Dante",
-      "ドロップアウト"
+      "ドロップアウト",
+      "フェイルオーバー"
     ],
     "regions": [
       "JP",
@@ -9291,7 +9293,8 @@
       "ポン出し",
       "クリックトラック",
       "MIDI",
-      "Dante冗長伝送"
+      "Dante冗長伝送",
+      "フェイルオーバー"
     ],
     "regions": [
       "JP",
