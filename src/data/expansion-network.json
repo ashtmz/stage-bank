@@ -1919,7 +1919,8 @@
       "VLAN",
       "SFP",
       "PTP",
-      "NETGEAR M4250-26G4XF-PoE+"
+      "NETGEAR M4250-26G4XF-PoE+",
+      "NETGEAR M4250-10G2F-PoE+"
     ],
     "regions": [
       "JP",
@@ -2056,7 +2057,8 @@
       "SFP+",
       "Dante",
       "AVB",
-      "PTP"
+      "PTP",
+      "NETGEAR M4250-10G2F-PoE+"
     ],
     "regions": [
       "JP",
@@ -2130,6 +2132,150 @@
       {
         "label": "電源・サイズ",
         "value": "電源内蔵（C14）、1U、440 × 400 × 43.2 mm、5.45 kg"
+      },
+      {
+        "label": "保証",
+        "value": "NETGEAR限定ライフタイム保証（ハードウェア）"
+      }
+    ],
+    "genre": "ネットワークスイッチ"
+  },
+  {
+    "id": "network-netgear-m4250-10g2f",
+    "name": "NETGEAR M4250-10G2F-PoE+",
+    "reading": "ねとぎあえむよんにーごーぜろじゅうじーにえふ",
+    "english": "NETGEAR M4250-10G2F-PoE+ (GSM4212P)",
+    "aliases": [
+      "M4250-10G2F",
+      "GSM4212P",
+      "NETGEAR AV Line M4250"
+    ],
+    "category": "network",
+    "subcategory": "通信機器・管理",
+    "definition": "NETGEARのAV向けスイッチM4250シリーズの小型機。1Gポート10口（うち8口がPoE+）と1GのSFP 2口を持ち、Danteなどの設定をプリセットで選べる。",
+    "detail": "ひとことで言うと「卓まわりや小さな現場向けのM4250」。中身の考え方は大型のM4250-40G8F-PoE+と同じで、マルチキャスト（IGMP）やVLANを専用画面のAV UIでポートごとにプロファイルを選ぶだけで設定できる。違いは規模と置き方で、PoE+は8口・合計125W。ポートはすべて背面にあり、前面は状態表示だけ。奥行き20cmの1U筐体で、ラックのほか机の下や壁、VESAマウントにも付けられる。給電が少なければファンを止めて無音で使える。他のM4250やM4300とつなぐと、トランクやリンクアグリゲーションが自動で組まれる。",
+    "usage": "FOHやステージ袖で、PoE給電のDante機器・マイク・小型スピーカー・カメラなど数台をまとめ、上位のスイッチへSFPの光でつなぐ。",
+    "examples": [
+      "初めてつなぐとき：スイッチはDHCPでIPを受け取る。ルーターがない直結なら http://169.254.100.100 を開き、ユーザー名 admin で入る。初回はパスワード設定を求められる。",
+      "本線とは別に管理したいとき：背面のサービスポート（初期値 192.168.0.239）やコンソールポート（RJ45 / USB-C）から入る。",
+      "用途別に分けるとき：AV UIでポートを選び、Dante・NDIなどのプロファイルを割り当てる。",
+      "客席の近くなど静かにしたいとき：ファンモードでファンを止める設定を選ぶ。PoEを多く使うときや暑い場所では静音・冷却モードにする。",
+      "上位のスイッチとつなぐとき：SFPポートに1Gの光モジュールを挿す。相手がM4250やM4300なら、つなぐだけで自動的にまとまる。",
+      "ファームウェアを上げるとき：小型機用の「M4250」系列（ファイル名 M4250L-…stk）をNETGEARのサポートから入手し、AV UIの Configure > Maintenance で読み込んで再起動する。"
+    ],
+    "pitfalls": [
+      "型番がよく似た別機種がある。GSM4212P（10G2F）は光ポートが1G SFP。10GのSFP+が要るならGSM4212PX（10G2XF-PoE+）、1ポート30Wを超える給電が要るならGSM4212UX（10G2XF-PoE++）を選ぶ。",
+      "PoE+が出るのは8口だけで、残りの銅線2口は給電しない。合計125Wなので、30Wの機器なら同時に4台ほどで上限になる。",
+      "ポートはすべて背面にある。前から抜き差ししたいときは、ラック金具を逆向きに付けてポート側を前にする。",
+      "ファンを止められるのはPoEの合計が80Wまでのとき。それ以上給電するならファンが回る前提で置き場所を決める。",
+      "AVBを使うには別売の電子ライセンス（AVB4212P-10000S）が要る。",
+      "ファームウェアは40G8Fなど大型機の「M4250H」系列とは別。探すときは型番を確認する。",
+      "電源は内蔵1基で冗長電源はない。止められない現場では予備機を考える。"
+    ],
+    "japan": "「M4250」や型番、品番「GSM4212P」で呼ばれる。NETGEARの日本サイトにも製品ページがある。",
+    "us": "NETGEAR M4250-10G2F-PoE+ (GSM4212P)。",
+    "uk": "NETGEAR M4250-10G2F-PoE+ (GSM4212P)。",
+    "note": "仕様は資料確認日のNETGEAR公式資料による。AVBの扱いは製品ページ（別売ライセンス）に合わせた。ファンを止められる周囲温度とAVBの最大ストリーム数は公式データシート内で数字が食い違うため載せていない。",
+    "related": [
+      "NETGEAR M4250-40G8F-PoE+",
+      "NETGEAR M4250-26G4XF-PoE+",
+      "ネットワークスイッチ",
+      "PoEバジェット",
+      "IGMPスヌーピング",
+      "VLAN",
+      "SFP",
+      "Dante",
+      "AVB",
+      "PTP"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "NETGEAR｜GSM4212P 製品ページ（日本）",
+        "url": "https://www.netgear.com/jp/business/wired/switches/fully-managed/gsm4212p/"
+      },
+      {
+        "label": "NETGEAR｜M4250-10G2F-PoE+ (GSM4212P) 製品ページ",
+        "url": "https://www.netgear.com/be/business/wired/switches/fully-managed/gsm4212p/"
+      },
+      {
+        "label": "NETGEAR｜M4250 Datasheet",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_Datasheet.pdf"
+      },
+      {
+        "label": "NETGEAR｜M4250 Installation Guide",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_IG_EN.pdf"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Series port and PoE configurations",
+        "url": "https://kb.netgear.com/000064904/NETGEAR-AV-Line-of-Fully-Managed-Switches-M4250-Series"
+      },
+      {
+        "label": "NETGEAR KB｜Updating M4250 firmware using the AV UI",
+        "url": "https://kb.netgear.com/000062309/How-do-I-update-the-firmware-on-my-M4250-using-the-AV-UI"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Firmware Version 13.0.7.7",
+        "url": "https://kb.netgear.com/000071693/M4250-Firmware-Version-13-0-7-7"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "NETGEAR",
+    "version": "M4250 Firmware 13.0.7.7（2026-12-15公開の掲載を確認）",
+    "specs": [
+      {
+        "label": "ポート",
+        "value": "1G銅線（RJ45）×10（うちPoE+ ×8）、1G光（SFP）×2。すべて背面"
+      },
+      {
+        "label": "PoE",
+        "value": "PoE+（802.3af/at）。1ポート最大30W、合計125W"
+      },
+      {
+        "label": "AV向けの設定",
+        "value": "ポートごとのプロファイル（Dante、AES67、NDI など）、IGMP Plus、Auto-Trunk / Auto-LAG"
+      },
+      {
+        "label": "管理",
+        "value": "AV UI（ポート8080）、メインWeb画面、CLI、SNMP、NETGEAR Engage"
+      },
+      {
+        "label": "初期IP",
+        "value": "DHCPで取得。直結時は 169.254.100.100、サービスポートは 192.168.0.239"
+      },
+      {
+        "label": "管理用ポート",
+        "value": "サービスポート（RJ45）、コンソール（RJ45 / USB-C、115200bps）、前面にUSB-A"
+      },
+      {
+        "label": "性能",
+        "value": "スイッチング容量 24 Gbps、IGMPグループ 4K"
+      },
+      {
+        "label": "時刻同期",
+        "value": "PTPv2（透過クロック）"
+      },
+      {
+        "label": "ファン",
+        "value": "オフ（無音）・静音・冷却を切り替え。オフはPoE合計80Wまで"
+      },
+      {
+        "label": "消費電力",
+        "value": "最大 163.9W（PoE込み）、PoEなし 17.32W"
+      },
+      {
+        "label": "AVB",
+        "value": "別売ライセンス（AVB4212P-10000S）で有効化"
+      },
+      {
+        "label": "電源・サイズ",
+        "value": "電源内蔵（C14・電源スイッチ付き）、1U、440 × 200 × 43.2 mm、2.85 kg。ラック・VESA・机下に取り付け可"
       },
       {
         "label": "保証",

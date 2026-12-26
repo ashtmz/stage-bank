@@ -24391,12 +24391,76 @@
     ]
   },
   {
+    "id": "network-netgear-m4250-10g2f",
+    "name": "NETGEAR M4250-10G2F-PoE+",
+    "category": "network",
+    "kind": "equipment",
+    "definition": "NETGEARのAV向けスイッチM4250シリーズの小型機。1Gポート10口（うち8口がPoE+）と1GのSFP 2口を持ち、Danteなどの設定をプリセットで選べる。",
+    "hash": "5b72800146e774a36b88196e99f2ed72d00ff2448d3ec7f68d2073b729eb3ad7",
+    "fields": {
+      "id": "540961890b4fb9eb254f426e1926ddc61b27f3371354e6280314a65eda6851ae",
+      "name": "6ad40f5537f605579b3f58a6f7f88609af72138f19a09741051b5341bac6b2f7",
+      "reading": "8a90af2ba7724969f5b4aa1e19e89837dcd5ce43fb68a27119a3105be001f764",
+      "english": "06f3af479f228e13f710a3bcf36500cc3e593961685371c60ed3356f328e4027",
+      "aliases": "3d5030b6d35b4d5eb0868e0281c89d6fe2e41f83c4a754631a6b9d706b2421c1",
+      "category": "57b8970d2bd78c559a08c62a134238a8ac9bc182c20322c4dcc7690ac409b200",
+      "subcategory": "7d3b43f6695b7dd37965ec672b531a19c468391b0300d4da08ac2177772bc524",
+      "definition": "cc4cedbe165e360d5f4905be486d3dc723cfd47d08d29ebf1eccc6580c0d530d",
+      "detail": "e634e219517e2e391af650d8d99340adc1e08612d208df026675d51e73ad57b3",
+      "usage": "d5a8d92615061b21f13db3da7d175e57f27821ce90ce11f598f037faed1bab09",
+      "examples": "6ed151c13aefba7cf36b23e10166e7694e99e0921d07d77ff7e1cb50f148be63",
+      "pitfalls": "32e080457b2860d1134a9870d31182533b8900a04694de07eebb41932e92c2b1",
+      "japan": "699bb446595be3c7baa337194446e99d10cd22a33eaed2e282556f8eaeff21a0",
+      "us": "eccaa4e717f2f72fc32e4113d6d4e7c62f437aa3d07d32af1b87cd4e5509f9b0",
+      "uk": "eccaa4e717f2f72fc32e4113d6d4e7c62f437aa3d07d32af1b87cd4e5509f9b0",
+      "note": "5559333aab9b7c50a03eeeb4f6976f70823ba85684ae41ff869de3364e22807b",
+      "related": "758fedfe7d01eeeeed84e5748f20de51686b0839b79f823414de391c94e0b8f7",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "28ecc0fde7a07b0655831046d19b3e2eae7e692496eb2c8ea08f12cca5579a43",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "9e4295266fa6adf24cb6fa2ba6c5633c6bee891ab3eb710b101c22125cea0c7d",
+      "version": "12833757ac42e78f1fe94d6d509c84a39555b51f27ce763c5fb381b667b6988a",
+      "specs": "718da0cc89c7abdd8d70a772828bb4b154225a1bc174016f5d8462f23909dd39",
+      "genre": "94efbad3c3ac197418393d9ad20b39c4092b5d3f552139f68b3a088161f29e2a"
+    },
+    "sources": [
+      {
+        "label": "NETGEAR｜GSM4212P 製品ページ（日本）",
+        "url": "https://www.netgear.com/jp/business/wired/switches/fully-managed/gsm4212p/"
+      },
+      {
+        "label": "NETGEAR｜M4250-10G2F-PoE+ (GSM4212P) 製品ページ",
+        "url": "https://www.netgear.com/be/business/wired/switches/fully-managed/gsm4212p/"
+      },
+      {
+        "label": "NETGEAR｜M4250 Datasheet",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_Datasheet.pdf"
+      },
+      {
+        "label": "NETGEAR｜M4250 Installation Guide",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_IG_EN.pdf"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Series port and PoE configurations",
+        "url": "https://kb.netgear.com/000064904/NETGEAR-AV-Line-of-Fully-Managed-Switches-M4250-Series"
+      },
+      {
+        "label": "NETGEAR KB｜Updating M4250 firmware using the AV UI",
+        "url": "https://kb.netgear.com/000062309/How-do-I-update-the-firmware-on-my-M4250-using-the-AV-UI"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Firmware Version 13.0.7.7",
+        "url": "https://kb.netgear.com/000071693/M4250-Firmware-Version-13-0-7-7"
+      }
+    ]
+  },
+  {
     "id": "network-netgear-m4250-26g4xf",
     "name": "NETGEAR M4250-26G4XF-PoE+",
     "category": "network",
     "kind": "equipment",
     "definition": "AV機器をつなぐことを前提に作られた、NETGEARのPoE+スイッチ。PoE+の1Gポート24口に加えて、10GのSFP+を4口持ち、Danteなどの設定をプリセットで選べる。",
-    "hash": "ed57ae8228f74de87de0a85fb7cec63450ef194f5791dc4e30e954d407c7b15a",
+    "hash": "d5af33bc88f8c1bafb6814e90b9704fb89db10a58f872debd6772c3856378ad0",
     "fields": {
       "id": "8e65dbba473eb0980ea40b90690aceecff6a6138d8b4e73324c984dc0c38c64a",
       "name": "36972a89dce437ad44a2c5dca56ceef1dbc1e8decf55b0ce6151a3c688ef80c2",
@@ -24414,7 +24478,7 @@
       "us": "60a53a12138b66f78c26db546d6947f80d613ccbf6baecadb7bf908cb6dcfba5",
       "uk": "60a53a12138b66f78c26db546d6947f80d613ccbf6baecadb7bf908cb6dcfba5",
       "note": "7f4f9e234d8abbe1b72196079ceb119b01a09c2d0987f04ee661ab5b664401cc",
-      "related": "c4192360eaddce4d195da5f488ad3fb12d89adb5e082dc231606f9589b7c75d1",
+      "related": "3f76eee4d16bb89cffb342a84ca8ee45eaf222a8582a5601cd4d1864371c933e",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "df50eaada8224ec3ef9e459b6413ce2774caaa872274637a96ea9134e74f3425",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -24448,7 +24512,7 @@
     "category": "network",
     "kind": "equipment",
     "definition": "AV機器をつなぐことを前提に作られた、NETGEARの48ポートのネットワークスイッチ。40ポートからPoE+で給電でき、Danteなどの設定をプリセットで選べる。",
-    "hash": "4f52b0c5f76173899280ec6f3a9208b80adb58b850ef98e4988e31b14374e3fb",
+    "hash": "62fd7aa21e67e60bb21c3ff9d30529a6a01758ef8e881d67f1bf208e256f4448",
     "fields": {
       "id": "2c8ff405327aeaef9428a085636b62a337415649e14be56296344e35bcb2556c",
       "name": "f0dca9f5e33888fdfb5230cf249d4230fd88d58c70c134128ed82720ddb48d93",
@@ -24466,7 +24530,7 @@
       "us": "6f860a4cee4e3c3c679c133b33f62f011849b23868178cf43f7e0a7977844cba",
       "uk": "6f860a4cee4e3c3c679c133b33f62f011849b23868178cf43f7e0a7977844cba",
       "note": "ad15681cac70665a6e7d5a3d2296fcf6e2c4b3998abfcf5dcba4f0fa6ae49d7d",
-      "related": "ede288d7bc2df72c06cae7546aff577aa5924d79af7cf77af9c039e9823124cc",
+      "related": "2b07f20cb6cb74a225a2c07d988e99ec64574019b582ca076a0ed10a7cc80df8",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "ee4d82775a80b68a99bd625c714e6382bc56df584b0fc3d388341ee35fa33100",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
