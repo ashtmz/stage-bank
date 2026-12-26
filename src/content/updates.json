@@ -1,5 +1,83 @@
 [
   {
+    "id": "2026-12-27-13",
+    "date": "2026-12-27",
+    "title": "Milanの用語を書き直し",
+    "summary": "Milanの説明を、AVBとの関係、音声形式・時計・冗長の決まり、認証の確かめ方、DanteやAVB対応機器と混ぜるときの注意点がわかる形に整理。",
+    "type": "update",
+    "total": 1247,
+    "contentHash": "8f68d072b316c7a6308d1019dacd4125e2528b77e23532e2a512ddd3e0e9abb2",
+    "added": [],
+    "changed": [
+      {
+        "id": "audio-milan-term",
+        "name": "Milan",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "AVBを土台に、メーカーの違うプロ音響機器どうしが確実につながるよう、音声形式・時計・接続・冗長の決まりをそろえた仕様。Avnu Allianceが管理し、認証制度がある。",
+        "previousName": "Milan",
+        "fields": [
+          "aliases",
+          "definition",
+          "usage",
+          "japan",
+          "us",
+          "uk",
+          "note",
+          "related",
+          "sources",
+          "detail",
+          "examples",
+          "pitfalls",
+          "specs"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Milan AV｜Milan",
+        "url": "https://milanav.com/"
+      },
+      {
+        "label": "Milan AV｜Milan FAQs",
+        "url": "https://milanav.com/milan-faqs/"
+      },
+      {
+        "label": "Milan AV｜How does it work",
+        "url": "https://milanav.com/how-does-it-work/"
+      },
+      {
+        "label": "Milan AV｜Getting Started",
+        "url": "https://milanav.com/getting-started/"
+      },
+      {
+        "label": "Milan AV｜Certification",
+        "url": "https://milanav.com/certification/"
+      },
+      {
+        "label": "Milan AV｜Software",
+        "url": "https://milanav.com/software"
+      },
+      {
+        "label": "Avnu Alliance｜Milan Specification Consolidated Revision v1.2",
+        "url": "https://avnu.org/?p=6735"
+      },
+      {
+        "label": "Avnu Alliance｜Milan Certification（概要PDF）",
+        "url": "https://avnu.org/wp-content/uploads/2014/05/Avnu-Milan-Certification-One-Pager-FINAL.pdf"
+      },
+      {
+        "label": "Meyer Sound｜AVB and Milan Overview",
+        "url": "https://docs.meyersound.com/products/en/avb-and-milan-overview.html"
+      },
+      {
+        "label": "Meyer Sound｜Managing AVB Networks",
+        "url": "https://docs.meyersound.com/products/en/user-guide---managing-avb-networks.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-12",
     "date": "2026-12-27",
     "title": "TC-5B（CB Electronics）を機材に追加",

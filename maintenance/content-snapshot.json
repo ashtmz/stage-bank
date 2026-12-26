@@ -7046,38 +7046,71 @@
     "name": "Milan",
     "category": "audio",
     "kind": "technology",
-    "definition": "AVBを基に、プロ音響機器間の互換性に必要な要件やパラメーターを定める仕様。対応機器と認証の枠組みを持つ。",
-    "hash": "5f50cc0ea27e0e47cee00152502719e42967729cf9f5012fe0d45d245a477496",
+    "definition": "AVBを土台に、メーカーの違うプロ音響機器どうしが確実につながるよう、音声形式・時計・接続・冗長の決まりをそろえた仕様。Avnu Allianceが管理し、認証制度がある。",
+    "hash": "3068d3a869f1968b1fe894371334a82fa23b15bce06d0dc231e4dd562dc58a32",
     "fields": {
       "id": "6e0cac0e588c0d520d23be37ef25872b737658f2ec7a2dc01149ffa75c47885a",
       "name": "3fa7dc5c2c0091ebcb0b404e5d67fbe8bcadd809efc38d1628eda9cfc18d6de1",
       "reading": "2aa0d2ff537f10f3051e80bccbf67fa3fb31d2d83b7f04fdbeda429d24bb1757",
       "english": "3fa7dc5c2c0091ebcb0b404e5d67fbe8bcadd809efc38d1628eda9cfc18d6de1",
-      "aliases": "b85d42a6525dafa7e49e1b774263ad0e00bb51f35c5f0bb0f2b5500107ac2445",
+      "aliases": "3906d75eae309913bbad6a464189cb1b7f16ef3001a911d10883b0f24869a477",
       "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
       "subcategory": "5522ee176d1c7a9da46206bfb534bc3b556a1b325d1648643d93e4483d942268",
-      "definition": "3b3a64ccda46c51c3f3a7c7737246c153a5897dce5a215ddc92e3930a41663f5",
-      "usage": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "japan": "6048953ede57af20e0433a937b1d39693da87476062b15b2976a7b2f144b8b0f",
-      "us": "9d4f2aaf5f33f8422bb392d83dffb71f3865aa2e5766173bb893ef7b2323e4c2",
-      "uk": "9d4f2aaf5f33f8422bb392d83dffb71f3865aa2e5766173bb893ef7b2323e4c2",
-      "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "37b147de0ee9f17ab3693f526fa322900a66eabd2e69b60e815e8f46dbc1b41d",
+      "definition": "ec9dd97b2df19f103618cb3a598102e29d08de2139dd231aaf4fb05094d11c1f",
+      "usage": "9371d4ad594bd5e3528c7b2188dc189b7b1b802606b9b0607aac2b371a66228d",
+      "japan": "d52a01d228e6fdfda45082c3461c730c59a6ccba853688453b153640920d7ad5",
+      "us": "f8fb74da0beed581029b017e3b60971b9c0a1eb0ed37afc297898e90019f791e",
+      "uk": "f8fb74da0beed581029b017e3b60971b9c0a1eb0ed37afc297898e90019f791e",
+      "note": "9536fc958d5cf1830040c89f54d57e51c268d8eef3afa2b257850e5e50dcbf0f",
+      "related": "566d0e23f432ab328d0f9e239f87718b9db47d979669137d19f22707f00fbd02",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
-      "sources": "f245d5555977a4ffee5b7046150a6c13103e3b7c7fdfec65e37dd1a808befeaf",
+      "sources": "f7bab4efea563478656490b7e2fccbe4ab80369b7981e043bcafff60276e2f9b",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
-      "detail": "a556533ad8e7adee0786e1ea551c608f06f08dc1ec5a730561c13e0eff2e4b7a",
-      "examples": "513a675a99c221d9ef7dab7dfef79a85383aad898c35f3f2bf78f1781d8baa89",
-      "pitfalls": "d0977b65fb4b4b0fe1266c95cde5b8f9399c629aba9fd799c8a996f5b02008e0"
+      "detail": "4e8f1d39f60870b8e336e78a258907ab143234feba05d64f89f442cdcbe8cb24",
+      "specs": "f76d19c3f5090671c9859120b84ad81c7213bd12f17bb2e4ec864256c220e137",
+      "examples": "d991227770a2606543104caa3899ddd0d4b8be3e98a3d5539beec1573cc9464e",
+      "pitfalls": "8ac3221a9abcaff722b6b2e5538583142c9650502fd69ef29e52f40b9e4fecf7"
     },
     "sources": [
       {
-        "label": "Avnu Alliance｜Milan",
-        "url": "https://avnu.org/Milan/"
+        "label": "Milan AV｜Milan",
+        "url": "https://milanav.com/"
       },
       {
         "label": "Milan AV｜Milan FAQs",
         "url": "https://milanav.com/milan-faqs/"
+      },
+      {
+        "label": "Milan AV｜How does it work",
+        "url": "https://milanav.com/how-does-it-work/"
+      },
+      {
+        "label": "Milan AV｜Getting Started",
+        "url": "https://milanav.com/getting-started/"
+      },
+      {
+        "label": "Milan AV｜Certification",
+        "url": "https://milanav.com/certification/"
+      },
+      {
+        "label": "Milan AV｜Software",
+        "url": "https://milanav.com/software"
+      },
+      {
+        "label": "Avnu Alliance｜Milan Specification Consolidated Revision v1.2",
+        "url": "https://avnu.org/?p=6735"
+      },
+      {
+        "label": "Avnu Alliance｜Milan Certification（概要PDF）",
+        "url": "https://avnu.org/wp-content/uploads/2014/05/Avnu-Milan-Certification-One-Pager-FINAL.pdf"
+      },
+      {
+        "label": "Meyer Sound｜AVB and Milan Overview",
+        "url": "https://docs.meyersound.com/products/en/avb-and-milan-overview.html"
+      },
+      {
+        "label": "Meyer Sound｜Managing AVB Networks",
+        "url": "https://docs.meyersound.com/products/en/user-guide---managing-avb-networks.html"
       }
     ]
   },
