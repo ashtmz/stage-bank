@@ -1,5 +1,47 @@
 [
   {
+    "id": "2026-12-27-12",
+    "date": "2026-12-27",
+    "title": "TC-5B（CB Electronics）を機材に追加",
+    "summary": "LTCとMTCを変換するCB Electronicsのタイムコード機器TC-5Bを、公式資料を確認して機材（I/O・インターフェース）に追加しました。",
+    "type": "update",
+    "total": 1247,
+    "contentHash": "676288d5d5a921111fb0f420b412093b3bbfe6a9a544f8864abd811d88e54dcd",
+    "added": [
+      {
+        "id": "video-cb-tc5b",
+        "name": "TC-5B",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "英国CB Electronicsのタイムコード機器。LTC（XLR）とMTC（MIDI・USB）を読み取り・生成し、互いに変換する。音響・映像・照明の機器をタイムコードで合わせるときの間に入れる箱。"
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "sources": [
+      {
+        "label": "CB Electronics｜TC-5（TC-5B-RS422 / TC-5B-Midi）",
+        "url": "https://www.cbelectronics.co.uk/tc5"
+      },
+      {
+        "label": "CB Electronics｜Timecode Products",
+        "url": "https://www.cbelectronics.co.uk/timecode-products"
+      },
+      {
+        "label": "CB Electronics｜TC-5/7-Midi FAQs",
+        "url": "https://www.cbelectronics.co.uk/tc5bmidi-faqs"
+      },
+      {
+        "label": "CB Electronics｜TC-5net Midi",
+        "url": "https://www.cbelectronics.co.uk/tc5net"
+      },
+      {
+        "label": "HHB｜CB Electronics TC-5B-MIDI",
+        "url": "https://www.hhb.co.uk/prod/cb-electronics/tc-5b-midi/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-11",
     "date": "2026-12-27",
     "title": "SIM（Meyer Sound）を機材に追加",

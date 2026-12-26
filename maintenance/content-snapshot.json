@@ -41348,6 +41348,61 @@
     ]
   },
   {
+    "id": "video-cb-tc5b",
+    "name": "TC-5B",
+    "category": "video",
+    "kind": "equipment",
+    "definition": "英国CB Electronicsのタイムコード機器。LTC（XLR）とMTC（MIDI・USB）を読み取り・生成し、互いに変換する。音響・映像・照明の機器をタイムコードで合わせるときの間に入れる箱。",
+    "hash": "a725adee9216f012ff515aae3a8bf9c32b2eebf36cf9419ec02222f5f1d284c2",
+    "fields": {
+      "id": "d02add2047af8f38f61d96bde19d0e4ce401b44c5463a971dc4bc288b7b751ac",
+      "name": "326902ec417185ae32f62b1e42323c8a1e5daaadf012a80a5c3843a6e07a7961",
+      "reading": "8d4fd0a9998180110d0ee323111bd70b1826d556f6c74bb6b57f9905f275a9c8",
+      "english": "cc8bb8fe744b2f4ace91623f5328ac7c64fede21b5fb5c06f24489fe9292f51d",
+      "aliases": "0b9ba0cbf28b0aa6f575c8e1c0ff153c7a13445f2fae1ee8d43dc501d82c4105",
+      "category": "807f0525549ec1760febbccb23415a1d78b6acbb28b101cbdbff27c394c1c826",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "b87a10d09dcb148d0cf9dca8b5b6fddda4ac7c1ebe1bb29eef649b03af32ecb6",
+      "detail": "33e06e889cda23972cfccda65fbad97d43b419e512b8a380824852b7f3cc3598",
+      "usage": "90036bbfb275453f5c8d24a4354fdedc7c51800743fae197969cc007b19bffc0",
+      "examples": "c85d0f99bd2ca950113348a66a606a66cbfc04a93d7606fd5554e2ae80513357",
+      "pitfalls": "2c7ea61bbff62604958760c9a01c2b511c131566f07824c0baeecfbcad012e6c",
+      "japan": "151d039422e5f36c51ee833d34ce8c8e612c7443d9438dfaab906124ed577133",
+      "us": "df187a1259fdcf4c4741cc36c11c59b6df8e6dde81f222b3bba43eea1abde29f",
+      "uk": "7608b5dc8ef9d81045fce4ef19f143f42eff7f0e6ded6bdbb3bbad9c9e54087c",
+      "note": "9151031cc99e461fd0f523f0604b72d60e8c8c9c2a13d7a9c4b6c1e7e8d39c5b",
+      "related": "0af018d5466c1d859d5fda999e81139307c97fb4bf6802ec946008b9d84d1adf",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "0e20da83a0c3dcd3490a2a6d15aa236a53caf8024c339bcf9e09ad6138b277f6",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "26ac871337aec1a31757504f300c897cc0604c98bdc5b6677baa039980688fad",
+      "specs": "3debdd7c68e954505e2efb73a4e5f5ca2adbcf11997df9527aa805b789d640f2",
+      "genre": "bddde8615b9d37c1c0efacc58c90476bae9e8bcad37d344865a83eda735cda35"
+    },
+    "sources": [
+      {
+        "label": "CB Electronics｜TC-5（TC-5B-RS422 / TC-5B-Midi）",
+        "url": "https://www.cbelectronics.co.uk/tc5"
+      },
+      {
+        "label": "CB Electronics｜Timecode Products",
+        "url": "https://www.cbelectronics.co.uk/timecode-products"
+      },
+      {
+        "label": "CB Electronics｜TC-5/7-Midi FAQs",
+        "url": "https://www.cbelectronics.co.uk/tc5bmidi-faqs"
+      },
+      {
+        "label": "CB Electronics｜TC-5net Midi",
+        "url": "https://www.cbelectronics.co.uk/tc5net"
+      },
+      {
+        "label": "HHB｜CB Electronics TC-5B-MIDI",
+        "url": "https://www.hhb.co.uk/prod/cb-electronics/tc-5b-midi/"
+      }
+    ]
+  },
+  {
     "id": "video-cbr-vbr",
     "name": "CBR／VBR",
     "category": "video",
