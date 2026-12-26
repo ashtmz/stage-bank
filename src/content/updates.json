@@ -1,5 +1,103 @@
 [
   {
+    "id": "2026-12-27-15",
+    "date": "2026-12-27",
+    "title": "Qu-5（Allen & Heath 新Quシリーズ）を機材に追加",
+    "summary": "Qu-5（Qu-5D含む）を機材のミキサー・コンソールに追加。旧Qu・SQ-5との違い、SLink・Dante・録音の使い方を整理。SQ-5の関連にQu-5を追加。",
+    "type": "update",
+    "total": 1249,
+    "contentHash": "3e3c12f646eca8cc7644cf787873d5f6501d72e382d26a0ed36210b76ae57d3c",
+    "added": [
+      {
+        "id": "audio-allen-heath-qu5",
+        "name": "Qu-5",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Allen & Heathの小型デジタルミキサー。2025年に出た新しいQuシリーズ（Qu-3／5／6／7）の16フェーダー機で、本体にマイク入力16系統と96kHz処理、SDカードへのマルチトラック録音をまとめている。Danteを内蔵したQu-5Dもある。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-allen-heath-sq5",
+        "name": "SQ-5",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Allen & Heathの48チャンネルのデジタルミキサー。SQシリーズでいちばん小さい卓で、19インチラックにも入る大きさに96kHz処理とステージボックスへの拡張をまとめている。",
+        "previousName": "SQ-5",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Allen & Heath｜SQ-5 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/sq/sq-5/"
+      },
+      {
+        "label": "Allen & Heath｜SQ-5 Technical Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ-5-Technical-Datasheet_G.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Reference Guide V1.6.0",
+        "url": "https://www.allen-heath.com/content/uploads/2025/02/SQ_ReferenceGuide_V1_6_0_iss1.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Reference Guide V1.5.0",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ_ReferenceGuide_V1_5_0.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Firmware Release Notes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/43757630905361-SQ-Firmware-Release-Notes"
+      },
+      {
+        "label": "Allen & Heath｜Split the Matrix with SQ V1.6",
+        "url": "https://www.allen-heath.com/allen-heath-split-the-matrix-with-sq-v1-6/"
+      },
+      {
+        "label": "Allen & Heath｜SQ Re-Rendering Files for SQ-Drive Multitrack Playback",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/4402940122001-SQ-Re-Rendering-Files-for-SQ-Drive-Multitrack-Playback"
+      },
+      {
+        "label": "Allen & Heath｜SQ Brochure",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ-Brochure-AP11417_3_Web.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ+ 発表",
+        "url": "https://www.allen-heath.com/sq-plus-more-allen-heath-expand-sq-range-with-addition-of-sq/"
+      },
+      {
+        "label": "Allen & Heath｜SQ5+ 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/sq/sq5plus/"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/qu/qu-5/"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5／Qu-5D Technical Datasheet Iss2",
+        "url": "https://www.allen-heath.com/content/uploads/2026/10/Qu-5_Qu-5D_TechnicalDatasheet_Iss2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/articles/39796618451729-Qu-5-6-7-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Introduction",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/48348136594449-Qu-5-6-7-Introduction"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Firmware Release Notes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/46651873171473-Qu-5-6-7-Firmware-Release-Notes"
+      },
+      {
+        "label": "島村楽器｜ALLEN & HEATH Qu-5 / Qu-6 / Qu-7 紹介",
+        "url": "https://www.shimamura.co.jp/update/dtm-recording/2025/07/dl-161013/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-14",
     "date": "2026-12-27",
     "title": "フェイルオーバーの用語を追加",

@@ -502,12 +502,72 @@
     ]
   },
   {
+    "id": "audio-allen-heath-qu5",
+    "name": "Qu-5",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "Allen & Heathの小型デジタルミキサー。2025年に出た新しいQuシリーズ（Qu-3／5／6／7）の16フェーダー機で、本体にマイク入力16系統と96kHz処理、SDカードへのマルチトラック録音をまとめている。Danteを内蔵したQu-5Dもある。",
+    "hash": "2df138e7ce27a16f6c9add2cb2dc5cc39d37ca496d62f1c99a082d2630924791",
+    "fields": {
+      "id": "b5eb8a1024c818060328622d58da10251c435429d582b7074ff04cff9dad8458",
+      "name": "a2d2f682c6b484bdbb716d1f50bb283e760009dcb94304bc457b3f27f3e1206c",
+      "reading": "2899aa1f546ffebd9197bd427344d328d72f26b98de913d6894719b87d6cdd62",
+      "english": "292c2e4f2e6231c6d7cb2844216ca780aa2cb6ba96567578d6822e6949c36f42",
+      "aliases": "03376fa7c176de17db01143d9f92a64378d155b65f8d432c5db7ad052a5cc3ee",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "459456c33096000912ff3d78788a24175d6f64d79ce01627237640340b26dc35",
+      "detail": "8a3438a825cc5d617a5fa871abf1b28152d69db88242d79884fee562458380fd",
+      "usage": "3669e5783a099d24c8b62e97820233a6d665d27374dd79cf41be5d9e88b82357",
+      "examples": "6eb876fc2a669bc1943c8b058e556208a4735f7a30e2a9fb87f2ec6e8491535d",
+      "pitfalls": "9f007cbc00ebbd8ef653ff509eeab5dabf7b910155ce9da0a4c6714d1bcc8973",
+      "japan": "57d9de3524dc33c0e037e58c21deb077f935be301594205ee7f9dda5cd245ce3",
+      "us": "233238c4ed48ecaa07755e333bd8120765f50ed573857c07e7da350a15ee35f5",
+      "uk": "20ecc847039363ed91a7dc3a10a7924266de7be4df960f7763b40a49fa7537f6",
+      "note": "e98436dc92ec10395fd79e29112eb9671362155e7bff324254cba3cf0e42d755",
+      "related": "fca24fa6cd89dec4706a28d76964206b075227d6989a644d577e990dfa21854a",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "13c732503cb6c0db92884756cb21c03b260acb36110a1955119ed5eeef8d0568",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "07e821869b403d95e83aa0885b1cc63f18e05fe1d2ba35b2470eb2518fcee191",
+      "version": "13c849c006a4c8216ed1f360bd75ec5658b05d27e8498d8f2838de44460001be",
+      "specs": "82b01e8b10a5f5ea608f958ec006040218bf98a11fe510229ed8e7714277cf42",
+      "genre": "f0ecfadcec82d58891c97bbe315b544287ac193781a1bb7fc626287524c1559d"
+    },
+    "sources": [
+      {
+        "label": "Allen & Heath｜Qu-5 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/qu/qu-5/"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5／Qu-5D Technical Datasheet Iss2",
+        "url": "https://www.allen-heath.com/content/uploads/2026/10/Qu-5_Qu-5D_TechnicalDatasheet_Iss2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/articles/39796618451729-Qu-5-6-7-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Introduction",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/48348136594449-Qu-5-6-7-Introduction"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Firmware Release Notes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/46651873171473-Qu-5-6-7-Firmware-Release-Notes"
+      },
+      {
+        "label": "島村楽器｜ALLEN & HEATH Qu-5 / Qu-6 / Qu-7 紹介",
+        "url": "https://www.shimamura.co.jp/update/dtm-recording/2025/07/dl-161013/"
+      }
+    ]
+  },
+  {
     "id": "audio-allen-heath-sq5",
     "name": "SQ-5",
     "category": "audio",
     "kind": "equipment",
     "definition": "Allen & Heathの48チャンネルのデジタルミキサー。SQシリーズでいちばん小さい卓で、19インチラックにも入る大きさに96kHz処理とステージボックスへの拡張をまとめている。",
-    "hash": "a4a2433d16c10c62bf475f8aaec9ca19258eb5a7017b7411b0ed136be640a1ab",
+    "hash": "03006ce0df8ba5e7fb2cef89955aad008382b89f3abb22cb694e67ec4ffd0ce8",
     "fields": {
       "id": "e046ea9c1b7b99dbcdf1f6795034b70a67e3b96c8a89dd5290de98e320db504f",
       "name": "c92c7ca445dfa52c1f7c10bed0f13f5cc9ea7ce91af62cda85508297b7994d5b",
@@ -525,7 +585,7 @@
       "us": "299e815728243e0dc1388667c4a973c5fc1376e7ca3d05bc9ed7b0a8f5073c66",
       "uk": "8ed22d19d89586f7af3966af5babe847ab21b42a28132855df54264fae305c03",
       "note": "3179263d37f8cebef50f185fc8367e208a8a9b5033f548d2ef3c58fe952b44c9",
-      "related": "2954129beaa5672000a4f291ef66a151f9be4a64efa96c1febfc229fce0b17a2",
+      "related": "80aed15e177dda6f637a75753d26edc0f90dd5154d03c47ed121cc2e206557c6",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "09eabc2b009afd1ad5684a3760e66fcd6811ec40145ec1005aae7040388e9e61",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
