@@ -1,5 +1,132 @@
 [
   {
+    "id": "2026-12-28-01",
+    "date": "2026-12-28",
+    "title": "用語「サイトミックス」を追加",
+    "summary": "常設ショーや展示の音を、実際に流す場所のスピーカーで聴きながら仕上げる工程、サイトミックス（現地ミックス）を音響の用語に追加。スタジオ作業や音響調整との違い、準備と注意点を整理。ステムなど4項目の関連にサイトミックスを追加。",
+    "type": "update",
+    "total": 1252,
+    "contentHash": "2cca222ff5801ff6b2055716c4e6bc50965808d683809b9b89bbf3467633fbdf",
+    "added": [
+      {
+        "id": "audio-site-mix",
+        "name": "サイトミックス",
+        "category": "audio",
+        "kind": "term",
+        "summary": "常設のショーや展示、アトラクションなどで使う音源を、実際に流す場所で、そこのスピーカーから聴きながらミックスして仕上げること。スタジオで作った仮のミックスを現地で完成させる工程。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-background",
+        "name": "暗騒音",
+        "category": "audio",
+        "kind": "term",
+        "summary": "評価したい音源以外から、その場所で聞こえている騒音。空調、外部交通、客席の動きなどが測定や台詞の聞き取りに影響する。",
+        "previousName": "暗騒音",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-object-audio",
+        "name": "オブジェクトベース音響",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "音源の信号と位置などの情報を分けて扱い、再生側がスピーカー構成に合わせて出力を計算する方法。固定の左右送りとは設計が異なる。",
+        "previousName": "オブジェクトベース音響",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-stems",
+        "name": "ステム",
+        "category": "audio",
+        "kind": "term",
+        "summary": "複数のトラックを役割ごとのまとまりに混ぜた音源。歌、打楽器、伴奏などを分け、後段でバランスを調整しやすくする。",
+        "previousName": "ステム",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "video-mapping",
+        "name": "プロジェクションマッピング",
+        "category": "video",
+        "kind": "term",
+        "summary": "立体物や舞台装置の形状・位置に合わせて映像を変形し、投影範囲を割り当てる表現手法。",
+        "previousName": "プロジェクションマッピング",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "NTi Audio｜Acoustic Analyzer",
+        "url": "https://www.nti-audio.com/en/functions/acoustic-analyzer"
+      },
+      {
+        "label": "Brüel & Kjær｜Sound and Vibration Handbook",
+        "url": "https://www.bksv.com/downloads/svpockethandbook/index.html"
+      },
+      {
+        "label": "日本オーディオ協会｜大阪・関西万博パビリオンの音響を考える（現地ミックスの例）",
+        "url": "https://www.jas-audio.or.jp/journal_contents/journal202602_post21296"
+      },
+      {
+        "label": "NAIDLE｜サービス（現地調整）",
+        "url": "https://www.naidle.co.jp/service/"
+      },
+      {
+        "label": "ヒビノ｜XD HALL イマーシブシアターの音",
+        "url": "https://www.hibino.co.jp/connect/thoughts/2026_XD-hall_immersive-sound.html"
+      },
+      {
+        "label": "Falcon's Creative Group｜Sound Production（On-Site Sound Mixing）",
+        "url": "https://falconscreativegroup.com/services/sound-production/"
+      },
+      {
+        "label": "Images in Sound｜Sound Design for Special Venue",
+        "url": "https://www.imagesinsound.com/sound-design-for-special-venue/"
+      },
+      {
+        "label": "Attractions Management｜Ask an expert: Sound to Create Immersive Experiences",
+        "url": "https://attractionsmanagement.com/index.cfm?codeID=31346&pagetype=features"
+      },
+      {
+        "label": "A Sound Effect｜How Disney's World-Class Theme Park Sound is Designed",
+        "url": "https://www.asoundeffect.com/disney-theme-park-sound/"
+      },
+      {
+        "label": "Mix｜The Main Attraction",
+        "url": "https://www.mixonline.com/recording/main-attraction-375188"
+      },
+      {
+        "label": "Apple｜Logic Pro User Guide",
+        "url": "https://help.apple.com/logicpro/"
+      },
+      {
+        "label": "Audacity｜Glossary",
+        "url": "https://manual.audacityteam.org/man/glossary.html"
+      },
+      {
+        "label": "Yamaha｜Spatial Audio Technology",
+        "url": "https://www.yamaha.com/en/tech-design/research/technologies/vireal/"
+      },
+      {
+        "label": "d&b audiotechnik｜Soundscape Guide Book",
+        "url": "https://www.dbsoundscape.com/assets/products/downloads/ti/dbaudio-guidebook-soundscape-ti-501-en.pdf"
+      },
+      {
+        "label": "QLab｜Video output",
+        "url": "https://qlab.app/docs/v5/video/video-output/"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-17",
     "date": "2026-12-27",
     "title": "Axient Digital（Shure）を機材に追加",

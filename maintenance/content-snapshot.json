@@ -1477,7 +1477,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "評価したい音源以外から、その場所で聞こえている騒音。空調、外部交通、客席の動きなどが測定や台詞の聞き取りに影響する。",
-    "hash": "e80a74a37634af6d88b59e83640ea3b5fe9c4681abcc0cf6bacc7a067b377352",
+    "hash": "be8fe503eac73dee8500c2c1bc5cccac90b0abf02de7c3ecfce0112c74e2e248",
     "fields": {
       "id": "63da9241dc6f7b9171f4c7727240c0cb5d0e2b81270da28e58b07c5e8b53d78d",
       "name": "ae88a70ea1763ee99db93995e2882d7e235296286519f01497b591887b7f6f35",
@@ -1492,7 +1492,7 @@
       "us": "04f20433e5fae9ee7a1795192becdf7554e020f2df762297225f2a9a54ad4a75",
       "uk": "04f20433e5fae9ee7a1795192becdf7554e020f2df762297225f2a9a54ad4a75",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "94497a67c96f316d77ecbe167f09dc7be860d5924e5b8fa679d642ea77f37934",
+      "related": "03900c372ef3fee228bb84faf12691b0dc6ee675851385caa9ab26900dfea676",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "7de18dbe6e3d2ba75bf05016cd215282dc077ea0115e9df9abef7b23d73b8f94",
       "kind": "9c8c8be40fd165e634b628adb702feaf2e8ec4bfa2740ed216742cd0619b861a",
@@ -8219,7 +8219,7 @@
     "category": "audio",
     "kind": "technology",
     "definition": "音源の信号と位置などの情報を分けて扱い、再生側がスピーカー構成に合わせて出力を計算する方法。固定の左右送りとは設計が異なる。",
-    "hash": "6f08c3913019d369b34ac8645908b929480ba9493cc15eb52a552c2d8d3b1422",
+    "hash": "a23894ec9aa861f0ec677538ef2499420f1c7e8d9e1bdef92cbae3312cafec3c",
     "fields": {
       "id": "718d8e6aee3a9181a6c42db2c6a1c48313bda1b06c5319e8939f454a39037de0",
       "name": "fe72c2d9261656d20a2801fe84b54e319510e73908b643f3e86b7d2fe81c9d47",
@@ -8234,7 +8234,7 @@
       "us": "195fd55f0981ad4ff94acc3ea0ff60e31e920f9d7bffaf80b60960524db5d55b",
       "uk": "195fd55f0981ad4ff94acc3ea0ff60e31e920f9d7bffaf80b60960524db5d55b",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "a379b61a85d8b582996c9ada48d8daa6e7ed8ecb9148ffd3805c6d438df2d72c",
+      "related": "b8abc8a012d118c09f6c8020db3fb6555dd24b483aa22f367d74f868d597b298",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "9a7091b6bbe3ed3296925ae2ac2ab58d3359f5dd1efadd8524a9cfb98c07ff21",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
@@ -10414,6 +10414,70 @@
     ]
   },
   {
+    "id": "audio-site-mix",
+    "name": "サイトミックス",
+    "category": "audio",
+    "kind": "term",
+    "definition": "常設のショーや展示、アトラクションなどで使う音源を、実際に流す場所で、そこのスピーカーから聴きながらミックスして仕上げること。スタジオで作った仮のミックスを現地で完成させる工程。",
+    "hash": "c35fa658eba5c76788654d4663aef72e3665180367c189f2969c2035d44c1a9c",
+    "fields": {
+      "id": "341c3983ec4a169f1ba1a234151aee6b4707d587e44e423342fb2292532741b7",
+      "name": "4002d342cb091279a0140c59cf0f69726b214a263f739d00374f5e2e44ad94e4",
+      "reading": "346adbcf635771d77c28ea5ce036e32ef4eeb6cc1f7023c64a07aa89ce45940a",
+      "english": "12f8ebfa01e76be9459d5adff4fb57fd2f564f9860214265a60a536d47efab3e",
+      "aliases": "f3712c69fc9e9fc0c4a8cc1d0f44e0b9e320b05c60d522c95cd74437d773faea",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "811142c22cb46ce1bb4c22580cd6e0ddf139ad5a4c3acefdf25d4f55d7d27f08",
+      "definition": "ef20fb6169e937d2df1c5231d2b4c562339ac554c267f1ffa9fbdf1a0ecdd2b8",
+      "usage": "ac8dc3ba3633f32881e53829206f71dcae865b92043bdaeb80a155f300609670",
+      "japan": "345c0fa9e4f5c4a96e7abfb3afd8b787218c1ff488a7b58ed245b60ef6396ecb",
+      "us": "87ac86aa77e6d006457d72225308f80340e086cc9a99155568100301b6ed8965",
+      "uk": "a00f02d7a649b5d7929001b00245e083e334f8f91f399abd05a609a5604cb2d7",
+      "note": "ece648788627bd3990d3f23390cf67ee124b35fef4e4763e8453cca64ce4be61",
+      "related": "38aeb4c4d7996a95c136a7f74b68b8677d391f27752d3948a59355ab4c7e4187",
+      "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
+      "sources": "bc18e64a45312cba504ec18c366d8ab33ddcf1adf8d174220241eb208b0d9140",
+      "kind": "9c8c8be40fd165e634b628adb702feaf2e8ec4bfa2740ed216742cd0619b861a",
+      "detail": "496056f96fc234e20271a655fd1dd5d94bbbbd85213ddb2d60086e0490bc4cd5",
+      "examples": "52f775a278aaa0639aabb097a6b76d475d55a72787e6c556dfcf8375538549f9",
+      "pitfalls": "beb38ec8d2099b25698187ffd6def2e910af019f690a9272a09c4feaca0768a7"
+    },
+    "sources": [
+      {
+        "label": "日本オーディオ協会｜大阪・関西万博パビリオンの音響を考える（現地ミックスの例）",
+        "url": "https://www.jas-audio.or.jp/journal_contents/journal202602_post21296"
+      },
+      {
+        "label": "NAIDLE｜サービス（現地調整）",
+        "url": "https://www.naidle.co.jp/service/"
+      },
+      {
+        "label": "ヒビノ｜XD HALL イマーシブシアターの音",
+        "url": "https://www.hibino.co.jp/connect/thoughts/2026_XD-hall_immersive-sound.html"
+      },
+      {
+        "label": "Falcon's Creative Group｜Sound Production（On-Site Sound Mixing）",
+        "url": "https://falconscreativegroup.com/services/sound-production/"
+      },
+      {
+        "label": "Images in Sound｜Sound Design for Special Venue",
+        "url": "https://www.imagesinsound.com/sound-design-for-special-venue/"
+      },
+      {
+        "label": "Attractions Management｜Ask an expert: Sound to Create Immersive Experiences",
+        "url": "https://attractionsmanagement.com/index.cfm?codeID=31346&pagetype=features"
+      },
+      {
+        "label": "A Sound Effect｜How Disney's World-Class Theme Park Sound is Designed",
+        "url": "https://www.asoundeffect.com/disney-theme-park-sound/"
+      },
+      {
+        "label": "Mix｜The Main Attraction",
+        "url": "https://www.mixonline.com/recording/main-attraction-375188"
+      }
+    ]
+  },
+  {
     "id": "audio-smaart-suite",
     "name": "Smaart Suite",
     "category": "audio",
@@ -11141,7 +11205,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "複数のトラックを役割ごとのまとまりに混ぜた音源。歌、打楽器、伴奏などを分け、後段でバランスを調整しやすくする。",
-    "hash": "ba1685bed84756f21a41f2a40f94687ee47193f2a1cc3ba947faa19cac1693af",
+    "hash": "031943452ff5a08be96c4e7afb63cd727416355c0b4800e42b2976f7443eee2e",
     "fields": {
       "id": "8f3158e15d9c4786b3c5247117abf3943adf3c85d5f1ce85e5b5c1a2dfb9da0f",
       "name": "d002721ca77ac76cec93d484a18a1faa5c9fefdb829d4e4fec8be6c3d29034a0",
@@ -11156,7 +11220,7 @@
       "us": "b1bbc790f7c7def0dc5b7344e4b7127898a7957c194f53ef43fab9c78a3c99a2",
       "uk": "b1bbc790f7c7def0dc5b7344e4b7127898a7957c194f53ef43fab9c78a3c99a2",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "ad04310ab3b14e99ebec378b569f2f9374718e4565d332c440a0b1ae8f7583a0",
+      "related": "22445eb16437f7add2a87600a42475558e71876605975fc306d7aeec6eae04cb",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "9e84d66445929a994e18d0a12dcc35ba3e83105634ba2d8856b42da391fcc799",
       "kind": "9c8c8be40fd165e634b628adb702feaf2e8ec4bfa2740ed216742cd0619b861a",
@@ -44316,7 +44380,7 @@
     "category": "video",
     "kind": "term",
     "definition": "立体物や舞台装置の形状・位置に合わせて映像を変形し、投影範囲を割り当てる表現手法。",
-    "hash": "146d40e95d5a0b8ade011959de4df8b80a42feb78659d2b3c6d6b391c239734a",
+    "hash": "a3c7b930ba30602b4f46a72d62c4c6692259227e1182b747b6e3df7bc08e0720",
     "fields": {
       "id": "92dc91033df69cdca19613a4934c78dbeb4e5284e1757e929c4859546e9dd6df",
       "name": "ce8e5fef4675e477757fda8574c4f89ebf2fdc1fb734bf04a364003e228e8a1c",
@@ -44331,7 +44395,7 @@
       "us": "22002d44573f48c1455a3d6375c39809f3e904d586a0fc7e805138b42f5f2265",
       "uk": "22002d44573f48c1455a3d6375c39809f3e904d586a0fc7e805138b42f5f2265",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "56aa73f70a00369709e7ca1ff4c9213f5ed9054f36dc7934f2934965a6d539b4",
+      "related": "5eb2f6b2b2a5981cee65eb15efbed2094ae043e77a768a3c46f91fba8b71f2c1",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "bc84b8f2ef7f0cc22871bc84d064bcede2e3e4a026373780ef248d1f556d9c9b"
     },
