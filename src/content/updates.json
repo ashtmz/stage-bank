@@ -1,5 +1,241 @@
 [
   {
+    "id": "2026-12-27-16",
+    "date": "2026-12-27",
+    "title": "dLive（Allen & Heath）を機材に追加",
+    "summary": "dLive（S Class／C ClassのサーフェスとMixRack）を機材のミキサー・コンソールに追加。機種の選び方、つなぎ方、冗長化、シーンとショーの違い、注意点を整理。SQ-5・Qu-5・フェイルオーバーの関連にdLiveを追加。",
+    "type": "update",
+    "total": 1250,
+    "contentHash": "eb012dcbbb4740a6856505237fac9c79d886cd004038c72b1ffb311e13d95832",
+    "added": [
+      {
+        "id": "audio-allen-heath-dlive",
+        "name": "dLive",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Allen & Heathの大型デジタルミキサーのシリーズ。フェーダーの付いた操作卓（サーフェス）と、音の処理とマイク入力を受け持つラック（MixRack）が別々になっていて、好きな組み合わせで1つの卓として使う。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-allen-heath-qu5",
+        "name": "Qu-5",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Allen & Heathの小型デジタルミキサー。2025年に出た新しいQuシリーズ（Qu-3／5／6／7）の16フェーダー機で、本体にマイク入力16系統と96kHz処理、SDカードへのマルチトラック録音をまとめている。Danteを内蔵したQu-5Dもある。",
+        "previousName": "Qu-5",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-allen-heath-sq5",
+        "name": "SQ-5",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Allen & Heathの48チャンネルのデジタルミキサー。SQシリーズでいちばん小さい卓で、19インチラックにも入る大きさに96kHz処理とステージボックスへの拡張をまとめている。",
+        "previousName": "SQ-5",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "network-failover",
+        "name": "フェイルオーバー",
+        "category": "network",
+        "kind": "technology",
+        "summary": "使っている系統が止まったとき、待っていた予備の系統へ機器が自動で切り替えて動き続けること。予備を持つこと（冗長）そのものではなく、予備へ移る動きを指す。",
+        "previousName": "フェイルオーバー",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Allen & Heath｜SQ-5 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/sq/sq-5/"
+      },
+      {
+        "label": "Allen & Heath｜SQ-5 Technical Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ-5-Technical-Datasheet_G.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Reference Guide V1.6.0",
+        "url": "https://www.allen-heath.com/content/uploads/2025/02/SQ_ReferenceGuide_V1_6_0_iss1.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Reference Guide V1.5.0",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ_ReferenceGuide_V1_5_0.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ Firmware Release Notes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/43757630905361-SQ-Firmware-Release-Notes"
+      },
+      {
+        "label": "Allen & Heath｜Split the Matrix with SQ V1.6",
+        "url": "https://www.allen-heath.com/allen-heath-split-the-matrix-with-sq-v1-6/"
+      },
+      {
+        "label": "Allen & Heath｜SQ Re-Rendering Files for SQ-Drive Multitrack Playback",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/4402940122001-SQ-Re-Rendering-Files-for-SQ-Drive-Multitrack-Playback"
+      },
+      {
+        "label": "Allen & Heath｜SQ Brochure",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/SQ-Brochure-AP11417_3_Web.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ+ 発表",
+        "url": "https://www.allen-heath.com/sq-plus-more-allen-heath-expand-sq-range-with-addition-of-sq/"
+      },
+      {
+        "label": "Allen & Heath｜SQ5+ 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/sq/sq5plus/"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/qu/qu-5/"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5／Qu-5D Technical Datasheet Iss2",
+        "url": "https://www.allen-heath.com/content/uploads/2026/10/Qu-5_Qu-5D_TechnicalDatasheet_Iss2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/articles/39796618451729-Qu-5-6-7-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Introduction",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/48348136594449-Qu-5-6-7-Introduction"
+      },
+      {
+        "label": "Allen & Heath｜Qu-5/6/7 Firmware Release Notes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/46651873171473-Qu-5-6-7-Firmware-Release-Notes"
+      },
+      {
+        "label": "島村楽器｜ALLEN & HEATH Qu-5 / Qu-6 / Qu-7 紹介",
+        "url": "https://www.shimamura.co.jp/update/dtm-recording/2025/07/dl-161013/"
+      },
+      {
+        "label": "Allen & Heath｜dLive 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/dlive/"
+      },
+      {
+        "label": "Allen & Heath｜dLive Surfaces",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/dlive-surfaces/"
+      },
+      {
+        "label": "Allen & Heath｜dLive MixRacks",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/dlive-mixracks/"
+      },
+      {
+        "label": "Allen & Heath｜DM64 RackUltraFX Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2025/03/DM64U-Datasheet.pdf"
+      },
+      {
+        "label": "Allen & Heath｜CDM32 RackUltraFX Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2025/03/CDM32U-Datasheet.pdf"
+      },
+      {
+        "label": "Allen & Heath｜CDM64 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/CDM64-Datasheet-1.pdf"
+      },
+      {
+        "label": "Allen & Heath｜S7000 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/S7000-Datasheet-2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜S3000 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/S3000-Datasheet-2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜C Class Surface Getting Started Guide",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/AP10826_3-dLive-C-Surface-Getting-Started-Guide-Issue-3.pdf"
+      },
+      {
+        "label": "Allen & Heath｜DM MixRack Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/40720010325649-DM-MixRack-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜CDM MixRack Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/40573243722641-CDM-MixRack-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜dLive Connection Troubleshooter",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/4402900151185-dLive-Connection-Troubleshooter"
+      },
+      {
+        "label": "Allen & Heath｜dLive Brochure",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/AH-dLive-Brochure-19-AP11271_2-Web.pdf"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：MixRack Setup",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39799812963729-MixRack-Setup"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：I/O",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39794622496145-I-O"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Scenes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39796743431697-Scenes"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Multi-Surface",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39826563650065-Multi-Surface"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Shows / Utility",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39822377006865-Shows-Utility"
+      },
+      {
+        "label": "Allen & Heath｜DX & GX System Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/48830893970193-DX-GX-System-Guide"
+      },
+      {
+        "label": "Allen & Heath｜RackUltra FX Card",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/rackultra-fx/card/"
+      },
+      {
+        "label": "Allen & Heath｜dLive Firmware Release Notes V2.12",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/42059219284753-dLive-Firmware-Release-Notes-Firmware-Version-2-12"
+      },
+      {
+        "label": "ヒビノインターサウンド｜dLive",
+        "url": "https://www.hibino-intersound.co.jp/allen-heath/84/"
+      },
+      {
+        "label": "NIST CSRC｜Glossary: failover",
+        "url": "https://csrc.nist.gov/glossary/term/failover"
+      },
+      {
+        "label": "Audinate｜Routing Media",
+        "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/routing_media.htm"
+      },
+      {
+        "label": "Audinate｜Redundant Networks（Dante Domain Manager）",
+        "url": "https://dev.audinate.com/GA/ddm/userguide/webhelp/content/redundant_networks.htm"
+      },
+      {
+        "label": "Meyer Sound｜Network Configurations",
+        "url": "https://docs.meyersound.com/products/en/network-configurations.html"
+      },
+      {
+        "label": "iConnectivity｜Creating a Redundant Playback Rig with PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/blog/creating-a-redundant-playback-rig-with-playaudio1u"
+      },
+      {
+        "label": "Shure｜AXT400 User Guide",
+        "url": "https://www.manualslib.com/manual/1767623/Shure-Axt400.html"
+      },
+      {
+        "label": "AWS Elemental MediaLive｜SMPTE 2022-7",
+        "url": "https://docs.aws.amazon.com/medialive/latest/ug/multicast-2022-7.html"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-15",
     "date": "2026-12-27",
     "title": "Qu-5（Allen & Heath 新Quシリーズ）を機材に追加",

@@ -502,12 +502,136 @@
     ]
   },
   {
+    "id": "audio-allen-heath-dlive",
+    "name": "dLive",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "Allen & Heathの大型デジタルミキサーのシリーズ。フェーダーの付いた操作卓（サーフェス）と、音の処理とマイク入力を受け持つラック（MixRack）が別々になっていて、好きな組み合わせで1つの卓として使う。",
+    "hash": "90f2e338bbf8607191ddb2cd47e90845ca982a8bc91e78cd495976b69d14497d",
+    "fields": {
+      "id": "da9ad31f274a0679ab261fe2a26e61ac667660e1cac298169eb3716c322d3214",
+      "name": "01f2a6d1d41eab8dce85e2941b110e533c3faf258225e99d017dcddd2b39e9f4",
+      "reading": "9b3e5e2f798a3304ae74865a7438dbaa1b9b0054cc8fd03b4b8d41e04cff6c77",
+      "english": "bedc85530f7a00b284cb5697a8f4378d46c21c38fed348de21d0398096428e99",
+      "aliases": "a8bfe86936f69b76a7a2754760b08191241eefd4013814dbd76e587b45680d84",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "babcafed2a46cd571e7dededab0c475e47a94a3f9c2e015e52a6c287e6f19d29",
+      "detail": "57644b8bc8e7d1c7677a4f299aa5792128182a7991dff4deef79f9e3ab86a162",
+      "usage": "0d5512252641af3f06079b2899ab3b0de4afd7d3f2d33f1496bcc2fd18871870",
+      "examples": "a0551c8cba43002b8ef44558fd3b840c185342c3e6c5fe0322bc1c50393c02c3",
+      "pitfalls": "e8997b19880f778fe6f9360e4c3c63a0afec685cbe050ca3e5f33b4d8c3045d7",
+      "japan": "d87ef3785292daaf7c2392430d7bb366ab34280382a668974602fcb3350db839",
+      "us": "667744d89679640fd10bac019bdfef872640e653e8f894ea7d5cfdf249a7cdcc",
+      "uk": "9d2081b6767a72bf2183dfefa234fc94c7d3c69f04ee1246fb9f54a660345fd9",
+      "note": "db6162aa935ac4ad196e41059d37b3522b9da57777a5f956dbdd63d6099371ce",
+      "related": "12240f534d9b868c0df473d0f50a63ad73f7f6e63947141c9bde08fe697b45e8",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "63402e0b22bcc31ebe454aa051f741bd85bbcdd2c18bea1aa3842daeee383971",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "07e821869b403d95e83aa0885b1cc63f18e05fe1d2ba35b2470eb2518fcee191",
+      "version": "2330c7f30737953412bde2ba134e65c93afc01ca9f60ccc38597ea96a2b78abf",
+      "specs": "cda3f90946f22ae0edde934172446ec5a19468a10c4601caed5c1d506a3174ae",
+      "genre": "f0ecfadcec82d58891c97bbe315b544287ac193781a1bb7fc626287524c1559d"
+    },
+    "sources": [
+      {
+        "label": "Allen & Heath｜dLive 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/dlive/"
+      },
+      {
+        "label": "Allen & Heath｜dLive Surfaces",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/dlive-surfaces/"
+      },
+      {
+        "label": "Allen & Heath｜dLive MixRacks",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/dlive-mixracks/"
+      },
+      {
+        "label": "Allen & Heath｜DM64 RackUltraFX Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2025/03/DM64U-Datasheet.pdf"
+      },
+      {
+        "label": "Allen & Heath｜CDM32 RackUltraFX Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2025/03/CDM32U-Datasheet.pdf"
+      },
+      {
+        "label": "Allen & Heath｜CDM64 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/CDM64-Datasheet-1.pdf"
+      },
+      {
+        "label": "Allen & Heath｜S7000 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/S7000-Datasheet-2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜S3000 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/S3000-Datasheet-2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜C Class Surface Getting Started Guide",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/AP10826_3-dLive-C-Surface-Getting-Started-Guide-Issue-3.pdf"
+      },
+      {
+        "label": "Allen & Heath｜DM MixRack Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/40720010325649-DM-MixRack-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜CDM MixRack Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/40573243722641-CDM-MixRack-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜dLive Connection Troubleshooter",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/4402900151185-dLive-Connection-Troubleshooter"
+      },
+      {
+        "label": "Allen & Heath｜dLive Brochure",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/AH-dLive-Brochure-19-AP11271_2-Web.pdf"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：MixRack Setup",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39799812963729-MixRack-Setup"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：I/O",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39794622496145-I-O"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Scenes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39796743431697-Scenes"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Multi-Surface",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39826563650065-Multi-Surface"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Shows / Utility",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39822377006865-Shows-Utility"
+      },
+      {
+        "label": "Allen & Heath｜DX & GX System Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/48830893970193-DX-GX-System-Guide"
+      },
+      {
+        "label": "Allen & Heath｜RackUltra FX Card",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/rackultra-fx/card/"
+      },
+      {
+        "label": "Allen & Heath｜dLive Firmware Release Notes V2.12",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/42059219284753-dLive-Firmware-Release-Notes-Firmware-Version-2-12"
+      },
+      {
+        "label": "ヒビノインターサウンド｜dLive",
+        "url": "https://www.hibino-intersound.co.jp/allen-heath/84/"
+      }
+    ]
+  },
+  {
     "id": "audio-allen-heath-qu5",
     "name": "Qu-5",
     "category": "audio",
     "kind": "equipment",
     "definition": "Allen & Heathの小型デジタルミキサー。2025年に出た新しいQuシリーズ（Qu-3／5／6／7）の16フェーダー機で、本体にマイク入力16系統と96kHz処理、SDカードへのマルチトラック録音をまとめている。Danteを内蔵したQu-5Dもある。",
-    "hash": "2df138e7ce27a16f6c9add2cb2dc5cc39d37ca496d62f1c99a082d2630924791",
+    "hash": "d8b4e3dfe0877b884c34c18aa928319ac986d1e00708a9eb286c82aeb6984180",
     "fields": {
       "id": "b5eb8a1024c818060328622d58da10251c435429d582b7074ff04cff9dad8458",
       "name": "a2d2f682c6b484bdbb716d1f50bb283e760009dcb94304bc457b3f27f3e1206c",
@@ -525,7 +649,7 @@
       "us": "233238c4ed48ecaa07755e333bd8120765f50ed573857c07e7da350a15ee35f5",
       "uk": "20ecc847039363ed91a7dc3a10a7924266de7be4df960f7763b40a49fa7537f6",
       "note": "e98436dc92ec10395fd79e29112eb9671362155e7bff324254cba3cf0e42d755",
-      "related": "fca24fa6cd89dec4706a28d76964206b075227d6989a644d577e990dfa21854a",
+      "related": "1e5c15096386cd23df33c8dedb26d12dfcec49a3731bed20cbfb125a66956909",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "13c732503cb6c0db92884756cb21c03b260acb36110a1955119ed5eeef8d0568",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -567,7 +691,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Allen & Heathの48チャンネルのデジタルミキサー。SQシリーズでいちばん小さい卓で、19インチラックにも入る大きさに96kHz処理とステージボックスへの拡張をまとめている。",
-    "hash": "03006ce0df8ba5e7fb2cef89955aad008382b89f3abb22cb694e67ec4ffd0ce8",
+    "hash": "a56842dfa36ba18e2aafb62bd78b2676a0103b2a375e15c732a5ec182b236597",
     "fields": {
       "id": "e046ea9c1b7b99dbcdf1f6795034b70a67e3b96c8a89dd5290de98e320db504f",
       "name": "c92c7ca445dfa52c1f7c10bed0f13f5cc9ea7ce91af62cda85508297b7994d5b",
@@ -585,7 +709,7 @@
       "us": "299e815728243e0dc1388667c4a973c5fc1376e7ca3d05bc9ed7b0a8f5073c66",
       "uk": "8ed22d19d89586f7af3966af5babe847ab21b42a28132855df54264fae305c03",
       "note": "3179263d37f8cebef50f185fc8367e208a8a9b5033f548d2ef3c58fe952b44c9",
-      "related": "80aed15e177dda6f637a75753d26edc0f90dd5154d03c47ed121cc2e206557c6",
+      "related": "099d966f27027b1008fa23790b3b058cc5a77c2b2dce254b151e513f793cacbb",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "09eabc2b009afd1ad5684a3760e66fcd6811ec40145ec1005aae7040388e9e61",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -24186,7 +24310,7 @@
     "category": "network",
     "kind": "technology",
     "definition": "使っている系統が止まったとき、待っていた予備の系統へ機器が自動で切り替えて動き続けること。予備を持つこと（冗長）そのものではなく、予備へ移る動きを指す。",
-    "hash": "06af6f53ca6e6e78ae5e9ed4f91777d32b0241174155823c55229c98ca1335f6",
+    "hash": "21268207eb27ac1cb10ab457c3b7e7873516af4afad17300d125bd0041229845",
     "fields": {
       "id": "1c52355050ed47e017d6eb5a82cfe19501791c0dfcb27863a8be32a72c14bdd1",
       "name": "18e103460fd1e6fb7b7f885f5805d56b5520e28c34309327fefaab942b209813",
@@ -24201,7 +24325,7 @@
       "us": "cd0a90873386e1f8c1ae3f37bd111fb2b4f60ec1e80dfcc7cce31b385935bcfe",
       "uk": "cd0a90873386e1f8c1ae3f37bd111fb2b4f60ec1e80dfcc7cce31b385935bcfe",
       "note": "c21ddd2d57a6ab29a9decea11ce2abc34fb20c4631530cd21bdbecef0a425907",
-      "related": "902c26afba8b254917662d1cd1283cb392cbd4f5245d93e864a6f436237df4df",
+      "related": "5762b0a1a7a7a545f26a4c1b517ea4a1dccdf663d430027304504b80c134f8f0",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "eb41aeb1f16e0ef1b0f2bff80bb78c0d4fa8d53b638c28ee259974ba67fd21e7",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
