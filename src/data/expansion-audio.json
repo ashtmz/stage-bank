@@ -6424,6 +6424,211 @@
     "genre": "ミキサー・コンソール"
   },
   {
+    "id": "audio-axient-digital",
+    "name": "Axient Digital",
+    "reading": "あくしえんとでじたる",
+    "english": "Shure Axient Digital",
+    "aliases": [
+      "AXT Digital",
+      "アクシエントデジタル",
+      "Shure Axient Digital",
+      "AD4D",
+      "AD4DJ",
+      "AD1",
+      "AD2",
+      "AD3",
+      "ADX1",
+      "ADX1M",
+      "ADX2",
+      "ADX2FD",
+      "ADX3",
+      "ADX5D",
+      "AD600",
+      "AD610"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "Shureの最上位デジタルワイヤレスマイクのシリーズ。受信機は共通で、送信機は基本のADシリーズと、本番中に遠隔操作できるADXシリーズから選んで組み合わせる。国内では「AXT Digital」の名前で売られている。",
+    "detail": "ひとことで言うと「受信機は同じまま、マイク側を2つのグレードから選べるワイヤレス」。ADシリーズ（AD1・AD2・AD3）は音質と電波の強さはそのままに、設定を変えるときは手元に戻してもらう普通の使い方。ADXシリーズ（ADX1・ADX1M・ADX2・ADX2FD・ADX3）はShowLinkという2.4GHzの制御用の電波を別に持ち、演者が付けたままでも周波数、ゲイン、送信出力を客席側から変えられる。混信を見つけたときに予備の周波数へ逃がす仕組みも、このShowLinkがあって初めて自動で動く。ADとADXは同じ受信機で混ぜて使えるので、主役だけADX、ほかはADという組み方もできる。音声は約2msの遅れで届き、AES-256で暗号化できる。",
+    "usage": "劇場、コンサート、放送、式典などで、音切れや混信が許されないワイヤレスマイクに使う。",
+    "examples": [
+      "機種を選ぶとき：受信機は本数で決める（2chはAD4D、4chはAD4Q、もっと多いならANX4、カメラや録音バッグに載せるならADX5D）。送信機は、本番中に触れない役にはADX、回収して設定できる役にはADと考える。",
+      "衣裳やカツラに仕込むとき：ADX1Mを使う。アンテナが本体に内蔵された84gの小型で、角が丸く体に当たりにくい。電池は最大7時間なので、長い公演では休憩での交換を予定に入れる。",
+      "有線マイクを無線にしたいとき：プラグオンのAD3・ADX3をマイクのXLRに直接差す。48Vのファンタム電源を出せるので、ガンマイクなどのコンデンサーマイクにも使える。",
+      "初めてつなぐとき：受信機と送信機の帯域をそろえ、送信機を全部切ってから受信機でグループスキャンをかける。空いた周波数が決まったら、送信機の赤外線窓を受信機に向けてSYNCを押す。",
+      "本番中に設定を変えたいとき：ADXの送信機と、アクセスポイントのAD610をネットワークにつないでおく。受信機やWireless Workbenchから操作でき、AD610は1台で送信機24台まで受け持つ。",
+      "混信に備えるとき：ADXの送信機とAD610に、スペクトラムマネージャーのAD600を足す。受信機の設定を「自動」にすると、混信を見つけた時点で予備の周波数へ移る。「手動」なら警告を見て自分で切り替える。",
+      "絶対に切れてほしくない1本があるとき：ADX2FDを周波数ダイバーシティにすると、同じ声を2つの周波数で同時に送り、片方が潰れても音が続く。ボディーパックは2台をYケーブル（AXT652）でつないで同じことができる。",
+      "本数が多くて周波数が足りないとき：HDモードにする。6MHz幅で並べられる目安が17波から47波に増える。送信出力は2mWに固定されて届く距離が短くなるので、アンテナを舞台に近づける。",
+      "予備のマイクを用意するとき：受信機の1つのチャンネルに送信機を8台まで登録できる。予備も同じチャンネルに同期して登録しておくと、故障のときに持ち替えやすい。電波がぶつかるので、同時に電源を入れるのは1本だけにする。"
+    ],
+    "pitfalls": [
+      "国内で使える帯域は受信機と送信機で記号が違う。受信機-Aには送信機-G56（470〜636MHz）、受信機-Bには-K56（606〜714MHz）か-JB（806〜810MHz）、受信機-Z16には-Z16（1.2GHz帯）を合わせる。",
+      "免許がいらないのはB型の-JBだけ。ホワイトスペース帯、710〜714MHzの専用帯、1.2GHz帯は、無線局の免許とほかの利用者との運用調整が必要。",
+      "1.2GHz帯（Z16）を選べる送信機はAD1とAD2だけ。ADXにZ16はないので、1.2GHz帯ではShowLinkの遠隔操作も自動の混信回避も使えない。",
+      "B型は4MHz幅しかなく、同時に使える目安はスタンダード10波、HDモード30波。-JBの送信出力は10mWまで。",
+      "電池は共通ではない。ADシリーズとADX3はSB900Cか単3形、ADX1はSB910、ADX1MはSB910M、ADX2とADX2FDはSB920A。充電器もそれぞれに合うものが要る。",
+      "プラグオンはShowLinkの有無で電池の持ちが変わる。充電池でAD3は約10時間、ADX3は約7時間。",
+      "受信機と送信機のファームウェアは版をそろえる。受信機を更新したら、送信機も赤外線窓を合わせて更新する。",
+      "暗号化のオン・オフや鍵を変えたら、もう一度同期して送信機にも渡す。受信機だけ変えても送信機には伝わらない。",
+      "名前の似た別物が2つある。「Axient」（AXT400など）は販売を終えたアナログの旧シリーズ、「Axient Digital PSM」はイヤモニ用で音の向きが逆。",
+      "帯域の記号は国ごとに違う。G57やK53など海外向けの個体ではなく、国内の技術基準の認証を受けた国内向けの製品を使う。"
+    ],
+    "japan": "製品名は「AXT Digital」。現場では「アクシエント」「AXTデジタル」のほか、「AD4Q」「ADX2」と型番で呼ぶ。受信機の型番には国内向けのJが付く（AD4DJ、AD4QJなど）。",
+    "us": "Shure Axient Digital。AD Series と ADX Series の送信機がある。使える帯域は国内と違う。",
+    "uk": "Shure Axient Digital。使える帯域と免許の区分は国ごとに違う。",
+    "note": "電池の持ちは送信出力10mWのときのメーカーの値。帯域と仕様は2025年11月時点の国内カタログと、確認日の製品ページによる。ADX2FDの-JBはカタログの帯域表には載っているが、製品ページの選択肢にはないため、必要なら販売店に確かめる。4ch受信機の詳しい使い方はAD4QJ-Z16、複数の受信機をつなぐ機能はAxient Digital Channel Linkingの項目にまとめている。",
+    "related": [
+      "AD4QJ-Z16",
+      "ANX4",
+      "Axient Digital Channel Linking",
+      "Axient Digital PSM",
+      "AXT400J",
+      "UA845UWB",
+      "UR4D",
+      "ワイヤレスマイク",
+      "ボディーパック",
+      "周波数コーディネーション",
+      "ダイバーシティー",
+      "アンテナ分配",
+      "パドルアンテナ",
+      "ヘリカルアンテナ",
+      "Dante",
+      "AES3"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Shure｜AXT Digital（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital カタログ（2025年11月）",
+        "url": "https://content-files.shure.com/go/catalog/pdf/AXT%20Digital_Brochure_JP_Web.pdf"
+      },
+      {
+        "label": "Shure｜AD4D（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad4d"
+      },
+      {
+        "label": "Shure｜ADX5D（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx5d"
+      },
+      {
+        "label": "Shure｜AD1（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad1"
+      },
+      {
+        "label": "Shure｜ADX1M（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx1m"
+      },
+      {
+        "label": "Shure｜ADX2FD/SM58（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx2fd_sm58"
+      },
+      {
+        "label": "Shure｜AD3（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad3"
+      },
+      {
+        "label": "Shure｜ADX3（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx3"
+      },
+      {
+        "label": "Shure｜AD4D User Guide",
+        "url": "https://www.shure.com/en-US/docs/guide/AD4D"
+      },
+      {
+        "label": "Shure｜Axient Digital Specification Sheet",
+        "url": "https://content-files.shure.com/publications/specSheet/en/axient-digital-spec-sheet.pdf"
+      },
+      {
+        "label": "Shure｜AD4Q ファームウェア履歴・リリースノート",
+        "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive/ad4q-axient-digital-four-channel-receiver"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital 1.2GHz帯モデル発表（2019-11-13）",
+        "url": "https://www.shure.com/ja-JP/newsroom/shure-axt-digital-12ghz"
+      },
+      {
+        "label": "特定ラジオマイク運用調整機構｜900MHz帯を使用する新たな無線利用の提案（総務省掲載、A型・B型の区分）",
+        "url": "https://www.soumu.go.jp/main_content/001053379.pdf"
+      },
+      {
+        "label": "総務省｜周波数再編アクションプラン（令和8年度版）",
+        "url": "https://www.soumu.go.jp/main_content/001106133.pdf"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "Shure",
+    "version": "受信機ファームウェア 1.6.23（2026年12月16日公開、公式リリースノートで確認）",
+    "specs": [
+      {
+        "label": "受信機",
+        "value": "AD4D（2ch・1U）、AD4Q（4ch・1U）、ADX5D（2ch・携帯用）、ANX4（最大16ch・1U、ライセンス制）"
+      },
+      {
+        "label": "ADシリーズ送信機",
+        "value": "AD1（ボディーパック）、AD2（ハンドヘルド）、AD3（プラグオン）"
+      },
+      {
+        "label": "ADXシリーズ送信機",
+        "value": "ADX1（ボディーパック）、ADX1M（小型ボディーパック）、ADX2（ハンドヘルド）、ADX2FD（2波同時送信）、ADX3（プラグオン）"
+      },
+      {
+        "label": "国内の受信機の帯域",
+        "value": "-A：470〜636MHz、-B：606〜714MHz＋806〜810MHz、-Z16：1.24〜1.26GHz（AD4D・AD4Q）。ADX5DはA・B"
+      },
+      {
+        "label": "国内の送信機の帯域",
+        "value": "-G56：470〜636MHz、-K56：606〜714MHz、-JB：806〜810MHz、-Z16：1.24〜1.26GHz（AD1・AD2のみ）"
+      },
+      {
+        "label": "送信出力",
+        "value": "2／10／35mW（AD1・AD2・AD3・ADX3。AD1・AD2の-Z16は30mWまで）、ADX1・ADX2は40mW、ADX1Mは20mW、ADX2FDは1波50mW・2波は各20mWまで"
+      },
+      {
+        "label": "同時に使える波数の目安",
+        "value": "スタンダード／HDモード：ホワイトスペース帯6MHzあたり17／47、1.2GHz帯47／148、B型10／30"
+      },
+      {
+        "label": "遅延",
+        "value": "スタンダード2ms／HDモード2.9ms（送信機入力〜受信機アナログ出力）"
+      },
+      {
+        "label": "電池の持ち（10mW）",
+        "value": "AD1・AD2：充電池11時間／単3形8時間、ADX1：10時間、ADX1M：7時間、ADX2：9時間、ADX2FD：9時間（2波で6.5時間）"
+      },
+      {
+        "label": "大きさ・重さ（充電池込み）",
+        "value": "AD1 86×66×23mm・186g、ADX1 91×68×19mm・170g、ADX1M 60×68×21mm・84g、AD2 385g、ADX2・ADX2FD 391g（SM58ヘッド）"
+      },
+      {
+        "label": "音声",
+        "value": "20Hz〜20kHz（マイクによる）、ダイナミックレンジ アナログ120dB／Dante 130dB"
+      },
+      {
+        "label": "AD4D・AD4Qの出力",
+        "value": "アナログ（XLR・TRS）、AES3、Dante／AES67（冗長化対応）"
+      },
+      {
+        "label": "周辺機器",
+        "value": "AD610（ShowLinkアクセスポイント、送信機24台まで）、AD600（スペクトラムマネージャー、174MHz〜2GHz）、Wireless Workbench"
+      },
+      {
+        "label": "暗号化",
+        "value": "AES-256"
+      }
+    ],
+    "genre": "ワイヤレス・IEM"
+  },
+  {
     "id": "audio-adpsm-equipment",
     "name": "Axient Digital PSM",
     "reading": "あくしえんとでじたるぴーえすえむ",
@@ -6461,6 +6666,7 @@
     "uk": "Shure Axient Digital PSM。",
     "note": "国内での使用可否、国内向けの帯域・型番は確認日の公式資料では確認できなかった。ADXRの電池の持ち時間や重量も公式ページに記載がない。",
     "related": [
+      "Axient Digital",
       "WMAS",
       "アンテナコンバイナー",
       "インイヤーモニター",
@@ -6565,6 +6771,7 @@
     "uk": "Shure ANX4。",
     "note": "重さはShureのブログ記事（2025-09-25）の値。消費電力、国内向けの型番・帯域は確認できなかった。",
     "related": [
+      "Axient Digital",
       "ワイヤレスマイク",
       "AES67",
       "Dante",
@@ -6666,6 +6873,7 @@
     "uk": "Shure AD4Q。帯域の記号と使える周波数は地域ごとに違い、Z16と国内の免許区分はそのまま当てはまらない。",
     "note": "仕様は2025年11月時点の国内カタログと取扱説明書による。免許や運用調整の手続きは、特定ラジオマイク運用調整機構や総務省の最新情報で確かめる。",
     "related": [
+      "Axient Digital",
       "ANX4",
       "Axient Digital PSM",
       "Axient Digital Channel Linking",
@@ -6794,6 +7002,7 @@
     "uk": "Shure AXT400。帯域と使える周波数は地域ごとに違い、国内の免許区分はそのまま当てはまらない。",
     "note": "国内の帯域と仕様はヒビノインターサウンドの製品ページ、機能はShureの取扱説明書と仕様書による。販売終了品のため、現在の修理受付や部品の状況は確かめていない。",
     "related": [
+      "Axient Digital",
       "AD4QJ-Z16",
       "ANX4",
       "Axient Digital PSM",
@@ -7022,6 +7231,7 @@
     "uk": "Shure UR4D／UR4D+。帯域の記号と使える周波数は地域ごとに違い、国内の-ABJとは別の製品。",
     "note": "Shure日本のサイトではUHF-RとUR4D+が生産終了と表示されている（終了時期は確認できなかった）。仕様は国内発表資料、取扱説明書、仕様書による。旧スプリアス規格の扱いは総務省の最新情報で確かめる。",
     "related": [
+      "Axient Digital",
       "AD4QJ-Z16",
       "ANX4",
       "ワイヤレスマイク",
@@ -7157,6 +7367,7 @@
     "uk": "Shure UA845UWB。使える帯域と免許の区分は地域ごとに違い、国内の帯域名はそのまま当てはまらない。",
     "note": "仕様は国内製品ページと英語版ユーザーガイド（Version 2、2019年）による。受信機用DC出力の電圧は、国内ページでは「最大1.5V」、ユーザーガイドでは15Vと書かれていて食い違う（15Vが正しいと思われる）。Axient Digital受信機は海外ページでは対応機種に挙がるが、国内ページの対応表にはない。",
     "related": [
+      "Axient Digital",
       "UR4D",
       "AD4QJ-Z16",
       "ANX4",
@@ -8935,6 +9146,7 @@
     "uk": "Channel Linking。技術・製品名の意味で使用。",
     "note": "",
     "related": [
+      "Axient Digital",
       "ANX4",
       "ダイバーシティー"
     ],
