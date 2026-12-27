@@ -576,8 +576,7 @@
     "note": "",
     "related": [
       "SN比",
-      "ノイズフロア",
-      "サイトミックス"
+      "ノイズフロア"
     ],
     "regions": [
       "JP",
@@ -4095,95 +4094,6 @@
     "verifiedAt": "2026-11-03"
   },
   {
-    "id": "audio-site-mix",
-    "name": "サイトミックス",
-    "reading": "さいとみっくす",
-    "english": "On-site mix",
-    "aliases": [
-      "現地ミックス",
-      "オンサイトミックス",
-      "On-site mixing",
-      "Site mix"
-    ],
-    "category": "audio",
-    "subcategory": "録音・編集",
-    "definition": "常設のショーや展示、アトラクションなどで使う音源を、実際に流す場所で、そこのスピーカーから聴きながらミックスして仕上げること。スタジオで作った仮のミックスを現地で完成させる工程。",
-    "usage": "スタジオで下ごしらえしたセッションを会場へ持ち込み、本番のスピーカーで鳴らして、音量・音質・音の位置を場所に合わせて決める。",
-    "japan": "音響会社がショーの担当者を紹介するクレジットに「サイトミックス」の表記がある。どこでも通じるほど広まった言い方ではなく、「現地ミックス」「現地調整」と書く資料もある。",
-    "us": "テーマパークや展示の音響では on-site mix、on-site mixing と呼ぶ。",
-    "uk": "英国の業界誌の記事でも on-site mix の表記を使っている。",
-    "note": "「サイトミックス」を定義した公式の資料は見つかっていない。ここでの説明は、クレジットでの使われ方と、同じ工程を指す「現地ミックス」「on-site mix」の資料をもとにまとめた。ライブのPAで本番中に行う客席用ミックス（FOH）とは別のもの。",
-    "related": [
-      "ステム",
-      "オブジェクトベース音響",
-      "チャンネルベース音響",
-      "プロジェクションマッピング",
-      "暗騒音",
-      "残響時間",
-      "DAW",
-      "MADI",
-      "FOH",
-      "バーチャルサウンドチェック"
-    ],
-    "regions": [
-      "JP",
-      "US",
-      "UK"
-    ],
-    "sources": [
-      {
-        "label": "日本オーディオ協会｜大阪・関西万博パビリオンの音響を考える（現地ミックスの例）",
-        "url": "https://www.jas-audio.or.jp/journal_contents/journal202602_post21296"
-      },
-      {
-        "label": "NAIDLE｜サービス（現地調整）",
-        "url": "https://www.naidle.co.jp/service/"
-      },
-      {
-        "label": "ヒビノ｜XD HALL イマーシブシアターの音",
-        "url": "https://www.hibino.co.jp/connect/thoughts/2026_XD-hall_immersive-sound.html"
-      },
-      {
-        "label": "Falcon's Creative Group｜Sound Production（On-Site Sound Mixing）",
-        "url": "https://falconscreativegroup.com/services/sound-production/"
-      },
-      {
-        "label": "Images in Sound｜Sound Design for Special Venue",
-        "url": "https://www.imagesinsound.com/sound-design-for-special-venue/"
-      },
-      {
-        "label": "Attractions Management｜Ask an expert: Sound to Create Immersive Experiences",
-        "url": "https://attractionsmanagement.com/index.cfm?codeID=31346&pagetype=features"
-      },
-      {
-        "label": "A Sound Effect｜How Disney's World-Class Theme Park Sound is Designed",
-        "url": "https://www.asoundeffect.com/disney-theme-park-sound/"
-      },
-      {
-        "label": "Mix｜The Main Attraction",
-        "url": "https://www.mixonline.com/recording/main-attraction-375188"
-      }
-    ],
-    "kind": "term",
-    "detail": "ひとことで言うと「本番の場所を、そのままミックスルームにする」作業。スタジオで良く聴こえた音も、会場ではスピーカーの数や向き、響き、まわりの騒音が違うため、同じようには聴こえない。そこでスタジオでは素材の整理と大まかなバランスまでを作っておき、最後の仕上げを現地で行う。スピーカーの配置が会場ごとに違う多チャンネルの展示や、噴水・映像・照明と音を合わせるショー、乗り物が動くアトラクションで特に大事になる。スピーカーや部屋の特性を整える音響調整が先にあり、その上で作品としてのバランスを決めるのがサイトミックス、と分けて考えると分かりやすい。",
-    "examples": [
-      "持ち込みの準備：完成した2ミックスだけでなく、音楽・効果音・声を分けたステムやセッションのまま持っていく。現地で個別に音量や位置を動かせる。",
-      "現地の機材につなぐとき：再生機からスピーカーまでの経路と、受け渡しの形式（MADI、AESなど）を先に聞いておく。会場ごとに違い、合う機材を用意しないと作業が始められない。",
-      "聴く場所：操作席だけで決めず、お客さんが立つ場所や歩く道筋、乗り物の上など、実際に聴く位置を回って確かめる。",
-      "ショーと合わせるとき：映像・照明・噴水などのプログラム作業と時間を分け合い、最後は全部を動かして音のきっかけと大きさを見る。",
-      "例：大阪・関西万博のパビリオンでは、多数のスピーカーで囲む作品のミックスを現地で行い、想定の倍以上の時間がかかったと報告されている。"
-    ],
-    "pitfalls": [
-      "システムの音響調整（スピーカーの音量・時間・音質をそろえる作業）とは目的が違う。調整が終わらないうちにミックスを始めると、あとでやり直しになりやすい。",
-      "会場が静かで、ほかの作業が止まっている時間でないと細かい判断ができない。工程表に、音だけの時間を別に取ってもらう。",
-      "逆に、営業中の人の声や空調、水の音は作業中の静かな会場にはない。本番に近い状態でも聴き直す。",
-      "その場所のスピーカーに合わせた音なので、別の会場や配信にそのまま使うとバランスが合わない。元のセッションとステムを残しておく。",
-      "長時間の作業では耳が疲れて判断がずれる。全体の音量を下げる時間や休みを入れる。",
-      "同じ「SiteMix（サイトミックス）」という名前のホームページ作成サービスもあり、検索するとそちらが多く出る。音響用語とは関係ない。"
-    ],
-    "verifiedAt": "2026-12-28"
-  },
-  {
     "id": "audio-stems",
     "name": "ステム",
     "reading": "すてむ",
@@ -4202,8 +4112,7 @@
     "note": "",
     "related": [
       "マルチトラック録音",
-      "バウンス",
-      "サイトミックス"
+      "バウンス"
     ],
     "regions": [
       "JP",
@@ -5692,8 +5601,7 @@
     "note": "",
     "related": [
       "チャンネルベース音響",
-      "En-Scene",
-      "サイトミックス"
+      "En-Scene"
     ],
     "regions": [
       "JP",
