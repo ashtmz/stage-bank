@@ -1,5 +1,289 @@
 [
   {
+    "id": "2026-12-27-17",
+    "date": "2026-12-27",
+    "title": "Axient Digital（Shure）を機材に追加",
+    "summary": "Shureのデジタルワイヤレス、Axient Digital（国内名AXT Digital）のシリーズ全体を機材のワイヤレス・IEMに追加。ADとADXの選び方、国内の帯域の合わせ方、混信への備え、注意点を整理。AD4QJ-Z16・ANX4など7項目の関連にAxient Digitalを追加。",
+    "type": "update",
+    "total": 1251,
+    "contentHash": "cf238b64d518019fab6d946a5aae418ea3d25f695e7438fc6c7b1309d25e7866",
+    "added": [
+      {
+        "id": "audio-axient-digital",
+        "name": "Axient Digital",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Shureの最上位デジタルワイヤレスマイクのシリーズ。受信機は共通で、送信機は基本のADシリーズと、本番中に遠隔操作できるADXシリーズから選んで組み合わせる。国内では「AXT Digital」の名前で売られている。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-ad4qj-z16",
+        "name": "AD4QJ-Z16",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "ShureのAxient Digital（AXT Digital）の4チャンネル受信機の国内モデルで、1.2GHz帯（Z16）を受ける版。ワイヤレスマイク4本分の電波を1Uの本体1台で受けて、卓へ音声を送る。",
+        "previousName": "AD4QJ-Z16",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-adpsm-equipment",
+        "name": "Axient Digital PSM",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Shureのデジタル・インイヤーモニター（イヤモニ）システム。ラックの送信機から、演者が身に付ける受信機へモニターの音を無線で送る。",
+        "previousName": "Axient Digital PSM",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-anx4-receiver",
+        "name": "ANX4",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Shureのワイヤレスマイク用受信機。1Uの本体1台で、Axient Digitalなら最大16ch、ULX-Dなら最大24chを受けられる。",
+        "previousName": "ANX4",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-axient-channel-link",
+        "name": "Axient Digital Channel Linking",
+        "category": "audio",
+        "kind": "feature",
+        "summary": "Axient Digital 1.6で紹介された、複数受信機のチャンネル間で主要設定を同期する機能。対応受信機や運用モードの条件がある。",
+        "previousName": "Axient Digital Channel Linking",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-axt400j",
+        "name": "AXT400J",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "ShureのAxient（アナログ方式のワイヤレス）用の2チャンネル受信機の国内モデル。ワイヤレスマイク2本分の電波を1Uの本体1台で受けて、卓へ音声を送る。現在は販売を終えている。",
+        "previousName": "AXT400J",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-shure-ua845uwb",
+        "name": "UA845UWB",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Shureのワイヤレス受信機用アンテナ分配器（1U）。アンテナ1組（A・B）の電波を受信機4台＋カスケード1系統へ分け、受信機の電源もまとめて配れる。国内の現行品はUA845UWB-J。",
+        "previousName": "UA845UWB",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-ur4d",
+        "name": "UR4D",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "ShureのアナログワイヤレスUHF-Rシリーズの2チャンネル受信機。ワイヤレスマイク2本分の電波を1Uの本体1台で受け、卓へ音声を送る。生産終了品。",
+        "previousName": "UR4D",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Shure｜AXT Digital（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital カタログ（2025年11月）",
+        "url": "https://content-files.shure.com/go/catalog/pdf/AXT%20Digital_Brochure_JP_Web.pdf"
+      },
+      {
+        "label": "Shure｜AD4D（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad4d"
+      },
+      {
+        "label": "Shure｜ADX5D（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx5d"
+      },
+      {
+        "label": "Shure｜AD1（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad1"
+      },
+      {
+        "label": "Shure｜ADX1M（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx1m"
+      },
+      {
+        "label": "Shure｜ADX2FD/SM58（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx2fd_sm58"
+      },
+      {
+        "label": "Shure｜AD3（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad3"
+      },
+      {
+        "label": "Shure｜ADX3（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx3"
+      },
+      {
+        "label": "Shure｜AD4D User Guide",
+        "url": "https://www.shure.com/en-US/docs/guide/AD4D"
+      },
+      {
+        "label": "Shure｜Axient Digital Specification Sheet",
+        "url": "https://content-files.shure.com/publications/specSheet/en/axient-digital-spec-sheet.pdf"
+      },
+      {
+        "label": "Shure｜AD4Q ファームウェア履歴・リリースノート",
+        "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive/ad4q-axient-digital-four-channel-receiver"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital 1.2GHz帯モデル発表（2019-11-13）",
+        "url": "https://www.shure.com/ja-JP/newsroom/shure-axt-digital-12ghz"
+      },
+      {
+        "label": "特定ラジオマイク運用調整機構｜900MHz帯を使用する新たな無線利用の提案（総務省掲載）",
+        "url": "https://www.soumu.go.jp/main_content/001053379.pdf"
+      },
+      {
+        "label": "総務省｜周波数再編アクションプラン（令和8年度版）",
+        "url": "https://www.soumu.go.jp/main_content/001106133.pdf"
+      },
+      {
+        "label": "Shure｜Axient Digital PSM",
+        "url": "https://www.shure.com/en-US/products/in-ear-monitoring/adpsm"
+      },
+      {
+        "label": "Shure｜ADTQ",
+        "url": "https://shure.com/en-US/products/in-ear-monitoring/adpsm/adtq"
+      },
+      {
+        "label": "Shure Japan｜ADXR",
+        "url": "https://www.shure.com/ja-JP/products/in-ear-monitoring/adpsm/adxr"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital PSM 発表（2024-10-23）",
+        "url": "https://www.shure.com/ja-JP/newsroom/shure-digital-wireless-in-ear-monitoring-system-has-arrived-introducing-axt-digital-psm"
+      },
+      {
+        "label": "Shure｜WMAS",
+        "url": "https://www.shure.com/en-US/wmas"
+      },
+      {
+        "label": "Shure｜ANX4",
+        "url": "https://www.shure.com/en-US/products/wireless-systems/anx/anx4?variant=ANX4LC"
+      },
+      {
+        "label": "Shure｜ANX4: More of What You Want, Less of What You Don’t",
+        "url": "https://www.shure.com/en-US/insights/anx4-more-of-what-you-want-less-of-what-you-dont"
+      },
+      {
+        "label": "Shure｜Axient Digital 1.6 Firmware Update",
+        "url": "https://www.shure.com/en-US/insights/axient-digital-the-industry-standard-that-keeps-evolving"
+      },
+      {
+        "label": "Shure｜AD4Q 4チャンネルデジタルワイヤレス受信機（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad4q"
+      },
+      {
+        "label": "ヒビノインターサウンド｜AXT Digital カタログ",
+        "url": "https://www.hibino-intersound.co.jp/download/file/22647.pdf"
+      },
+      {
+        "label": "Shure｜AD4Q Bedienungsanleitung",
+        "url": "https://www.shure.de/productdocumentsfiles/default/products/wireless-receivers/ad4q/ad4quserguidede-52f6cbb6f7bb733727add810ca8f99ae.pdf"
+      },
+      {
+        "label": "特定ラジオマイク運用調整機構｜特定ラジオマイクの運用とこれからの課題",
+        "url": "https://www.zenkoubun.jp/training/pdf/h31_report/technic0207_1300radiomike.pdf"
+      },
+      {
+        "label": "ヒビノインターサウンド｜AXT400J",
+        "url": "https://www.hibino-intersound.co.jp/shure_wlmic/3065.html"
+      },
+      {
+        "label": "Shure｜AXT400（製品ページ、Discontinued表示）",
+        "url": "https://www.shure.com/en-EU/products/wireless-systems/axient_wireless_management_network/axt400"
+      },
+      {
+        "label": "Shure｜AXT400 ユーザーガイド（manualslib掲載）",
+        "url": "https://www.manualslib.com/manual/1767623/Shure-Axt400.html"
+      },
+      {
+        "label": "Shure｜AXT400 仕様書（manualmachine掲載）",
+        "url": "https://manualmachine.com/shure/axt400/6494850-specification-sheet"
+      },
+      {
+        "label": "Shure｜AXT400 Receiver リリースノート",
+        "url": "https://www.shure.com/en-US/support/downloads/release-notes/axt400-receiver"
+      },
+      {
+        "label": "Shure｜UR4D+ デュアルチャンネルダイバーシティ受信機（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/uhf-r_wireless/ur4dp"
+      },
+      {
+        "label": "Shure｜UHF-R（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/uhf-r_wireless"
+      },
+      {
+        "label": "ヒビノ｜SHURE“UHF-R Wireless”ワイヤレスシステムを発表",
+        "url": "https://marketing.hibino.co.jp/news/863/"
+      },
+      {
+        "label": "Shure｜UHF-R ユーザーガイド（日本語）",
+        "url": "https://pubs.shure.com/view/guide/UHF-R/ja-JP.pdf"
+      },
+      {
+        "label": "Shure｜UHF-R Specification Sheet",
+        "url": "https://content-files.shure.com/Pubs/UHF/UHF-R_Spec_Sheet.pdf"
+      },
+      {
+        "label": "Shure｜UHF-R Plus Wireless Systems User Guide（レンタル会社掲載の写し）",
+        "url": "https://cdn.storm.rent/content/2020/06/Shure_UR4D_Manual.pdf"
+      },
+      {
+        "label": "Shure Japan｜B帯ワイヤレス機器（旧スプリアス規格）のお知らせ",
+        "url": "https://www.shure.com/ja-JP/support/wireless_announcement"
+      },
+      {
+        "label": "Shure Japan｜周波数移行について",
+        "url": "https://www.shure.com/ja-JP/support/frequencies"
+      },
+      {
+        "label": "総務省 北海道総合通信局｜旧スプリアス規格の無線設備への対応について",
+        "url": "https://www.soumu.go.jp/soutsu/hokkaido/denpasp.html"
+      },
+      {
+        "label": "Shure｜UA845UWB 広帯域アンテナ分配システム（日本）",
+        "url": "https://www.shure.com/ja-JP/products/accessories/ua845uwb"
+      },
+      {
+        "label": "Shure｜UA845UWB Antenna Distribution System（米国）",
+        "url": "https://www.shure.com/en-US/products/accessories/ua845uwb"
+      },
+      {
+        "label": "Shure｜UA845UWB User Guide（Version 2、2019年）",
+        "url": "https://media.musson.com/mti/docs/u/a/ua845uwb_guide_en-us.pdf"
+      },
+      {
+        "label": "Shure｜UA845 UHF Antenna Distribution System User Guide（旧モデル、2004年）",
+        "url": "https://www.fullcompass.com/common/files/2462-UA845UsersGuide.pdf"
+      },
+      {
+        "label": "Shure｜UA845SWB（旧モデル、生産終了）",
+        "url": "https://www.shure.com/en-IN/products/accessories/ua845swb"
+      }
+    ]
+  },
+  {
     "id": "2026-12-27-16",
     "date": "2026-12-27",
     "title": "dLive（Allen & Heath）を機材に追加",

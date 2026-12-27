@@ -117,7 +117,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "ShureのAxient Digital（AXT Digital）の4チャンネル受信機の国内モデルで、1.2GHz帯（Z16）を受ける版。ワイヤレスマイク4本分の電波を1Uの本体1台で受けて、卓へ音声を送る。",
-    "hash": "682b72434ce809e44dea3061dbb710f949fbadd3165c1e8d47479dd7a70616f4",
+    "hash": "b0d83f829f4ac094b66d75fd35c62e09b4c08ecb555c6cccfdb6b4c950d3ce30",
     "fields": {
       "id": "b2f5394ee9377ba369420270d060479f49768f27424b655649ed6c8fbf534d27",
       "name": "f44925b954092a9a67367d5c61b0a26f5a1594aea00230f97c7a78774cac1736",
@@ -135,7 +135,7 @@
       "us": "95d578ec4a39d2af2d9a89c576030db471f35bbd2674f63868aee093176279e8",
       "uk": "6d6cdc650838cfcc96b87c58ffd153b962a505af064bd802b57522c9be80d09b",
       "note": "b35679fe5f581acd463fcf6b123e4537730b85fdb718a4f0373e08ab24f4a986",
-      "related": "535e0f68d1f92e930edca84e87a117cd9dc88fc9bb877df83dbdcaccf3567f56",
+      "related": "02fb87c3c0787e0539d19fcb487e7a96bb39c90b0088b5e17f9f6f59b0012314",
       "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
       "sources": "20c0ec70cb4848ef94ea47d4b83ed5e00c2e473eee90aca96816a68a84f66957",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -216,7 +216,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Shureのデジタル・インイヤーモニター（イヤモニ）システム。ラックの送信機から、演者が身に付ける受信機へモニターの音を無線で送る。",
-    "hash": "e4cb8e6e7e2fd9b3a90903d57602df04a28c434f8c90512c86e91b3228fdebdb",
+    "hash": "cd74444cbf10ffeffbed3dd72ad17ea111891c28cba32bc85bd751d2a592af79",
     "fields": {
       "id": "dd076bbece3cd598e0e05d94446b451037bb8d1eb995cb138f139d3bdcf3d6df",
       "name": "3316f689b40f47cc3636da8818338051ceabdd18dfda8cbc0b5a17f46239727b",
@@ -234,7 +234,7 @@
       "us": "972ac27171a4312f76d4178742308c11d5fcd9966d55a8f372d8b98b7c342ad6",
       "uk": "972ac27171a4312f76d4178742308c11d5fcd9966d55a8f372d8b98b7c342ad6",
       "note": "43cbe43c8e748c305e70ebf811942e7b2f7368b55debbecfb8a0e96fcc47b564",
-      "related": "4e6e3087f1da9a03a51f9c04aa9cde0d6b0e3e649955063aa06889da86fb275c",
+      "related": "ee0c114f52218c067709b53aac0fc33b5a8ae887019ea52b20b95d41fc9068c8",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "adfad50b3680688666535eb87d1bd6df7d258997206a617cbc4c563d2087cc2f",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -999,7 +999,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Shureのワイヤレスマイク用受信機。1Uの本体1台で、Axient Digitalなら最大16ch、ULX-Dなら最大24chを受けられる。",
-    "hash": "9f058ea9121624ac582cf95ac08fb90d43c0508beadb94e68924bb5d5d725ed0",
+    "hash": "fcbdcdc383e0549ba0d513bd5179da1e47f5bd8c74390e3a3db2b6d6dacf5689",
     "fields": {
       "id": "0c159f960d237e35559496b14f6f9df4487582413d461e2ce280c63b1edcb005",
       "name": "7228a0c920f2455ee3633d64ced8f1508ca514cce0cc3e02e92b6f076b25a700",
@@ -1017,7 +1017,7 @@
       "us": "6969dd2b17ee8f1d12162c4905d95217766dec99c242a860895c449c3536b8b7",
       "uk": "6969dd2b17ee8f1d12162c4905d95217766dec99c242a860895c449c3536b8b7",
       "note": "9866a7363c91a9769a7284069dc2437b320bebf32e76c60b4c57451d0362b66a",
-      "related": "5ae0d980b7e29010d2dc0fee7c15c2d90f7983608d16eaca98943b121f6ace33",
+      "related": "5a79e120eeed5f1ebd90afd854b57284148983948d39439c81501573e7b14837",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "d81618d14ec01211174a17efa1b0cf64bc9a6a79535015803a57b0b58a0bcd80",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -1283,7 +1283,7 @@
     "category": "audio",
     "kind": "feature",
     "definition": "Axient Digital 1.6で紹介された、複数受信機のチャンネル間で主要設定を同期する機能。対応受信機や運用モードの条件がある。",
-    "hash": "09671dd9acf6c12552342273efb940e7bcabb63f17fe47c429a9b7c6572e1d4a",
+    "hash": "f5b504539418d39158ac6eee69a1310a5216496bc5efe0c48f0dd61e3758d4dd",
     "fields": {
       "id": "5b51474f5aa5987102873fa3875aca5983a490ee43caddf29b9491a9654ad753",
       "name": "ef8c93f521e0e5cf9b033e70b8f79f4b6ea785cd69bb697c43afea2ed576f032",
@@ -1298,7 +1298,7 @@
       "us": "b78a0e8199bf7c31afcc03505136b61ecbfdd97d5924fd5f8eaf6839dcfed6d6",
       "uk": "b78a0e8199bf7c31afcc03505136b61ecbfdd97d5924fd5f8eaf6839dcfed6d6",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "b2678d08e05553e51d350b274dee854b650ccd2506424ccb0d4173a1ce0bdd1c",
+      "related": "660d9e53a120aa70ffa88711d582d9c4baed0b3b2313e53936d045970d53551b",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "c2500bd9e5caad4491ed8fae371b3c319fa85b9d15ae990ac90641a5743ec5e7",
       "kind": "1ff4393bcd872405377779cd81a787a54906f836cdd1d316ed2c5710d98d925b",
@@ -1321,12 +1321,108 @@
     ]
   },
   {
+    "id": "audio-axient-digital",
+    "name": "Axient Digital",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "Shureの最上位デジタルワイヤレスマイクのシリーズ。受信機は共通で、送信機は基本のADシリーズと、本番中に遠隔操作できるADXシリーズから選んで組み合わせる。国内では「AXT Digital」の名前で売られている。",
+    "hash": "c7eabe912a20ac56d7c0455a93f05899c08dde683011480bb7474e4bb02488df",
+    "fields": {
+      "id": "12ee717a49d5f5d88413c6bf23c92dfad4e82619c5a3451deb4f08e5d2eec03e",
+      "name": "2559a5c794de6a9bfabef9fdcff9a046b99b4a5d971c31f443d208d2005649a8",
+      "reading": "ed34dc724fbab60f130d5add146824164eb411f0451e889481acfa981c5011db",
+      "english": "b67a30c7921cca5c320a3ef83a89837e979c04e1ce53a4641ca4274237403c7b",
+      "aliases": "0ecc8d3b6e9e4ea3d9be30c3e6dd8927148babb7dd000a2fa2ebba5e2b1c20c8",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "b7605d4a7b20414b04ac6feef8e9f543133219e0bbd55c9ead234e176e353a74",
+      "detail": "46d08e0aed06c456dccbfcdd265063ee2f1645d18a5ce09283385a695e66cdf8",
+      "usage": "853df120e39dd7e388bd13a2dd49fde4e37e5e59c0d0021eb69b82cffcd20b31",
+      "examples": "9e17483ad5a81b1aff1efc26dc839072a53ed7565ce9fdd2187be8126f180277",
+      "pitfalls": "edc5d09c2b573e62c13efbceebc3c33ae59b3ac78df82ba4e9e84b7908648585",
+      "japan": "b67d35dbae8caaeedc391b48048defdf040c8d6e1675683e694de055353f9f7a",
+      "us": "680fcc8acb0744ae5147cc27fe638684e8120c6c88377e0acbab7d1d9026bede",
+      "uk": "2a8f063ecade3fec694c9e2be81ab712a20c75708f094424af31fe109ef9d0d5",
+      "note": "811877c6418dabbb8d5778256dc2817c66855b51dc53e706952b31a794d7695e",
+      "related": "e0f9ab46705e65d3f9688fd45efa876a2836712c78c09ff3ea3512b3387cab1a",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "12a8039d3a88f414e02762d01a38503b04d426e9163cf5e28caf66bd90580d09",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "758b5e6c8377990014b26e6e6ce5e243bbbe880cb63c9153537cccd6371f6a3a",
+      "version": "a52f345ff97b238372af45f9fed87db75ab59162013c0227603e24bee13585b7",
+      "specs": "b71e54b297bc81807ff7e99e80c9f95f70bffd9f1d9048096ec7d9ced4fc05e1",
+      "genre": "5046701fc3f30e88ee8415bb06bbe2942c0fbd933805821547bfd1b34830fe6d"
+    },
+    "sources": [
+      {
+        "label": "Shure｜AXT Digital（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital カタログ（2025年11月）",
+        "url": "https://content-files.shure.com/go/catalog/pdf/AXT%20Digital_Brochure_JP_Web.pdf"
+      },
+      {
+        "label": "Shure｜AD4D（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad4d"
+      },
+      {
+        "label": "Shure｜ADX5D（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx5d"
+      },
+      {
+        "label": "Shure｜AD1（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad1"
+      },
+      {
+        "label": "Shure｜ADX1M（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx1m"
+      },
+      {
+        "label": "Shure｜ADX2FD/SM58（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx2fd_sm58"
+      },
+      {
+        "label": "Shure｜AD3（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/ad3"
+      },
+      {
+        "label": "Shure｜ADX3（日本）",
+        "url": "https://www.shure.com/ja-JP/products/wireless-systems/axt_digital/adx3"
+      },
+      {
+        "label": "Shure｜AD4D User Guide",
+        "url": "https://www.shure.com/en-US/docs/guide/AD4D"
+      },
+      {
+        "label": "Shure｜Axient Digital Specification Sheet",
+        "url": "https://content-files.shure.com/publications/specSheet/en/axient-digital-spec-sheet.pdf"
+      },
+      {
+        "label": "Shure｜AD4Q ファームウェア履歴・リリースノート",
+        "url": "https://www.shure.com/en-US/support/downloads/software-firmware-archive/ad4q-axient-digital-four-channel-receiver"
+      },
+      {
+        "label": "Shure Japan｜AXT Digital 1.2GHz帯モデル発表（2019-11-13）",
+        "url": "https://www.shure.com/ja-JP/newsroom/shure-axt-digital-12ghz"
+      },
+      {
+        "label": "特定ラジオマイク運用調整機構｜900MHz帯を使用する新たな無線利用の提案（総務省掲載、A型・B型の区分）",
+        "url": "https://www.soumu.go.jp/main_content/001053379.pdf"
+      },
+      {
+        "label": "総務省｜周波数再編アクションプラン（令和8年度版）",
+        "url": "https://www.soumu.go.jp/main_content/001106133.pdf"
+      }
+    ]
+  },
+  {
     "id": "audio-axt400j",
     "name": "AXT400J",
     "category": "audio",
     "kind": "equipment",
     "definition": "ShureのAxient（アナログ方式のワイヤレス）用の2チャンネル受信機の国内モデル。ワイヤレスマイク2本分の電波を1Uの本体1台で受けて、卓へ音声を送る。現在は販売を終えている。",
-    "hash": "7cd3e6134ba7afb8860cb10320d409ecd62610f3acca3d1d2d52e7ae37b913ed",
+    "hash": "415044b9cae5191eb3660119457d7aca308b49187c290ac8e070dc3452fa837a",
     "fields": {
       "id": "832ddfc2a3aca19758d34c973bc5a9305ed249e4e5e122f0a036d125f0e86e9b",
       "name": "0d56de59d6d1bb4d15463d619675c54bba02dad012080d1f06a5dc94c714b3ce",
@@ -1344,7 +1440,7 @@
       "us": "8c58f210abf2bfdedbdef9eae0b2b902dffb0e59af16cfaf87793ea270aab213",
       "uk": "28fa8df9d8e1f0017c81e3133e50c89458e207973feebed65163900d051c12d7",
       "note": "658770dd37050d4089760e5b2248e6ba86e375339245abf89a0dc437d4863fc8",
-      "related": "f65c18408a9295f744efd8f8b96d107ca9a0f01511e800ff9890a898dda32390",
+      "related": "922ba95cdd7e6698bbc715d32d6173ea7392c766a5053a6a8885ae34e4cc4620",
       "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
       "sources": "c7e927b2fa9c3e99d78f9e01b724b8c9224108c4acda42fcb437ec659f7d2935",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -10228,7 +10324,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Shureのワイヤレス受信機用アンテナ分配器（1U）。アンテナ1組（A・B）の電波を受信機4台＋カスケード1系統へ分け、受信機の電源もまとめて配れる。国内の現行品はUA845UWB-J。",
-    "hash": "19bb4e9372aca8d9c44b7c34c384115395cba996e494283fbf6b7fd567fbb1fc",
+    "hash": "ef16cf49c4d8d681193f4215d2f70c994538c2a92c924e1f05801a26225825e7",
     "fields": {
       "id": "bc6e61316e4add8eb4ec4f07422e1afb8509d13655cd37dc4648e3789956c662",
       "name": "3fa750b3cc0ff9dc46184b32750c92f6ef8868c5ce445c4cd857f34f46cc608a",
@@ -10246,7 +10342,7 @@
       "us": "5e7d7f9874a2a02959b5c1bbc57700ae85ed5283577a59a81df6c2ec71cdc383",
       "uk": "42fb6179361a05b4c3b4bb94c9d16dfb16c519fbeab4057b812fca612dc34afa",
       "note": "8b3a7eeac2bbc331f60b66ddbabd01ab93628f61fc6a5e884c151a271d2d395c",
-      "related": "1a35d68726209cd91dade167677dfb2fc3d056688eed96e4d5262125b3658cd3",
+      "related": "d290f3338dc0e4f203f24b71b85a1161efefba4acef37a308a55fb002a9edf45",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "ad60f2c011771ee9aae678b4cfefe7c1c46d86a0bc70b9273e28982f42f342a8",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -11772,7 +11868,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "ShureのアナログワイヤレスUHF-Rシリーズの2チャンネル受信機。ワイヤレスマイク2本分の電波を1Uの本体1台で受け、卓へ音声を送る。生産終了品。",
-    "hash": "59cf8dd24663217fcb701cee24e74fde67fc00840a365cc63625deb636675799",
+    "hash": "da16ce3c63a1f831a0242acfd33680e141f562d1d6f6c094bacae2a92d31913d",
     "fields": {
       "id": "61281e039d7c00a30011912ba5f0196a994eeed386f93fcf567e3f7606a157da",
       "name": "42246a14a61fbc8a4df6dea0137e56b73ea9554d2add23b6fa6ce1f3cd756ae1",
@@ -11790,7 +11886,7 @@
       "us": "f8a0945f46ed01a40160aaf8f97d79ea6917294e94e241e3c7aafab0bdeb4223",
       "uk": "af01f5227d1b95d8f566f7147d1a67e166b591c87d53ef84c5cd7c4b04abb08e",
       "note": "d5f1d26a5eda4958e654e6d617ea155067e7905e102f9e5e6269e529df7a8677",
-      "related": "0617593c46ec98858a719f1dfafbdc852eb9b95f50c01c06d5e246bc9e130fb4",
+      "related": "b38facd4bc8829a7838f419d5cbdab7bada18ffccf8ff691f5282431ef8f97d5",
       "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
       "sources": "403676039b956e557e30738d9c960bc550b37f9126830a46f44c49533167f8a9",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
