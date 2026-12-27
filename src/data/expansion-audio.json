@@ -7516,6 +7516,7 @@
     "note": "仕様は資料確認日のAllen & Heath公式資料による。データシート内でSLinkのチャンネル数に64×64と128×128の両方の記載があり、ここではリファレンスガイドのgigaACE/GX方式の値（128×128）を採用した。",
     "related": [
       "Quantum225",
+      "dLive",
       "Qu-5",
       "DM7",
       "ステージボックス",
@@ -7672,6 +7673,7 @@
     "note": "仕様は資料確認日のAllen & Heath公式資料による。旧世代のQu（Qu-16など）のショーファイルを読み込めるかと、国内の輸入代理店は確認できなかった。",
     "related": [
       "SQ-5",
+      "dLive",
       "DM7",
       "ステージボックス",
       "Dante",
@@ -7766,6 +7768,238 @@
       {
         "label": "サイズ・重さ",
         "value": "440 × 476 × 213 mm、10kg"
+      }
+    ],
+    "genre": "ミキサー・コンソール"
+  },
+  {
+    "id": "audio-allen-heath-dlive",
+    "name": "dLive",
+    "reading": "でぃーらいぶ",
+    "english": "Allen & Heath dLive",
+    "aliases": [
+      "d-Live",
+      "Allen & Heath dLive",
+      "A&H dLive",
+      "アレン&ヒース dLive",
+      "dLive S Class",
+      "dLive C Class"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "Allen & Heathの大型デジタルミキサーのシリーズ。フェーダーの付いた操作卓（サーフェス）と、音の処理とマイク入力を受け持つラック（MixRack）が別々になっていて、好きな組み合わせで1つの卓として使う。",
+    "detail": "ひとことで言うと「頭脳はラックの中、手元にあるのは操作盤」という卓。音の計算はMixRack側で行い、サーフェスとはLANケーブル1本（gigaACE）でつなぐ。どのMixRackを選んでも処理能力は同じで、入力128ch、ミックス64系統を96kHzで扱える。機種の違いはマイク入力の数、フェーダーの数、冗長化の3つと考えるとわかりやすい。ツアーや放送向けのS Classは、サーフェスとの接続を2本にでき、電源も2台目を足せる。C Classは処理能力はそのままで、軽く小さい代わりに接続と電源の冗長はない。S ClassとC Classを組み合わせることもできる。往年の機材を再現したコンプレッサーなど（DEEP）をチャンネルの中で直接使え、エフェクトはRackExtra FXが16台、RackUltra FXカードが入ったMixRackならさらに8台使える。",
+    "usage": "ツアー、大規模なライブ、ホール、放送、常設の劇場などで、FOHやモニターの卓として使う。C Classは劇場、教会、学校、企業イベントなどの中規模の現場にも向く。",
+    "examples": [
+      "機種を選ぶとき：MixRackはステージに必要なマイク入力の数（32／48／64）で、サーフェスは手元に欲しいフェーダーの数（12〜36）で決める。止められない現場ならS Class同士、運びやすさを優先するならC Class、と考える。",
+      "初めてつなぐとき：MixRackをステージ袖、サーフェスを客席に置き、gigaACE端子同士をシールド付きのCat5e以上のケーブル（100mまで）でつなぐ。電源はMixRackを先に入れる。音が通るまで約15秒、サーフェスが操作できるまで約30秒かかる。",
+      "回線を2本にして備えるとき：DMのMixRackとS Classのサーフェスの組み合わせなら、2本目のケーブルをつなぐと、片方が切れても音が途切れずに切り替わる。どちらかがC ClassならgigaACEは1本で、S Class側の端子はAを使う。",
+      "入力を増やすとき：DX端子に拡張ラックのDX168（1つの端子に2台まで）やDX32をつなぐ。まとめて増やすなら、I/OポートにgigaACEカードを入れてGX4816（48入力・16出力）などをつなぐ。",
+      "FOHとモニターで分けるとき：1台のMixRackにサーフェスを複数つなぐ方法（DMは4台、CDMは2台まで）と、MixRackを2台にして入力をデジタルで分ける方法がある。前者は入力128chを全員で分け合うので、呼び出せるシーンの範囲や触れる項目を卓ごとに決めておく。",
+      "バスを決めるとき：64系統をAUX、グループ、マトリクス、FX送り、メインに自由に割り振る。変更するとミックスの設定がリセットされるので、仕込みの最初に決める。よく使う形はショーとして残しておく。",
+      "場面転換が多い公演のとき：シーンは1ショーに500個まで。変えたくない所は、全シーン共通のセーフか、シーンごとのリコールフィルターで守る。キューリストで順番を組み、最大20秒のクロスフェードも付けられる。",
+      "バーチャルサウンドチェックをするとき：DanteやWavesなどのカードを通してパソコンに録り、専用の切り替え機能で生の入力と録音を入れ替える。チャンネルごとに外せるので、ボーカルだけ生で歌ってもらうこともできる。",
+      "卓の前にいないとき：dLive Director（Mac／Windows）で事前にショーを作り、現場ではパソコンから操作もできる。客席を歩いて調整するならiPadのdLive MixPad、演者が自分のモニターを調整するなら4YouかOneMixを使う。"
+    ],
+    "pitfalls": [
+      "サーフェスだけ、MixRackだけの名前で呼ばれることが多い。「S5000」「C3500」はサーフェス、「DM64」「CDM48」はMixRack。借りるときは両方の型番を確かめる。",
+      "MixRackの「DM」はS Class、「CDM」はC Class。ヤマハの卓のDMシリーズ（DM7など）とは関係がない。",
+      "サーフェスとMixRackのネットワーク端子を、両方とも同じスイッチにつながない。両者はgigaACEのケーブルで既につながっているため、二重につなぐことになる。ルーターやパソコンはどちらか片方につなぐ。",
+      "サーフェスとMixRackのファームウェアがそろっていないと接続できないことがある。別々の現場にあった機材を組むときは、先に版を確かめる。",
+      "ファームウェアの更新では設定が初期化される（保存済みのショーは残る）。先に今の状態をショーとして保存し、更新後に呼び出す。",
+      "新しい版で保存したショーは古い版では開けない。乗り込み先の版を事前に聞いておく。V2.12より前のショーは、V2.12で開くとクロスフェードの時間の感じ方が変わることがある。",
+      "ショーの呼び出しは音が一瞬途切れ、設定を丸ごと上書きする。本番中の切り替えにはシーンを使う。",
+      "RackUltra FXは今の新品のMixRackには標準で入っているが、以前のものには後付けのカードが必要。借りたMixRackに入っているかを確かめる。",
+      "CTi1500はC1500を軽くした型（約18kg→11.5kg）で、フェーダー12本・画面1枚は同じ。",
+      "SQやQuとは作りが違う。SQ・Quは卓の中に処理とマイク入力があって1台で完結するが、dLiveはMixRackがないと音の処理ができない。"
+    ],
+    "japan": "「dLive」のほか、「S5000」「C1500」などサーフェスの型番で呼ばれることも多い。ヒビノインターサウンドが国内向けに製品を紹介している。",
+    "us": "Allen & Heath dLive。",
+    "uk": "Allen & Heath dLive。メーカーは英国の会社。",
+    "note": "仕様は資料確認日のAllen & Heath公式資料による。CDM64の最大消費電力はデータシート内で175Wと108W（背面表示）の両方があり、ここでは仕様表の175Wを採用した。",
+    "related": [
+      "SQ-5",
+      "Qu-5",
+      "DM7",
+      "Quantum225",
+      "ステージボックス",
+      "フェイルオーバー",
+      "Dante",
+      "MADI",
+      "AES67",
+      "ワードクロック",
+      "etherCON",
+      "シーン",
+      "リコールセーフ",
+      "DCA・VCA",
+      "マトリクス",
+      "ミュートグループ",
+      "バーチャルサウンドチェック",
+      "マルチトラック録音",
+      "ダイナミックEQ",
+      "マルチバンドコンプレッサー",
+      "FOH"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Allen & Heath｜dLive 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/dlive/"
+      },
+      {
+        "label": "Allen & Heath｜dLive Surfaces",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/dlive-surfaces/"
+      },
+      {
+        "label": "Allen & Heath｜dLive MixRacks",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/dlive-mixracks/"
+      },
+      {
+        "label": "Allen & Heath｜DM64 RackUltraFX Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2025/03/DM64U-Datasheet.pdf"
+      },
+      {
+        "label": "Allen & Heath｜CDM32 RackUltraFX Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2025/03/CDM32U-Datasheet.pdf"
+      },
+      {
+        "label": "Allen & Heath｜CDM64 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/CDM64-Datasheet-1.pdf"
+      },
+      {
+        "label": "Allen & Heath｜S7000 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/S7000-Datasheet-2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜S3000 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/S3000-Datasheet-2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜C Class Surface Getting Started Guide",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/AP10826_3-dLive-C-Surface-Getting-Started-Guide-Issue-3.pdf"
+      },
+      {
+        "label": "Allen & Heath｜DM MixRack Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/40720010325649-DM-MixRack-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜CDM MixRack Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/40573243722641-CDM-MixRack-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜dLive Connection Troubleshooter",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/4402900151185-dLive-Connection-Troubleshooter"
+      },
+      {
+        "label": "Allen & Heath｜dLive Brochure",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/AH-dLive-Brochure-19-AP11271_2-Web.pdf"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：MixRack Setup",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39799812963729-MixRack-Setup"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：I/O",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39794622496145-I-O"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Scenes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39796743431697-Scenes"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Multi-Surface",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39826563650065-Multi-Surface"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Shows / Utility",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39822377006865-Shows-Utility"
+      },
+      {
+        "label": "Allen & Heath｜DX & GX System Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/48830893970193-DX-GX-System-Guide"
+      },
+      {
+        "label": "Allen & Heath｜RackUltra FX Card",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/rackultra-fx/card/"
+      },
+      {
+        "label": "Allen & Heath｜dLive Firmware Release Notes V2.12",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/42059219284753-dLive-Firmware-Release-Notes-Firmware-Version-2-12"
+      },
+      {
+        "label": "ヒビノインターサウンド｜dLive",
+        "url": "https://www.hibino-intersound.co.jp/allen-heath/84/"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-27",
+    "manufacturer": "Allen & Heath",
+    "version": "Firmware V2.12（公式リリースノートで確認）",
+    "specs": [
+      {
+        "label": "処理",
+        "value": "入力128ch＋エフェクト用ステレオリターン16、ミックス64系統（自由に割り振り）、96kHz（XCVIコア）"
+      },
+      {
+        "label": "メイン・グループ",
+        "value": "メインはLR／LCR／5.1など、DCA 24、ミュートグループ 8"
+      },
+      {
+        "label": "エフェクト",
+        "value": "RackExtra FX 16、RackUltra FX 8（カード搭載時）、Dyn8（4バンドのダイナミックEQ＋マルチバンドコンプ）64"
+      },
+      {
+        "label": "自動マイクミキサー",
+        "value": "最大64ch（1／2／4ゾーン）"
+      },
+      {
+        "label": "S Class サーフェス",
+        "value": "S3000（20フェーダー・画面1）、S5000（28・画面2）、S7000（36・画面2）。各6レイヤー、12インチタッチ画面"
+      },
+      {
+        "label": "C Class サーフェス",
+        "value": "C1500／CTi1500（12フェーダー・画面1）、C2500（20・画面1）、C3500（24・画面2）。各6レイヤー、12インチタッチ画面"
+      },
+      {
+        "label": "S Class MixRack",
+        "value": "DM32（32入力／16出力）、DM48（48／24）、DM64（64／32）、DM0（アナログ入出力なし）"
+      },
+      {
+        "label": "C Class MixRack",
+        "value": "CDM32（32入力／16出力・5U）、CDM48（48／24・7U）、CDM64（64／32・8U）"
+      },
+      {
+        "label": "サーフェスの端子",
+        "value": "S Class：マイク/ライン8入力・8出力、AES3 2入力・3出力／C Class：6入力・6出力、AES3 1入力・1出力"
+      },
+      {
+        "label": "拡張用I/Oポート",
+        "value": "1ポート128ch・96kHz。S ClassはMixRack 3＋サーフェス 2、C Classは各1（Dante、Waves、MADI、gigaACEなどのカード）"
+      },
+      {
+        "label": "サーフェス〜MixRackの接続",
+        "value": "gigaACE（Cat5e以上のシールド付き、100mまで）。S Class同士は2本で冗長化。fibreACEカードで光500mまで"
+      },
+      {
+        "label": "USB録音・再生",
+        "value": "ステレオWAV（録音は24bit／96kHz）"
+      },
+      {
+        "label": "遅延",
+        "value": "0.7ms（MixRackのアナログ入力→出力）"
+      },
+      {
+        "label": "電源",
+        "value": "100–240V AC。S Class：最大250〜300W、2台目の電源を追加可／C Class：サーフェス最大110W、MixRack最大175W"
+      },
+      {
+        "label": "大きさ・重さの目安",
+        "value": "S7000 幅1325mm・41kg、S3000 幅870mm・28kg、C3500 幅885mm・28kg、CTi1500 11.5kg、DM64 21kg、CDM64 13.5kg、CDM32 10.1kg"
       }
     ],
     "genre": "ミキサー・コンソール"
