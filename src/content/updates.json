@@ -1,5 +1,143 @@
 [
   {
+    "id": "2026-12-28-03",
+    "date": "2026-12-28",
+    "title": "ミレニア（Millennia HV-3シリーズ）を機材に追加",
+    "summary": "マイクプリアンプのミレニア（HV-3C・HV-3D・HV-316）を機材のI/O・インターフェースに追加。機種の選び方、つなぎ方、ゲインの決め方、注意点を整理。ゲイン・マイクレベル・リボンマイク・マルチトラック録音・Tio1608-Dの関連にミレニアを追加。",
+    "type": "update",
+    "total": 1252,
+    "contentHash": "b4897f858d20841ea93dd3553e1c5bd634b67129594a5c09ece074a68b6010cf",
+    "added": [
+      {
+        "id": "audio-millennia-hv3",
+        "name": "ミレニア",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "米国Millennia社のマイクプリアンプ（ヘッドアンプ）の通称。代表はHV-3シリーズで、マイクの小さな信号を、色づけをおさえたままラインレベルまで持ち上げる。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-gain",
+        "name": "ゲイン",
+        "category": "audio",
+        "kind": "term",
+        "summary": "信号をどの程度増幅または減衰するかを表す量。卓ではマイク入力の初段増幅を指すことが多く、後段の音量操作と区別する。",
+        "previousName": "ゲイン",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-mic-level",
+        "name": "マイクレベル",
+        "category": "audio",
+        "kind": "term",
+        "summary": "マイクが出す比較的微弱な音声信号のレベル区分。マイクの感度や音源の大きさで変わり、通常は入力初段で増幅して扱う。",
+        "previousName": "マイクレベル",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-multitrack",
+        "name": "マルチトラック録音",
+        "category": "audio",
+        "kind": "term",
+        "summary": "複数の音声を別々のトラックに記録すること。客席向けにまとめた音とは別に、各入力を後から調整できる形で残せる。",
+        "previousName": "マルチトラック録音",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-ribbon-mic",
+        "name": "リボンマイク",
+        "category": "audio",
+        "kind": "term",
+        "summary": "薄い帯状の振動体を磁界の中で動かし、音を電気信号へ変換するマイク。構造や電源の要否は製品により異なる。",
+        "previousName": "リボンマイク",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-tio1608-d",
+        "name": "Tio1608-D",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "YamahaのDante対応ステージボックス（2U）。マイク／ライン16入力・ライン8出力を舞台側に置き、LANケーブル1本で卓とつなぐ。現行は96kHz対応のTio1608-D2。",
+        "previousName": "Tio1608-D",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Shure｜How to Choose the Right Microphone",
+        "url": "https://www.shure.com/en-US/insights/shure-sound-tech-how-to-choose-the-right-mic"
+      },
+      {
+        "label": "ヤマハ｜PAビギナーズガイド・ミキサー",
+        "url": "https://jp.yamaha.com/audio/portable-pa/explore/pa-beginners-guide/equipments/mixer.html"
+      },
+      {
+        "label": "Extron｜Audio Gain Structure Best Practices",
+        "url": "https://media.extron.com/public/download/files/whitepaper/gain_structure_best_practices_rev_c.pdf"
+      },
+      {
+        "label": "ヤマハ｜What is an Audio Interface?",
+        "url": "https://hub.yamaha.com/proaudio/recording/what-is-an-audio-interface/"
+      },
+      {
+        "label": "Yamaha｜Tio1608-D2 Overview",
+        "url": "https://usa.yamaha.com/business/audio/products/interfaces/tio1608-d2/"
+      },
+      {
+        "label": "Yamaha｜Tio1608-D2 仕様書（PDF）",
+        "url": "https://jp.yamaha.com/files/download/other_assets/2/2168582/Tio1608-D2.pdf"
+      },
+      {
+        "label": "Yamaha｜Tio1608-D Specifications（Discontinued）",
+        "url": "https://usa.yamaha.com/business/audio/products/interfaces/tio1608-d/specs.html"
+      },
+      {
+        "label": "ヤマハ｜Tio1608-D（生産完了品）",
+        "url": "https://jp.yamaha.com/products/proaudio/interfaces/tio1608-d/training.html"
+      },
+      {
+        "label": "レスター｜Millennia（国内代理店）",
+        "url": "https://www.restargp.com/service/solutions/brand/millennia/"
+      },
+      {
+        "label": "Millennia｜HV-3D-8",
+        "url": "https://www.mil-media.com/product/hv-3d-8/"
+      },
+      {
+        "label": "Millennia｜HV-3C",
+        "url": "https://www.mil-media.com/product/hv-3c/"
+      },
+      {
+        "label": "Millennia｜HV-316",
+        "url": "https://www.mil-media.com/product/hv-316/"
+      },
+      {
+        "label": "Millennia｜HV-3C／HV-3D Manual（PDF）",
+        "url": "https://www.mil-media.com/wp-content/uploads/2025/02/HV-3C-D-Manual-093025.pdf"
+      },
+      {
+        "label": "Millennia｜HV-316 Manual（PDF）",
+        "url": "https://www.mil-media.com/wp-content/uploads/2025/02/HV-316-Manual-With-MADI-093025.pdf"
+      },
+      {
+        "label": "日本音楽スタジオ協会｜JAPRS会報 2019年新春号（「ミレニアHA」の使用例、PDF）",
+        "url": "https://www.japrs.or.jp/pdf/news_2019_No1.pdf"
+      }
+    ]
+  },
+  {
     "id": "2026-12-28-02",
     "date": "2026-12-28",
     "title": "用語「サイトミックス」を取り下げ",

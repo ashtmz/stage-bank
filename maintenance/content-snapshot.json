@@ -5142,7 +5142,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "信号をどの程度増幅または減衰するかを表す量。卓ではマイク入力の初段増幅を指すことが多く、後段の音量操作と区別する。",
-    "hash": "771e64dc842be57c86cf9a8a5ba96b679acaac1c8aface9c0384594e5d977231",
+    "hash": "aa7ac24e9aa89eea7490d2f696465df4f7b5057593590ea07ab65766b0b927ff",
     "fields": {
       "id": "71e83f96d81d57fc1b72a85004fa9d54db2d89ca832fe584c667948ab89495cc",
       "name": "25721320467be97f8ca391af3da9c71255e4ac7b988310137cd9bcb7df97509d",
@@ -5157,7 +5157,7 @@
       "us": "7c550b0775bd597e9e82ceed87b9dead876484c550db948586a8e3c42c98c8c6",
       "uk": "7c550b0775bd597e9e82ceed87b9dead876484c550db948586a8e3c42c98c8c6",
       "note": "84e434a3d079b7e097b8f530b1d625c65a9f2b59bd720ae82ff091f2ec00ee23",
-      "related": "55c6f0857a9cc6882063c5087a14a9a496dbaa9012616bad9e68686c2a4d01da",
+      "related": "e792a99c9bd1bb7650f3997f4ab44e1d5bfc6de9308ff606d509e0bc2b6ba0d1",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "d216683d83e54b93fde807324982e4060068ac880fafa79c2372bfb08368fa7d",
       "detail": "6e0ea3246665ea8f14b682560088a1e9e8bed56f7dcfa5edca325492a5a56f92",
@@ -7295,7 +7295,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "マイクが出す比較的微弱な音声信号のレベル区分。マイクの感度や音源の大きさで変わり、通常は入力初段で増幅して扱う。",
-    "hash": "0294f7a61d2039582c915f929da193f2530baf6b0aa25f42a41a365f74ba84ec",
+    "hash": "2bda691742eaca459ef8ce935ee672d722ec05d73b8eda9426446aff220b0a68",
     "fields": {
       "id": "f8ba6b772d2506a357ff7e24aa342bfbbf295fd221e62e3524a367cc03d79439",
       "name": "553897253c83fdcf7213850ba82b42a2d0f270cf1d70f77c2ef83af2e002c0a9",
@@ -7310,7 +7310,7 @@
       "us": "32c6c192fff1271f68405d6d910298ea8f61218ff836f7d16653a24f37b78624",
       "uk": "32c6c192fff1271f68405d6d910298ea8f61218ff836f7d16653a24f37b78624",
       "note": "38ea608ba92e926bcad5e486a4bd537c1c66a02e1df249568b0b35d5bbdc4d65",
-      "related": "f273b78511dc9dfb65eb84e7db3e350b40e4e474c6785693085b0148960185c4",
+      "related": "7bca27cd4aa2a336ad7be49b2e65cba00d3c70bf1de2821c7b14564ff332df7a",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "680e57cc7cde81603bbcb5feb3194170f851d9c8c56a55861b2a3d2562cc81a5"
     },
@@ -7391,6 +7391,69 @@
       {
         "label": "Meyer Sound｜Managing AVB Networks",
         "url": "https://docs.meyersound.com/products/en/user-guide---managing-avb-networks.html"
+      }
+    ]
+  },
+  {
+    "id": "audio-millennia-hv3",
+    "name": "ミレニア",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "米国Millennia社のマイクプリアンプ（ヘッドアンプ）の通称。代表はHV-3シリーズで、マイクの小さな信号を、色づけをおさえたままラインレベルまで持ち上げる。",
+    "hash": "c5881e7455212f7f412bf3aa7989c16d7f5bcdbad409a4103eadbdbfd88a133f",
+    "fields": {
+      "id": "d5e9b0bdcbdf3a4c6cf739568937046320500ad3720f2350ba1619a53afa0c6b",
+      "name": "165a7aefc4a952c20e61697d123836dca0ce16d11d4af7aa41661330e8ebb7c2",
+      "reading": "d7522502622e1c032f71b77ef413b7012b0fcf6d5c24156d7d8b255a7a137751",
+      "english": "dd4c30732f491be7c64966bdecd46099535d0edab5eaa876ba79013249294b02",
+      "aliases": "ae71af92c6d370bdb724e01434deb8f2889473694059ec5e1191e360a3bd8ff6",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "aefcaa3bb8d3745cf4d7c772e4734131094abc41cd96997d7e9c53890929d08e",
+      "detail": "fd2bfe3a2257d53a028697c152061c3b5b18b6281b296472d05da3629c3d0796",
+      "usage": "77e029e12237aea745bc2a7ae9b8e057d761fde2633c629d83d902b99a8c6050",
+      "examples": "ffba81f2cfbe67862c67f1ac8b90664e40306722c0d07c0c5b1cc54578b8b649",
+      "pitfalls": "2d9997b4f8001cb5758ecd154df428c5330c6ea1d988c9237b6fee58e831b48b",
+      "japan": "ca0eaebba8cd394b3aa4dcc0fa501f37086e9249d81ba84f085975f8e5706cca",
+      "us": "25c08e30eedd54bfc133bfa9ed659656c3e8429840bb242c3ec80cce269828e6",
+      "uk": "25c08e30eedd54bfc133bfa9ed659656c3e8429840bb242c3ec80cce269828e6",
+      "note": "5e047a973eb4710f9e60c593e89034f3dcc834517b49e4ba069b8ad36f1c4cff",
+      "related": "fb1f36c6cd34c90bec414a59a426d2b43c5b8cf999c29cdb0d0fc1210a23bed5",
+      "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
+      "sources": "6d624ed0931734121cf8c42c47f6a89536ea9cdcb886d359d27a66e757011bbd",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "962d2818b7e3e531354c7e1efd80b5dbb46f86ec358aab71af104c5f21485ad9",
+      "specs": "48595db80f5c3e2d92c3bf129a13e209377ad2cf50268c2bed7f6f6c5d93b40a",
+      "genre": "bddde8615b9d37c1c0efacc58c90476bae9e8bcad37d344865a83eda735cda35"
+    },
+    "sources": [
+      {
+        "label": "レスター｜Millennia（国内代理店）",
+        "url": "https://www.restargp.com/service/solutions/brand/millennia/"
+      },
+      {
+        "label": "Millennia｜HV-3D-8",
+        "url": "https://www.mil-media.com/product/hv-3d-8/"
+      },
+      {
+        "label": "Millennia｜HV-3C",
+        "url": "https://www.mil-media.com/product/hv-3c/"
+      },
+      {
+        "label": "Millennia｜HV-316",
+        "url": "https://www.mil-media.com/product/hv-316/"
+      },
+      {
+        "label": "Millennia｜HV-3C／HV-3D Manual（PDF）",
+        "url": "https://www.mil-media.com/wp-content/uploads/2025/02/HV-3C-D-Manual-093025.pdf"
+      },
+      {
+        "label": "Millennia｜HV-316 Manual（PDF）",
+        "url": "https://www.mil-media.com/wp-content/uploads/2025/02/HV-316-Manual-With-MADI-093025.pdf"
+      },
+      {
+        "label": "日本音楽スタジオ協会｜JAPRS会報 2019年新春号（「ミレニアHA」の使用例、PDF）",
+        "url": "https://www.japrs.or.jp/pdf/news_2019_No1.pdf"
       }
     ]
   },
@@ -7700,7 +7763,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "複数の音声を別々のトラックに記録すること。客席向けにまとめた音とは別に、各入力を後から調整できる形で残せる。",
-    "hash": "3340c1ab36e37c19a336c26aadc978f258d2ac11c6f9f07e301713a7e2b98635",
+    "hash": "76a35e4de3086b5215ad78d8280e915bba8afc54872170c1010b0eef89980a9e",
     "fields": {
       "id": "cbc54c96824e1de10dda343c2ae05117326c127e1cd5aabd3f665408bbd8bd0c",
       "name": "68d133b845ac01b226a313d23016e06e8b69fdd429d08cd666d945f0736657a3",
@@ -7715,7 +7778,7 @@
       "us": "5be4e4e050f53395df973c464ef10c80799380881fb554b4225df689fbf84aaf",
       "uk": "5be4e4e050f53395df973c464ef10c80799380881fb554b4225df689fbf84aaf",
       "note": "2afb264ffec5091e3d0c64320c9bcc82f581714f7bbd2af36d23343b93f29bfa",
-      "related": "0be12d15fdc9b2f25b7b47606c22ae643e002a20264b0301e6319b507e644871",
+      "related": "def1ada2843885113b45123fff82fedd4242922ef51be0fccc0416d986e7bc25",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "d920855ba89c2b7fd041ba0565687047a92c8351c9f7ba6908f8f7e53b9b7229"
     },
@@ -9904,7 +9967,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "薄い帯状の振動体を磁界の中で動かし、音を電気信号へ変換するマイク。構造や電源の要否は製品により異なる。",
-    "hash": "7ead7ed61dab1545e03f0d413bcb01cb0be847c39c92db7276c5b63c2c12ef8a",
+    "hash": "3962c8e33958934fde6f69a4d32a2f683c2946366fa4fcd3f908af17b48e08f6",
     "fields": {
       "id": "aab4e732357240a787c5061a9d81183af63cdd5f7fea21f4c8ce59fa18b27a27",
       "name": "920531d3441fd3a4d57d52e2212f869238b2b61fd6d5f4ffc1831be96413c07f",
@@ -9919,7 +9982,7 @@
       "us": "a84164d38f8e43011c7e43a40b47a0ee05e9cc177c3f7a02a91db93eebd1a170",
       "uk": "a84164d38f8e43011c7e43a40b47a0ee05e9cc177c3f7a02a91db93eebd1a170",
       "note": "36a947d94f4902a8b9b0a1571c1e58ca01d727430c16276daaf93ce884ee38a6",
-      "related": "19e91b4a4d7562138d47080224e35fab25cde6edcc5f3c8d6a6ddcc91091ac4a",
+      "related": "50af883c3845b9fb28da3284a19349a90185f0007d07d82891fc9b425bb85dd4",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "dc5eca2064499470ddd057534f29ca82e6142ddb28f9789e788302d0802999cb"
     },
@@ -11501,7 +11564,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "YamahaのDante対応ステージボックス（2U）。マイク／ライン16入力・ライン8出力を舞台側に置き、LANケーブル1本で卓とつなぐ。現行は96kHz対応のTio1608-D2。",
-    "hash": "10f9c763b6933d37c6458ad00f5f603a8e9cf5446ef2074368200f4ed8afe88c",
+    "hash": "afcc93eac24214c154560327004d34b65762fac0fe9913898ac481c226bec0ce",
     "fields": {
       "id": "a759ec9d7a9c5b63ea01de0ff2c20d3770a10c77ec0a7c074a8b8427cec2728b",
       "name": "94be7233171f50c85a592f7c8afc68bb40c58aaad9306e53e552f1b1fb7c8581",
@@ -11519,7 +11582,7 @@
       "us": "e77a1da481c903f1e49471670727f576ebfbe28512b335f8ae8419fe6cda5aef",
       "uk": "e77a1da481c903f1e49471670727f576ebfbe28512b335f8ae8419fe6cda5aef",
       "note": "8adb47b31233feceb923945cb508bb6e9302a9e0056921d28e2628dd74e94cac",
-      "related": "e79acf764ac68302460e9068c69cf1af0a0505e434556690d85008e02725299b",
+      "related": "0d301d207c52e05756b8986ede5a5b7e2abd31ee773dfef855d7b8261086b737",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "747dac807773c406b0147ba9d8d73c5ed84f8ba8fac4a9c60c2131fcb91a74d2",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
