@@ -9679,7 +9679,8 @@
       "DM7",
       "RUio16FLX-D",
       "ヘッドアンプ",
-      "ファンタム電源"
+      "ファンタム電源",
+      "ミレニア"
     ],
     "regions": [
       "JP",
@@ -9736,6 +9737,128 @@
       {
         "label": "電源・大きさ",
         "value": "100〜240V・50W、2U（480×88×364mm）、5.7kg"
+      }
+    ],
+    "genre": "I/O・インターフェース"
+  },
+  {
+    "id": "audio-millennia-hv3",
+    "name": "ミレニア",
+    "reading": "みれにあ",
+    "english": "Millennia HV-3 series (HV-3C / HV-3D / HV-316)",
+    "aliases": [
+      "Millennia",
+      "Millennia Media",
+      "ミレニアHA",
+      "HV-3",
+      "HV-3C",
+      "HV-3D",
+      "HV-3D-4",
+      "HV-3D-8",
+      "HV-316",
+      "HV-3R"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "米国Millennia社のマイクプリアンプ（ヘッドアンプ）の通称。代表はHV-3シリーズで、マイクの小さな信号を、色づけをおさえたままラインレベルまで持ち上げる。",
+    "detail": "ひとことで言うと「音に味を足さない、きれいに持ち上げるだけのマイクプリ」。卓に内蔵のヘッドアンプの代わりに使い、クラシックやアコースティック楽器、ピアノ、ボーカルなど、マイクが拾った音をそのまま残したい場面で選ばれる。トランスを使わない回路で、大きな音が入ってもパッドなしで受けられる余裕がある。出力が強く、300mほどの長いケーブルも送れるので、舞台上に置いてマイクのすぐそばで増幅し、離れた卓や録音機へラインで送る使い方ができる。つまみで操作するHV-3C（2ch）・HV-3D（4／8ch）と、パソコンから遠隔操作してDanteで送るHV-316（8／16ch）がある。",
+    "usage": "コンサートの録音・放送収録や、アコースティック楽器の収音で、卓のヘッドアンプの代わりに使う。",
+    "examples": [
+      "どれを選ぶか：2本だけならHV-3C、つまみで8本まとめるならHV-3D-8、舞台袖に置いて離れた場所から操作するならHV-316。",
+      "つなぐとき（HV-3C／HV-3D）：マイクを背面のXLR入力へ、背面のXLR出力を卓や録音機のライン入力へつなぐ。もう一度マイクプリで増幅しない。",
+      "ゲインを決めるとき（HV-3C／HV-3D）：つまみは1.5dB刻み。足りなければ緑のボタンで+18dB、緑と黄を両方押すと+36dB。つまみの目盛りにこの分を足した値が実際のゲインになる。",
+      "HV-316を使うとき：入力はXLRではなくDB25なので、変換ケーブルを用意する。本体にゲインつまみはなく、パソコンの専用ソフトÆlogicをネットワークのPrimary端子につないで操作する。",
+      "リボンマイクを使うとき：+48Vを切って使う。HV-3C／HV-3Dにはファンタム回路を通らないDC入力（オプション）があり、HV-316はソフトのRBNボタンで切り替える。"
+    ],
+    "pitfalls": [
+      "「ミレニア」はメーカー名。EQのNSEQ-2、コンプレッサーのTCL-2、チャンネルストリップのSTT-1などもあるので、機材表では型番まで書く。",
+      "ファンタム電源を入れたままマイクを抜き差ししない。切ってから10秒ほど待つ。",
+      "HV-3Dの赤いOLランプは+25dBuを知らせる目安で、本体が歪んだ印ではない。最大+32dBuまで出るので、受ける側の機器が先に歪まないかを確かめる。",
+      "130V入力（オプション）は、DPAの4003・4004・4009・4012専用。ほかのマイクをつなぐと壊すおそれがある。",
+      "HV-316のアナログ出力とMADI出力はオプション。標準はDante出力だけ。",
+      "8chの遠隔操作型HV-3Rは、メーカーのサイトでは旧製品（Legacy）の扱い。"
+    ],
+    "japan": "「ミレニア」「ミレニアのHA」と呼ぶ。メーカーの代理店一覧にある日本の窓口はレスター。",
+    "us": "Millennia、またはHV-3C・HV-3Dなどの型番で呼ぶ。",
+    "uk": "Millennia、またはHV-3C・HV-3Dなどの型番で呼ぶ。",
+    "note": "HV-3D-8の高さは、メーカーの製品ページの表では1Uだが、同じページの写真・取扱説明書・国内代理店の仕様はどれも2Uなので、2Uとした。最大ゲインも資料によって60〜69dBと差がある（表は製品ページの値）。",
+    "related": [
+      "ゲイン",
+      "ファンタム電源",
+      "マイクレベル",
+      "リボンマイク",
+      "マルチトラック録音",
+      "ステージボックス",
+      "Dante",
+      "MADI",
+      "Tio1608-D"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK"
+    ],
+    "sources": [
+      {
+        "label": "レスター｜Millennia（国内代理店）",
+        "url": "https://www.restargp.com/service/solutions/brand/millennia/"
+      },
+      {
+        "label": "Millennia｜HV-3D-8",
+        "url": "https://www.mil-media.com/product/hv-3d-8/"
+      },
+      {
+        "label": "Millennia｜HV-3C",
+        "url": "https://www.mil-media.com/product/hv-3c/"
+      },
+      {
+        "label": "Millennia｜HV-316",
+        "url": "https://www.mil-media.com/product/hv-316/"
+      },
+      {
+        "label": "Millennia｜HV-3C／HV-3D Manual（PDF）",
+        "url": "https://www.mil-media.com/wp-content/uploads/2025/02/HV-3C-D-Manual-093025.pdf"
+      },
+      {
+        "label": "Millennia｜HV-316 Manual（PDF）",
+        "url": "https://www.mil-media.com/wp-content/uploads/2025/02/HV-316-Manual-With-MADI-093025.pdf"
+      },
+      {
+        "label": "日本音楽スタジオ協会｜JAPRS会報 2019年新春号（「ミレニアHA」の使用例、PDF）",
+        "url": "https://www.japrs.or.jp/pdf/news_2019_No1.pdf"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-28",
+    "manufacturer": "Millennia Media",
+    "specs": [
+      {
+        "label": "チャンネル数",
+        "value": "HV-3C 2ch / HV-3D-4 4ch / HV-3D-8 8ch / HV-316 8・16ch"
+      },
+      {
+        "label": "操作",
+        "value": "HV-3C・HV-3D 本体のつまみ（1.5dB刻み）/ HV-316 パソコンのソフトから遠隔（1dB刻み）"
+      },
+      {
+        "label": "ゲイン",
+        "value": "HV-3C・HV-3D 約9〜60dB（注文で70dB）/ HV-316 1〜64dB、-20dBパッド"
+      },
+      {
+        "label": "最大入力",
+        "value": "HV-3C・HV-3D +23dBu（パッドなし）/ HV-316 +34dBu（パッド時）"
+      },
+      {
+        "label": "入力端子",
+        "value": "HV-3C・HV-3D XLR / HV-316 DB25"
+      },
+      {
+        "label": "出力",
+        "value": "HV-3C・HV-3D アナログXLR（最大+32dBu）、HV-3DはDante・MADIを追加可 / HV-316 Dante標準（最大192kHz）、アナログ・MADIはオプション"
+      },
+      {
+        "label": "大きさ・電源",
+        "value": "HV-3C 1U / HV-3D 2U / HV-316 1U・約4.5kg、AC 80〜264VとDC 12V"
       }
     ],
     "genre": "I/O・インターフェース"
