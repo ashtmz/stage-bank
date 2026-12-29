@@ -1,5 +1,139 @@
 [
   {
+    "id": "2026-12-30-02",
+    "date": "2026-12-30",
+    "title": "VTX V25（JBL）を機材に追加",
+    "summary": "JBLの大型ラインアレイスピーカーVTX V25を、後継のV25-IIとの違いや組み方とあわせて機材ページに追加しました。",
+    "type": "update",
+    "total": 1256,
+    "contentHash": "db8e4b31fe50647a29094399e7bc87461e3ecca3ee65a97ad173885b30c5b174",
+    "added": [
+      {
+        "id": "audio-jbl-vtx-v25",
+        "name": "VTX V25",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "JBL Professionalの大型ラインアレイスピーカー。縦に何台もつないで吊り、大規模なコンサートツアーや会場の常設設備で使う。初代V25は生産終了で、今の製品は改良型のV25-II。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-cardioid-sub",
+        "name": "カーディオイドサブ",
+        "category": "audio",
+        "kind": "term",
+        "summary": "複数の放射面やユニットの配置・処理により、低域の前後などへの放射量を非対称にする構成。後方音を減らす設計などに使う。",
+        "previousName": "カーディオイドサブ",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-l1-system",
+        "name": "L-Acoustics L1",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "L-Acousticsの大規模公演用ラインソース（吊りスピーカー）システム。遠くを受け持つL1と、最下段で近くまで届かせるL1Dを組み合わせる。",
+        "previousName": "L-Acoustics L1",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-line-array",
+        "name": "ラインアレイ",
+        "category": "audio",
+        "kind": "term",
+        "summary": "複数のスピーカーユニットや筐体を列状に配置して、相互の干渉を含めた指向性を設計するスピーカー構成。",
+        "previousName": "ラインアレイ",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-main",
+        "name": "メインスピーカー",
+        "category": "audio",
+        "kind": "term",
+        "summary": "客席へ主な音を届けるスピーカー系統。左右構成、中央構成など会場により異なり、補助スピーカーと組み合わせて使う。",
+        "previousName": "メインスピーカー",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-subwoofer",
+        "name": "サブウーファー",
+        "category": "audio",
+        "kind": "term",
+        "summary": "低い周波数帯域の再生を主に担当するスピーカー。メイン系統と帯域を分担し、設置や時間・極性の関係が再生に影響する。",
+        "previousName": "サブウーファー",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "ヤマハ｜Using DSP, Part 1: Powered Loudspeakers",
+        "url": "https://hub.yamaha.com/proaudio/livesound/using-dsp-part-1-powered-loudspeakers/"
+      },
+      {
+        "label": "ヤマハ｜Loudspeakers",
+        "url": "https://usa.yamaha.com/products/contents/proaudio/loudspeakers/index.html"
+      },
+      {
+        "label": "L-Acoustics｜L1 System",
+        "url": "https://l-acoustics.com/products/l1-system/"
+      },
+      {
+        "label": "CODA Audio｜Cardioid Deployments",
+        "url": "https://codaaudio.com/knowledge-base/cardioid-systems/"
+      },
+      {
+        "label": "JBL Professional｜VTX V25",
+        "url": "https://jblpro.com/en-US/products/vtx-v25"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II",
+        "url": "https://jblpro.com/en-US/products/vtx-v25-ii"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II-CS",
+        "url": "https://jblpro.com/en-US/products/vtx-v25-ii-cs"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II Preset Guide（KOMORA掲載）",
+        "url": "https://komora.com/assets/files/products/acust_system/vtx/vtxv25ii/vtx_20v25-ii_20r1.4_20preset_20readme_20v1.1.pdf"
+      },
+      {
+        "label": "ヒビノ｜JBL PROFESSIONAL VTX SERIESを発売（2012年）",
+        "url": "https://marketing.hibino.co.jp/information/1829.html"
+      },
+      {
+        "label": "ヒビノ｜VTX V Series",
+        "url": "https://marketing.hibino.co.jp/jblpro/506/"
+      },
+      {
+        "label": "Mix｜VTX V25-IIの発表（2015年）",
+        "url": "https://www.mixonline.com/the-wire/harman-s-jbl-professional-vtx-v25-ii-shows-commitment-keeping-vtx-customers-cutting-edge-424349"
+      },
+      {
+        "label": "SoundTech（英国）｜VTX V25-IIの紹介",
+        "url": "https://soundtech.co.uk/professional-audio/jbl/news/harmans-jbl-professional-introduces-vtx-v25-ii"
+      },
+      {
+        "label": "SVC｜VTXシリーズの発表（2012年）",
+        "url": "https://www.svconline.com/the-wire/harman-s-jbl-professional-introduces-next-generation-vtx-line-array-series-winter-namm-2012-383304"
+      },
+      {
+        "label": "サンレコ｜音響設備ファイル Zepp大阪ベイサイド",
+        "url": "https://www.snrec.jp/entry/magazine/setsubi/64343"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-01",
     "date": "2026-12-30",
     "title": "PD Dante（Nixer）を機材に追加",

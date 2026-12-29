@@ -2169,7 +2169,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "複数の放射面やユニットの配置・処理により、低域の前後などへの放射量を非対称にする構成。後方音を減らす設計などに使う。",
-    "hash": "9de28c187e948b341ecb0fd633b8fbb8259bf9837c817b4b62880f7b3cc540a8",
+    "hash": "2bc2936e17552183b784d30d4b40e85382142df54d9eff8e96e26aaf301bd7fd",
     "fields": {
       "id": "aba147601b8a7c2b1788bf0d709921fc1cf1a84efb73678238bcce373d2e4f9e",
       "name": "fb9819ac21db292ac4376adb5f137d93fe99ea53b15797080b2c887fe564414b",
@@ -2184,7 +2184,7 @@
       "us": "3b2314613fb9d8ee8882597770ed9051a57e98212ee68e385af7533f244289d3",
       "uk": "3b2314613fb9d8ee8882597770ed9051a57e98212ee68e385af7533f244289d3",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "75865b413f0902cf4cc8950209e0908c734698b54ae5e3a099b43e3499636995",
+      "related": "704c1a3558c0facc72f8a488ace2374ece38dd646397dceffc648b42f5df6ef2",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "1bacf3d1d34d2b7a1ca6827368513d492c804f3e077c5db98f7ad54ccc0c8400",
       "kind": "9c8c8be40fd165e634b628adb702feaf2e8ec4bfa2740ed216742cd0619b861a",
@@ -6414,6 +6414,81 @@
     ]
   },
   {
+    "id": "audio-jbl-vtx-v25",
+    "name": "VTX V25",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "JBL Professionalの大型ラインアレイスピーカー。縦に何台もつないで吊り、大規模なコンサートツアーや会場の常設設備で使う。初代V25は生産終了で、今の製品は改良型のV25-II。",
+    "hash": "e6568d9e23f2a50e3358369354761bc0dfcd53e2945fc58deb29113ed7675655",
+    "fields": {
+      "id": "773bd8ebd6ee8cb2864ef4b437eff3a5b8c5cf37d2a9cdca0438e04d4ce43f1e",
+      "name": "d2c74eef9e9cd8c16df8c1aeeabe661ce36d514c5c729477137bd8d2a5aecd1c",
+      "reading": "2ea3887e42da129059ceafe4a360b3204d021e2b1457292f0c6c4bf4176db597",
+      "english": "aeec25922148036a94d8168552c97bc5c8efe6bcd35b74119d2d2e2332e778ab",
+      "aliases": "348ceb9778a41b9e4456d289022ef7b22f22532a6562eda7be01cb7abfdfe5e7",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "cc15b63de8a182d0cde2899038465986ae544db17f87393ad577ac87083c6204",
+      "detail": "56cc46f6dbbf5eb775841a409f3c9de82e9b50f21ddf82f1c2de7e94a64a08c1",
+      "usage": "11ebd9a8243c2e37bee621f136c035d00f55c05dbd01e10acdcf82c184984e34",
+      "examples": "b4fc1d55a127ed0e82becf2e4c7f8b94ac5cc1e40e0d5cc777b27ec86004116b",
+      "pitfalls": "70c961915e143c4d32ec9fa8b950e6ec77807ec62d24c424f31add7bbf997df7",
+      "japan": "b8c9000085ab5371ff401d5ba01f842a8b4e9a152a996d55d5959bfee7c66798",
+      "us": "7df4fe7db1e643d66d345a342765d866811b6da44e5b4c5c607adbbb03bdc71e",
+      "uk": "c77fa882b6f81e5704d0fd9069cabdcd432327e639c7ef7d9a0dc893f7229c3a",
+      "note": "47b937b5685303cb96ba4881b71d1e4137b8f9ffb05ffd37a28e818baa447a54",
+      "related": "5c6c4e9bb499cb72f2f7f4146698f16ddba03ef9598d77a716a5c9dfbc863a27",
+      "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
+      "sources": "8c822288896b89a31e8016bd584eb765def3b182cc1a660fc65a472696048fc1",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "70dc51eed1aac71016b8a919ed497175af0d5bef0b5dcc13c3519202fa2f79d4",
+      "specs": "85c2aa7823138308a1fe8d52c3bdd625c3d9198dd3371674a8fb42ec2f8349c4",
+      "genre": "55b8a42cdc84dd961d625f53d2121bc81fcdaf01f2f6dbb4b378dcbfe242e1d6"
+    },
+    "sources": [
+      {
+        "label": "JBL Professional｜VTX V25",
+        "url": "https://jblpro.com/en-US/products/vtx-v25"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II",
+        "url": "https://jblpro.com/en-US/products/vtx-v25-ii"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II-CS",
+        "url": "https://jblpro.com/en-US/products/vtx-v25-ii-cs"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II Preset Guide（KOMORA掲載）",
+        "url": "https://komora.com/assets/files/products/acust_system/vtx/vtxv25ii/vtx_20v25-ii_20r1.4_20preset_20readme_20v1.1.pdf"
+      },
+      {
+        "label": "ヒビノ｜JBL PROFESSIONAL VTX SERIESを発売（2012年）",
+        "url": "https://marketing.hibino.co.jp/information/1829.html"
+      },
+      {
+        "label": "ヒビノ｜VTX V Series",
+        "url": "https://marketing.hibino.co.jp/jblpro/506/"
+      },
+      {
+        "label": "Mix｜VTX V25-IIの発表（2015年）",
+        "url": "https://www.mixonline.com/the-wire/harman-s-jbl-professional-vtx-v25-ii-shows-commitment-keeping-vtx-customers-cutting-edge-424349"
+      },
+      {
+        "label": "SoundTech（英国）｜VTX V25-IIの紹介",
+        "url": "https://soundtech.co.uk/professional-audio/jbl/news/harmans-jbl-professional-introduces-vtx-v25-ii"
+      },
+      {
+        "label": "SVC｜VTXシリーズの発表（2012年）",
+        "url": "https://www.svconline.com/the-wire/harman-s-jbl-professional-introduces-next-generation-vtx-line-array-series-winter-namm-2012-383304"
+      },
+      {
+        "label": "サンレコ｜音響設備ファイル Zepp大阪ベイサイド",
+        "url": "https://www.snrec.jp/entry/magazine/setsubi/64343"
+      }
+    ]
+  },
+  {
     "id": "audio-jitter",
     "name": "ジッター",
     "category": "audio",
@@ -6535,7 +6610,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "L-Acousticsの大規模公演用ラインソース（吊りスピーカー）システム。遠くを受け持つL1と、最下段で近くまで届かせるL1Dを組み合わせる。",
-    "hash": "164440825e1f0496049a5d72c23930d189e43c18532af83ef2c0a3f9678769e2",
+    "hash": "bc39357909963171b9805b1ef20f290d2a1d178cc01fa0cb25627c4ce434b520",
     "fields": {
       "id": "708e2260c4bb991f126d8253e4c3a10f0aeb7e5359698d033356338a6aa91872",
       "name": "b38718b40b116ff585e73d5e362eb407b50149420b818cb361f4df4f20b18914",
@@ -6553,7 +6628,7 @@
       "us": "c964c9465e218e4fc953a6a4d033e5c88e04a48e38b48c0e5cd960b912b22501",
       "uk": "c964c9465e218e4fc953a6a4d033e5c88e04a48e38b48c0e5cd960b912b22501",
       "note": "902b1f6b6d751c2dc668990a6fafedb6eb096aa6bc53127bf91e19f0a0de27d0",
-      "related": "51e5073a416aaa3f909cd98e81c553e32dccd4977769697e3a95b22d2b710cd9",
+      "related": "e9cc256d180ce58397dc916dd8bd796a17b5f13a03f78691985b9f54da1090d5",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "30989936217599942d3cd46a91f6e734f6ef7b54d9ff3d2a9ee4a1ca37dc9746",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -6734,7 +6809,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "複数のスピーカーユニットや筐体を列状に配置して、相互の干渉を含めた指向性を設計するスピーカー構成。",
-    "hash": "310e0cfaa590f1dd73336c03b557d5047d6aafc30a55a606d370839c75fac7b9",
+    "hash": "b728dacff6674a58d40792c19b14741f959f8e5fada6a852d7b1f6f7e8420fde",
     "fields": {
       "id": "626867b495d20186978fc7777eafbde141b511ccf7ffc98f407eec076e7cf82c",
       "name": "bf200bfb4face22c9fe6af2a883a6fe3c66bd18f90a68967249aa08059e7b8af",
@@ -6749,7 +6824,7 @@
       "us": "7545fe9b3c3171ce790fcb21decbdd7f03424ab407a9cab162eea4e4f62725f2",
       "uk": "7545fe9b3c3171ce790fcb21decbdd7f03424ab407a9cab162eea4e4f62725f2",
       "note": "9b5c72336353c09971bd025470682730a8089913a125e4104a859fb99ef65ccb",
-      "related": "ec1a8975d80ba80baf0b11cfa2eaf43d8f59b3d38eb78ae350f1209abcd64468",
+      "related": "b01b246d419ff455358e55eef677583fd7d901efa8847ea7a57df6864c16f5cd",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "5d17a0f90dcfe5b6e763fc7c5156585953a0e332de2a5d28ea9c843e3a1d01e9",
       "detail": "8737c4b3e1960f62b9bba24ad30221bf780eb0c01bfa4702d61e897054e7191b",
@@ -7150,7 +7225,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "客席へ主な音を届けるスピーカー系統。左右構成、中央構成など会場により異なり、補助スピーカーと組み合わせて使う。",
-    "hash": "5a48ea8bb0a73b665d65fc5652c92ddb1bed399fa11b345172493e8858401b7b",
+    "hash": "bcd42de34a099f8a546b2d9008722f6ad62ef5a2825f96a11c4d7ff2e309a641",
     "fields": {
       "id": "145c0e5770a1685bd4c7ab791c20512e86ca19332a1cf7acc440281ca6650670",
       "name": "4b28311bcd88c0df75aa6dc5a6dbf95be028cda7f89359b5890a1164025cbd31",
@@ -7165,7 +7240,7 @@
       "us": "053d6c797ca2ec16bbd501aec3afff57fa918fde98427f3751c74db73d8503c7",
       "uk": "053d6c797ca2ec16bbd501aec3afff57fa918fde98427f3751c74db73d8503c7",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "9def69cae558cc33b8962a55a89268d48e13f8e2f836ce08648cc31b398f5326",
+      "related": "3432e47c7cfaf2ca0f9db866a1ea4a14b801e598a2cbd340df2e829ae16636f7",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "141240e81c36f68178af3db4c437b5fc5348a5226891982afc5506d2a98deb0f"
     },
@@ -11589,7 +11664,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "低い周波数帯域の再生を主に担当するスピーカー。メイン系統と帯域を分担し、設置や時間・極性の関係が再生に影響する。",
-    "hash": "9f9649caddf4e2562dde2fba51d8b891b040b0cec8647939626dc18826bd162b",
+    "hash": "8947fe0a78af94de37421ea157fe6a37c878516b073288272c5e70534e57a384",
     "fields": {
       "id": "cba2c21b5d01fa08af32cb3ee3c6eede34825a823432d7335f7931fdc01bf965",
       "name": "31aa0534f9940fb916aa6f389ea25d15443f15b24181a52987172ccb03efd7ef",
@@ -11604,7 +11679,7 @@
       "us": "7f4dc6714f0a8df5ee35fe27c0f6d2c90506bfad47d9abc98142ab6614005672",
       "uk": "7f4dc6714f0a8df5ee35fe27c0f6d2c90506bfad47d9abc98142ab6614005672",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "5b5a63d3958f04ebc21eaccdfa0a4fdf1750a788277b9023bd9f723a89ea3be5",
+      "related": "f9dcfe0e29f87a64426f3f0c0e5870a044156d5b115b935dbb0149c385069078",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "141240e81c36f68178af3db4c437b5fc5348a5226891982afc5506d2a98deb0f"
     },
