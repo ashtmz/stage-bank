@@ -4947,7 +4947,8 @@
     "note": "",
     "related": [
       "RAVENNA",
-      "SMPTE ST 2110-30"
+      "SMPTE ST 2110-30",
+      "Q-SYS"
     ],
     "regions": [
       "JP",
@@ -5085,7 +5086,8 @@
     "related": [
       "Dante",
       "ドロップアウト",
-      "フェイルオーバー"
+      "フェイルオーバー",
+      "Q-SYS"
     ],
     "regions": [
       "JP",
@@ -8049,7 +8051,8 @@
       "マルチトラック録音",
       "ダイナミックEQ",
       "マルチバンドコンプレッサー",
-      "FOH"
+      "FOH",
+      "Q-SYS"
     ],
     "regions": [
       "JP",
@@ -8511,7 +8514,8 @@
       "マトリクス",
       "ラインアレイ",
       "NADIA",
-      "SIM"
+      "SIM",
+      "Q-SYS"
     ],
     "regions": [
       "JP",
@@ -8584,6 +8588,255 @@
       {
         "label": "その他",
         "value": "816-AES3はワードクロック入力（BNC）。SIM 3バスポートは装備している場合のみ"
+      }
+    ],
+    "genre": "スピーカー・音響処理"
+  },
+  {
+    "id": "audio-qsys",
+    "name": "Q-SYS",
+    "reading": "きゅーしす",
+    "english": "QSC Q-SYS Platform",
+    "aliases": [
+      "Qシス",
+      "Q-シス",
+      "キューシス",
+      "QSYS",
+      "QSC Q-SYS",
+      "Q-SYS Core",
+      "Q-SYS Designer"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "米国QSCの、音響・映像・機器制御を1つにまとめる設備向けシステム。「Core」という本体に音の処理と操作を集め、入出力の端末・アンプ・タッチパネルなどをネットワークでつないで使う。",
+    "detail": "ひとことで言うと「建物の音と操作を1台の頭脳に集めるしくみ」。決まった形の卓やプロセッサーと違い、中身はパソコンのQ-SYS Designerで部品を並べて線で結び、自分で設計する。EQ・ディレイ・マトリクスなどの音の処理だけでなく、アナウンス放送、他社の機器の操作、タッチパネルの画面（UCI）まで同じ設計図に入れられる。できあがった設計をCoreに送ると、その内容で動く。機器同士はQ-LANという、一般的なネットワークの技術を使った方式で音を送り合い、DanteやAES67の機器ともつながる。フェーダーを触ってミックスする卓の代わりというより、卓の先にある配信・切り替え・館内の音・操作画面を受け持つ機材と考えるとわかりやすい。",
+    "usage": "劇場、スタジアム、会議場、学校、ホテルなどの常設設備で、音の振り分け、館内アナウンス、BGM、アンプの監視、タッチパネル操作をまとめるのに使う。",
+    "examples": [
+      "Coreを選ぶとき：まず必要な音声の本数で決める。ネットワークの音声が64本までの小さな部屋はCore NanoかCore 8 Flex、アナログ端子も本体に欲しい中規模はCore 24f、それ以上はServer Core（X10／X20r／X50r）。NanoとServer Coreにはアナログ音声の端子がない。",
+      "初めて組むとき：Q-SYS Designerで設計を作り、実機がないうちはエミュレートモードで動きを確かめる。現場でCoreに保存して実行すると、つながった端末にも設定が届く。",
+      "入出力を増やすとき：QIOシリーズの端末をネットワークにつなぐ。マイク／ライン、AES3、接点（GPIO）、RS232、リレーなど役割ごとに機種が分かれ、小型のものはPoEで動く。",
+      "Danteの卓とつなぐとき：今のCoreは8×8chのDanteが最初から使える（NV-32-Hを除く）。足りなければ本数を増やすライセンスを足す。QSCの事例では、10ステージそれぞれのDante対応卓を2台組のCore 110fにまとめている。",
+      "劇場の裏方で使うとき：カナダのロイヤル・シアターでは、ロビー2か所・舞台裏・客席のBGMとアナウンス、アンプの監視をQ-SYSにまとめ、FOH用と舞台裏用に別々の操作画面を作っている。",
+      "催しに合わせて切り替えるとき：Footbridge Theatreの事例では、オペレーターなしで使える「発表モード」と、卓を使う「公演モード」をタッチパネルで切り替える。dLiveの卓とは、Core 510iに追加したDanteカードを通して96kHzでつないでいる。",
+      "止められない設備のとき：Coreを2台組にし、ネットワークもLAN AとLAN Bの2系統に分ける。横浜スタジアムではCore 510iの2台組で場内の音と操作を受け持っている。"
+    ],
+    "pitfalls": [
+      "Coreの2台組は、切り替わりの間に音が切れる。自動の切り替えは約10秒、手動でも約3秒かかり、その間は端末が消音される。直っても自動では元のCoreに戻らない。一方、LAN AからLAN Bへの切り替えには待ち時間がない。",
+      "Coreを2台組にしても、本体のアナログ出力は二重にできない（Core 110f・8 Flexの公式資料）。守りたい出力はネットワーク側の端末やアンプから出す。追加ライセンスは2台とも同じものが要る。NV-32-Hは2台組にできない。",
+      "Q-SYS DesignerとCoreの版は同じでないと使えない。版を上げるときはCoreと端末が順に再起動して音が止まるので、本番のない日に行う。",
+      "Core 24fには、数日動かし続けると反応しなくなる機体があり、10.5.2で修正された。更新中（最大約10分）は電源を切らない。",
+      "Coreに最初から入っているDante（Software Dante）は48kHz固定。つなぐ相手のDanteも48kHzにそろえる。",
+      "Danteの時計の親をCoreにしたいときは、Dante ControllerのPreferred Masterではなく、Q-SYS Designer側のPTP Priorityで決める。",
+      "Q-LANとAVB（Milan）は、同じスイッチの同じVLANや共用の幹線には混ぜられない。GALAXYなどMilanの機材とは回線を分ける。",
+      "スイッチは音声の優先制御（QoS）がきちんとできるものを使い、省電力イーサネット（EEE）は切る。経由するスイッチは5台まで、できれば3台以内。",
+      "生産が終わった機種に注意する。Core 510i・610・5200は生産終了、Core 110fもDesigner 10.5で生産終了の分類になった（後継はCore 24f）。アンプのCX-Qシリーズも終了し、MPA-Q／HPA-Qが後継。メモリー2GBの古いCore 110fはDesigner 10以降で使えない。",
+      "「QSC」は会社の名前、「Q-SYS」はそのシステムの名前。QSCのスピーカーやアンプがすべてQ-SYSにつながるわけではない。"
+    ],
+    "japan": "業界紙では「Q-SYS（キューシス）」と読みが添えられている。「Q-シス」と書く資料もある。QSCの輸入代理店だった音響特機は2025年10月末で業務を終え、以降の販売とサポートはQSC Asiaの東京オフィスが担当すると案内している。2022年から扱っていたヒビノインターサウンドの取扱ブランド一覧にも、資料確認日の時点でQSCはない。",
+    "us": "Q-SYS。本体はCore、設計ソフトはQ-SYS Designerと呼ぶ。",
+    "uk": "Q-SYS。本体はCore、設計ソフトはQ-SYS Designerと呼ぶ。",
+    "note": "本数や機能は資料確認日の公式資料による。Core 110fは単独の製品ページに終了の表示がなく、Designer 10.5のリリースノートの分類に従った。以前はCoreによって操作画面やスクリプトに別ライセンスが必要だったが、Designer 10以降は不要になった。",
+    "related": [
+      "Dante",
+      "AES67",
+      "Dante冗長伝送",
+      "フェイルオーバー",
+      "マトリクス",
+      "PTP",
+      "QoS",
+      "VLAN",
+      "ネットワークスイッチ",
+      "NETGEAR M4250-40G8F-PoE+",
+      "AVB",
+      "GALAXY",
+      "dLive",
+      "パワーアンプ",
+      "タイムコード"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "Q-SYS｜Core 24f",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-24f/"
+      },
+      {
+        "label": "Q-SYS｜Core 8 Flex",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-8-flex/"
+      },
+      {
+        "label": "Q-SYS｜Core Nano",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-nano/"
+      },
+      {
+        "label": "Q-SYS｜NV-32-H (Core Capable)",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/nv-32-h-core-capable/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X10",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x10/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X20r",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x20r/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X50r",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x50r/"
+      },
+      {
+        "label": "Q-SYS｜Core Comparison Chart",
+        "url": "https://www.qsys.com/resource-files/productresources/dn/dsp_cores/q_dn_core_comparison_chart.pdf"
+      },
+      {
+        "label": "Q-SYS｜QIO Series",
+        "url": "https://www.qsys.com/products-solutions/q-sys/control-io-controllers/qio-series/"
+      },
+      {
+        "label": "Q-SYS｜CX-Q Series（生産終了の表示）",
+        "url": "https://www.qsys.com/products-solutions/q-sys/audio-network-amplifiers/cx-q-series/"
+      },
+      {
+        "label": "Q-SYS｜Discontinued Q-SYS Processors",
+        "url": "https://www.qsys.com/products-solutions/discontinued-products/q-sys-legacy-dsp/"
+      },
+      {
+        "label": "Q-SYS｜Q-SYS Designer Software",
+        "url": "https://www.qsys.com/products-solutions/q-sys/software/q-sys-designer-software/"
+      },
+      {
+        "label": "Q-SYS Help｜What's New in Q-SYS 10.5",
+        "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Installing and Updating Q-SYS Software and Firmware",
+        "url": "https://help.qsys.com/Content/Q-Sys_Designer/0015_Installing_Q-SYS.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Software Requirements",
+        "url": "https://help.qsys.com/Content/Q-SYS_Compatibility/Software_Requirements.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Compatibility by Software Version",
+        "url": "https://help.qsys.com/Content/Q-SYS_Compatibility/Hardware_Compatibility_QDS_Version.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Licensing",
+        "url": "https://help.qsys.com/content/Core_Manager/Core_Management/Licensing.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Q-SYS Redundancy",
+        "url": "https://help.qsys.com/content/Redundancy/Redundancy.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Q-SYS Core Redundancy",
+        "url": "https://help.qsys.com/Content/Redundancy/Redundancy_Core.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Clocking, Audio, Video, & Control",
+        "url": "https://help.qsys.com/Content/Networking/Clocking_Audio_Video_Control.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Network Switches & Infrastructure",
+        "url": "https://help.qsys.com/q-sys_10.0/Content/Networking/Switches_Infrastructure.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Dante Audio",
+        "url": "https://help.qsys.com/q-sys_10.3/Content/Networking/Dante_Audio.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Software Dante TX",
+        "url": "https://help.qsys.com/Content/Schematic_Library/soft_dante_output.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Other Networked Audio（AES67・AVB）",
+        "url": "https://help.qsys.com/q-sys_10.3/Content/Networking/Other_Networked_Audio.htm"
+      },
+      {
+        "label": "Q-SYS｜Royal Theatre の導入事例",
+        "url": "https://www.qsys.com/resources/news/detail/vancouver-islands-largest-performance-theatre-selects-q-sys-for-network-audio-and-control/"
+      },
+      {
+        "label": "Q-SYS｜One Night Records の導入事例",
+        "url": "https://www.qsys.com/resource-files/casestudies/q_cs_onenightrecords_case_study.pdf"
+      },
+      {
+        "label": "Q-SYS｜横浜スタジアムの導入事例",
+        "url": "https://jp.qsys.com/resources/news/detail/yokohama-stadium-hits-a-home-run-with-the-q-sys-audio-video-and-control-ecosystem/"
+      },
+      {
+        "label": "AV.technology｜Footbridge Theatre",
+        "url": "https://av.technology/case-studies/footbridge-theatre"
+      },
+      {
+        "label": "音響特機｜QSC社輸入代理店業務終了のご案内",
+        "url": "https://www.otk.co.jp/media/news/a122"
+      },
+      {
+        "label": "ヒビノインターサウンド｜QSC社、Q-SYS関連製品の国内輸入販売業務を開始（2022年）",
+        "url": "https://www.hibino-intersound.co.jp/information/6885.html"
+      },
+      {
+        "label": "ヒビノインターサウンド（取扱ブランド一覧）",
+        "url": "https://www.hibino-intersound.co.jp/"
+      },
+      {
+        "label": "tvONE｜オートメーション（「Q-シス」の表記）",
+        "url": "https://tvone.com/ja/about/creative-partnerships/automation"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-29",
+    "manufacturer": "QSC",
+    "version": "Q-SYS Designer Software 10.5.2（2026年11月19日公開、公式リリースノートで確認）",
+    "specs": [
+      {
+        "label": "Core Nano",
+        "value": "ネットワーク音声64×64、Dante最大32×32、AEC 8。アナログ音声端子なし、ハーフ1U"
+      },
+      {
+        "label": "Core 8 Flex",
+        "value": "ネットワーク音声64×64、Dante最大32×32、AEC 8。入出力を切り替えられるアナログ8、ハーフ1U"
+      },
+      {
+        "label": "Core 24f",
+        "value": "ネットワーク音声160×160、Dante最大64×64、AEC 24。アナログ24（入力8・出力8・切り替え8）、1U・5.44kg"
+      },
+      {
+        "label": "Server Core X10",
+        "value": "ネットワーク音声256×256、Dante最大128×128、AEC 64。アナログ音声端子なし、1U"
+      },
+      {
+        "label": "Server Core X20r",
+        "value": "ネットワーク音声384×384、Dante最大256×256、AEC 128。アナログ音声端子なし、電源2台、1U"
+      },
+      {
+        "label": "Server Core X50r",
+        "value": "ネットワーク音声4096×4096（10Gbps接続時。1Gbpsでは512×512）、Dante最大512×512、AEC 256。電源2台、2U"
+      },
+      {
+        "label": "NV-32-H（Core Capable）",
+        "value": "HDMIの映像端末にも小さなCoreにもなる機種。Coreとして使うとネットワーク音声64×32、Danteは別ライセンスで最大32×32"
+      },
+      {
+        "label": "本数の拡張",
+        "value": "Core NanoとCore 8 Flexは、ライセンスでネットワーク音声を128×128に増やせる"
+      },
+      {
+        "label": "遅延",
+        "value": "アナログ入力からネットワークを通ってアナログ出力まで3.17ms（初期値、5.17msまで変更可）"
+      },
+      {
+        "label": "主な周辺機器",
+        "value": "QIO（入出力端末）、TSC（タッチパネル）、MPA-Q／HPA-Q（アンプ）、NV（映像伝送）、NC（カメラ）、NS（ネットワークスイッチ）"
+      },
+      {
+        "label": "設計ソフト",
+        "value": "Q-SYS Designer（Windows 11）"
       }
     ],
     "genre": "スピーカー・音響処理"

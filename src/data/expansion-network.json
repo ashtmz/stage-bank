@@ -1579,7 +1579,8 @@
       "IPアドレス",
       "VLAN",
       "QoS",
-      "AVB"
+      "AVB",
+      "Q-SYS"
     ],
     "regions": [
       "JP",
@@ -1624,7 +1625,8 @@
       "UPS",
       "ネットワークスイッチ",
       "ドロップアウト",
-      "dLive"
+      "dLive",
+      "Q-SYS"
     ],
     "regions": [
       "JP",
@@ -2009,7 +2011,8 @@
       "SFP",
       "PTP",
       "NETGEAR M4250-26G4XF-PoE+",
-      "NETGEAR M4250-10G2F-PoE+"
+      "NETGEAR M4250-10G2F-PoE+",
+      "Q-SYS"
     ],
     "regions": [
       "JP",
@@ -2147,7 +2150,8 @@
       "Dante",
       "AVB",
       "PTP",
-      "NETGEAR M4250-10G2F-PoE+"
+      "NETGEAR M4250-10G2F-PoE+",
+      "Q-SYS"
     ],
     "regions": [
       "JP",
@@ -2275,7 +2279,8 @@
       "SFP",
       "Dante",
       "AVB",
-      "PTP"
+      "PTP",
+      "Q-SYS"
     ],
     "regions": [
       "JP",
