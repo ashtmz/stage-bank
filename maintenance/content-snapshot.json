@@ -2945,7 +2945,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "Audinateが開発するネットワークを使った音声・映像の伝送技術。対応機器間でチャンネルの接続や同期を行う。",
-    "hash": "d90f64b222d72a856289e0b28fbd2e2dd571959cff04481bcc2ff644be851cd5",
+    "hash": "569166e40667d7ba6a67dabeae23779b8853281cab14b4038070ae0ab20b9fb7",
     "fields": {
       "id": "380bee2c1f1dd296f8d82675fbeecfe69e8c6bf2efd463347f5f144803a04e46",
       "name": "aaaa28d162c9b8b5cc130e26bbcea7e7df35f2287bdf66cc736415fd017b26e8",
@@ -2960,7 +2960,7 @@
       "us": "a310478d78e7d37c042f9afae57b007deafdb92fc92dc453764d70de72a9a1c4",
       "uk": "a310478d78e7d37c042f9afae57b007deafdb92fc92dc453764d70de72a9a1c4",
       "note": "117efe09e0752e5774df0a2fc8c771747c9304257ce55c468ed22027b587d165",
-      "related": "597c1e476b1a748ba0bb9b58ba4404a2ed26c7b68ed639a654a8267e1974ed9f",
+      "related": "bdd0465e9fb89646ea9224aba6b265c782b2b1ea670944dee910e523d81f5a56",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "8500e0491e04cd873c87887128b034cefcf0bc7eb822349ef5aa95aacb68ff9f",
       "detail": "615059db4650a5c95452ba76080fa4799b98d0260434fcb2f45995ede3d9c68b",
@@ -2981,7 +2981,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "AudinateのDante AVIOアダプター。ADP-DAIはアナログのライン信号をDanteに入れ、ADP-DAOはDanteの音をアナログで出す。LANケーブル1本で電源も音も通る小さな変換器。",
-    "hash": "1afaa73ac15806fead5bac44084f6d676aa71b9a022d750abe27eb48921ba417",
+    "hash": "c91d750dc295cd14e5bcc9cef772ec22f79b76341f27135c321780c42f09aeef",
     "fields": {
       "id": "2dadaa623f9b79016775003a961fefefff715df2660326b16abf6482cb820f1d",
       "name": "6bbe410b6eadcd5d6f432444d4dfbe16dd6cf31a41a7ae62aef2a49a4a42c3f2",
@@ -2999,7 +2999,7 @@
       "us": "6e4160894da4db51d1e9c48fe911363e6078dbff15c46fb252f25261af1aa392",
       "uk": "6e4160894da4db51d1e9c48fe911363e6078dbff15c46fb252f25261af1aa392",
       "note": "6c85ba8f7f166abee84758938719f3fa8525c10b92e8f2ca83de09d568b2da35",
-      "related": "8306e4eea85ee60d954d0302f3d3538c4c33c95bed81c9cab2abc64d0011efd2",
+      "related": "ac3022e70c7b72418e512afa5c2bbf360499051d2996f56825403e1ffa773dc5",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "88a0de4b4df9ba70a950f5cd6b610b2fa1a416b41d6d21567fe1f2b3cfe57f09",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -3114,7 +3114,7 @@
     "category": "audio",
     "kind": "technology",
     "definition": "Danteで複数の音声チャンネルなどをまとめて運ぶ伝送の単位。チャンネル数とは別に、機器の送受信フロー数の上限がある。",
-    "hash": "0e6b154c2c3fb75190b7a3557b966053c23777348cb84a4d9141c2751ba7e9ad",
+    "hash": "9e5e238e0dc461924ed1a4e53feef049ef87316a41749c6073d15053cd3b91ed",
     "fields": {
       "id": "b0831fa4dbc389d663711e4fe45b24fe422093675e3ad5236497198debd6da20",
       "name": "e91a7103d893d9ae3d7ed4adc3c3f136e6d550fc14005b9185c0988c6cff590b",
@@ -3129,7 +3129,7 @@
       "us": "47f8e2a75f1ae35070f4306a1f929ffc352c4e620aa4c387870379cc77ac2553",
       "uk": "47f8e2a75f1ae35070f4306a1f929ffc352c4e620aa4c387870379cc77ac2553",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "22379c5344bb564ede0abce2d196bd00b243c4ca5e42b2f461e5e0d722592f2c",
+      "related": "d61e89d89c662d1955a4b2d4c4a381f50f9889eda5148ae09eb9827f9d24cea6",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "a196a21c9e14d6a947496ce1709a9ba71bd3aa5c9648e0defdfbf8f0d3862b9d",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
@@ -3149,12 +3149,78 @@
     ]
   },
   {
+    "id": "audio-dante-monitor",
+    "name": "Danteモニター",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "Danteのネットワークを流れる音を、その場で聴いたりメーターで見たりして確かめる機材の呼び名。LANケーブルでつなぎ、選んだチャンネルを内蔵スピーカーやヘッドホンで聴く。",
+    "hash": "30ec1c6b9448917e0321c79aae0b9bd33a454e400baa75184ee6d159f627b447",
+    "fields": {
+      "id": "138dad2d2daf81f7f3f0673ce03b56d799223a587f9431c0149e64b90a1dd68f",
+      "name": "cc693f63f06a339a0fa093fdf305fa82ef7c97459a4e15bdcee7152e436f6cf1",
+      "reading": "72e017111209346cb5835b5e241219ac71beffeb18d469e73f6e9f766728c301",
+      "english": "ac63f43415c48072ecc91934d947ca7bc2ed1df604826aa83cd31120848a2cdd",
+      "aliases": "494266cefb53df1b39669894d184786445e910e1634e25a869ce3dcb40376efe",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "95e3b841a7cec89ac9011033fbb596abd99d30beda692c13d4aa6bf72625ea81",
+      "detail": "4d6758660bd0f6c6c7007d0bc376f21eab37021c1f248bedf923e3f408fcb605",
+      "usage": "cbff85aabd9a8429d5dd76ad099bd041c51a83137f8bc4efb5451efd0d8c98fc",
+      "examples": "f4bf15bcb3b4b9229150da6240788adb0c74f42aa4b44eb5c1850ea3c7740481",
+      "pitfalls": "a9f88a6fe18c12a492c308d185638d362c32f733a22ddc1fd7411d126bc64a7c",
+      "japan": "04b4db7b9994e23387cda499fc3f8f485a549ec24d9343ddb694c1561f486c15",
+      "us": "6314993d43787fbf51b4e8171a15aea99f76ffe153d3774ea2fe35894789fd66",
+      "uk": "4c61b79c1218d80c429605fc521a44e95614e0685ae9e9d92b00cc128c6e8fe9",
+      "note": "874d7f0e8722c10dcf0b25171f255db72d266f993a67164dfa995369c13360ab",
+      "related": "6128736337796f2245ed429a29d9820437f62795799024bd89abcb3460655e8f",
+      "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
+      "sources": "71bd843d04bf06543ed879c76428385c2a0d0286855fb794995a21c11e318f1c",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "specs": "d23f2b49c43c9d92c35cc4f64c94c426aecee97649ac3a4d125b3fd9e7804e40",
+      "genre": "9a8fb17fea048ea76f7fd3e73595df02a1a998967a057f7be118f6123a58e7c5"
+    },
+    "sources": [
+      {
+        "label": "ヒビノエレクトリ｜Nixer PD Dante",
+        "url": "https://www.electori.co.jp/nixer/pd_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer RD Dante",
+        "url": "https://www.electori.co.jp/nixer/rd_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer RLC64",
+        "url": "https://www.electori.co.jp/nixer/rlc64_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer RL64〜256",
+        "url": "https://www.electori.co.jp/nixer/rl_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜PD Dante 日本語マニュアル",
+        "url": "https://www.electori.co.jp/nixer/download/PD-Dante-Manualjp-v3.00.pdf"
+      },
+      {
+        "label": "Focusrite｜RedNet AM2",
+        "url": "https://focusrite.com/products/rednet-am2"
+      },
+      {
+        "label": "Audinate｜Routing Media",
+        "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/routing_media.htm"
+      },
+      {
+        "label": "TV Tech｜Nixer RLC64（confidence monitorの用例）",
+        "url": "https://www.tvtechnology.com/news/nixer-pro-audio-launches-compact-aoip-confidence-monitor-and-mixing-unit"
+      }
+    ]
+  },
+  {
     "id": "audio-dante-redundancy",
     "name": "Dante冗長伝送",
     "category": "audio",
     "kind": "technology",
     "definition": "対応機器で同じ音声を独立した二つのネットワークへ送り、一方の経路障害に備えるDanteの仕組み。通常の二口スイッチ接続と異なる。",
-    "hash": "57c9d7388b45223a806cab9afdfbe8c73e4d715d74b8fe3235cd70f05918dfa8",
+    "hash": "c829cc3857d5fede53cc1d0c7ed02c761c97991b455ee00c7a14f60c6f6048c0",
     "fields": {
       "id": "1ef19a8b26f51d69a9456700c9d4df8a7be322437f776efe35de05b797a18126",
       "name": "75962d9836d6f0467bfa7d84351123a7dd8075b9356b8edbab349769151f1a4d",
@@ -3169,7 +3235,7 @@
       "us": "3dcbeb3b4601800e17491720e1213d06a558774886cd3c11d98b5c393b067999",
       "uk": "3dcbeb3b4601800e17491720e1213d06a558774886cd3c11d98b5c393b067999",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "0e625e038cba91b66b67da032ab1ecc564762d92c0d5441eb58bab35f072d7a8",
+      "related": "21e8b7055953e80079fc982b9aed3695cb12f710a1709bc01114be40b4767b17",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "d720773080116050aabf94f2c15488ff20329b7791bdfecb48898868032421c3",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
@@ -8954,7 +9020,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "チャンネルフェーダーより前の信号を操作側のモニターで聞く機能。客席へ出すバランスとは独立に入力確認などを行う。",
-    "hash": "4754480f56518a15c5e8a6a8f10c3b1a3d983f08ac0ce0e338aa5a4d417c71dd",
+    "hash": "7600ae7a9174e7bcf04add424e50c5129fbc5b1a5efbb994e15c73c59eed83df",
     "fields": {
       "id": "2734a55f8c93f859f721e58bfcfd1623ca710514feb9af2061157c3df04bb4dc",
       "name": "bab038ad194c2adcbe0d8105e5db9ab0f8aa67a2fc669402eea311038d900dd7",
@@ -8969,7 +9035,7 @@
       "us": "bc16fa721aba252df20a4bbaa030342377a076245729f2b751f9988846e66de8",
       "uk": "bc16fa721aba252df20a4bbaa030342377a076245729f2b751f9988846e66de8",
       "note": "d8bd61096f5eeba331dab4fab9ca8f9821d1ec2f1a1739f3aa5534b979895e2a",
-      "related": "0768d622a60cbd3553d467d60d1f631102b6cd4f2dbc80b6963ad7d7b00165a0",
+      "related": "645c60cfde133d9da02409bdf6c9da1119c0cde1866776d7b21c406c5179a45f",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "b352b6368c3944450f92bd6afd93b9de2c89db68f592af1366de762187b396b5",
       "detail": "cd46ed91fde392bb3335f5a8ba50d02374dd0f15c9fdbc09860fb3d72078138b",
@@ -11440,7 +11506,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "Danteなどで、受信チャンネルがどの送信チャンネルを受け取るかを指定する接続関係。物理ケーブルとは別の論理的な経路。",
-    "hash": "cd7651f28cd5ed6fe02242d3936ab530e7b324a4ed09eb486b52679a00467235",
+    "hash": "e81f6ca66be5b20c358a2435938b4806dc8c9b67ac11d59d6e480881cecfe056",
     "fields": {
       "id": "6319f6c0f3b0cf86a16832303b85b837589e64ae3f023b8922688cee4c2e6e8c",
       "name": "87d65ca97b82801430e1773e7ac474839444ea1c51917ca8893b9a13f7b60594",
@@ -11455,7 +11521,7 @@
       "us": "077c1e7f479ec79a967c13292cb8824156ca465917ba6cc40a48628a7daeb1d0",
       "uk": "077c1e7f479ec79a967c13292cb8824156ca465917ba6cc40a48628a7daeb1d0",
       "note": "41d2b1e7f946a1677199f623e92b1e9cce76c3a1bd9755e4e399d66814cd33a6",
-      "related": "9dbe4da448231e4dce7f3c59457a5a896284f16e04bd822874ee1af0f13599aa",
+      "related": "dc89161b1e7fab9ba8de4eb784a41eb0a6406c092c809f4be832c5d751702207",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "8500e0491e04cd873c87887128b034cefcf0bc7eb822349ef5aa95aacb68ff9f"
     },

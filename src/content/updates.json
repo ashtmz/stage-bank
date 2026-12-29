@@ -1,5 +1,154 @@
 [
   {
+    "id": "2026-12-29-02",
+    "date": "2026-12-29",
+    "title": "機材「Danteモニター」を追加",
+    "summary": "Danteのネットワークを流れる音をその場で聴いて確かめる機材「Danteモニター」を、測定機器のジャンルに追加。Nixerの各機種の違いと使い方を整理し、Dante・サブスクリプション・PFLなどの関連から行き来できるようにした。",
+    "type": "update",
+    "total": 1254,
+    "contentHash": "d7c2c076f19004fee01e647240a9445ac1afbfe95c6496e7e9c82952e65395fe",
+    "added": [
+      {
+        "id": "audio-dante-monitor",
+        "name": "Danteモニター",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Danteのネットワークを流れる音を、その場で聴いたりメーターで見たりして確かめる機材の呼び名。LANケーブルでつなぎ、選んだチャンネルを内蔵スピーカーやヘッドホンで聴く。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-dante",
+        "name": "Dante",
+        "category": "audio",
+        "kind": "term",
+        "summary": "Audinateが開発するネットワークを使った音声・映像の伝送技術。対応機器間でチャンネルの接続や同期を行う。",
+        "previousName": "Dante",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-dante-avio-analog",
+        "name": "ADP-DAI / ADP-DAO",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "AudinateのDante AVIOアダプター。ADP-DAIはアナログのライン信号をDanteに入れ、ADP-DAOはDanteの音をアナログで出す。LANケーブル1本で電源も音も通る小さな変換器。",
+        "previousName": "ADP-DAI / ADP-DAO",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-dante-flow",
+        "name": "Danteフロー",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "Danteで複数の音声チャンネルなどをまとめて運ぶ伝送の単位。チャンネル数とは別に、機器の送受信フロー数の上限がある。",
+        "previousName": "Danteフロー",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-dante-redundancy",
+        "name": "Dante冗長伝送",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "対応機器で同じ音声を独立した二つのネットワークへ送り、一方の経路障害に備えるDanteの仕組み。通常の二口スイッチ接続と異なる。",
+        "previousName": "Dante冗長伝送",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-pfl",
+        "name": "PFL",
+        "category": "audio",
+        "kind": "term",
+        "summary": "チャンネルフェーダーより前の信号を操作側のモニターで聞く機能。客席へ出すバランスとは独立に入力確認などを行う。",
+        "previousName": "PFL",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-subscription",
+        "name": "サブスクリプション",
+        "category": "audio",
+        "kind": "term",
+        "summary": "Danteなどで、受信チャンネルがどの送信チャンネルを受け取るかを指定する接続関係。物理ケーブルとは別の論理的な経路。",
+        "previousName": "サブスクリプション",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Allen & Heath｜SQ Setup",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/45947065818769-SQ-Setup"
+      },
+      {
+        "label": "Rational Acoustics｜Smaart Suite Features",
+        "url": "https://www.rationalacoustics.com/pages/smaart-suite-features"
+      },
+      {
+        "label": "Dante｜Information for Network Administrators",
+        "url": "https://www.getdante.com/wp-content/uploads/2025/12/Information-for-Network-Admins-v6.pdf"
+      },
+      {
+        "label": "Audinate｜Routing Media",
+        "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/routing_media.htm"
+      },
+      {
+        "label": "Dante｜Designing Dante Networks at Scale",
+        "url": "https://support.getdante.com/hc/en-gb/articles/6025914793119-Designing-Dante-Networks-at-Scale"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer PD Dante",
+        "url": "https://www.electori.co.jp/nixer/pd_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer RD Dante",
+        "url": "https://www.electori.co.jp/nixer/rd_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer RLC64",
+        "url": "https://www.electori.co.jp/nixer/rlc64_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer RL64〜256",
+        "url": "https://www.electori.co.jp/nixer/rl_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜PD Dante 日本語マニュアル",
+        "url": "https://www.electori.co.jp/nixer/download/PD-Dante-Manualjp-v3.00.pdf"
+      },
+      {
+        "label": "Focusrite｜RedNet AM2",
+        "url": "https://focusrite.com/products/rednet-am2"
+      },
+      {
+        "label": "TV Tech｜Nixer RLC64（confidence monitorの用例）",
+        "url": "https://www.tvtechnology.com/news/nixer-pro-audio-launches-compact-aoip-confidence-monitor-and-mixing-unit"
+      },
+      {
+        "label": "Audinate｜Dante AVIO Analog Datasheet",
+        "url": "https://www.getdante.com/docs/dante-avio-analog-datasheet"
+      },
+      {
+        "label": "Audinate｜Dante AVIO Adapters (Live)",
+        "url": "https://www.getdante.com/products/adapters/dante-avio-adapters/live/"
+      },
+      {
+        "label": "Dante Support｜Getting Started with Dante AVIO",
+        "url": "https://support.getdante.com/hc/en-gb/articles/5452636684319-Getting-Started-with-Dante-AVIO"
+      }
+    ]
+  },
+  {
     "id": "2026-12-29-01",
     "date": "2026-12-29",
     "title": "機材「Q-SYS」を追加",
