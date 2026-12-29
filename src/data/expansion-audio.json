@@ -5922,7 +5922,8 @@
     "note": "",
     "related": [
       "サブウーファー",
-      "エンドファイア"
+      "エンドファイア",
+      "VTX V25"
     ],
     "regions": [
       "JP",
@@ -8344,7 +8345,8 @@
     "related": [
       "ラインアレイ",
       "ビームステアリング（音響）",
-      "カーディオイド"
+      "カーディオイド",
+      "VTX V25"
     ],
     "regions": [
       "JP",
@@ -8389,6 +8391,151 @@
       {
         "label": "サイズ・重さ",
         "value": "L1 1,500×1,005×750mm・256kg / L1D 1,500×1,167×750mm・239kg"
+      }
+    ],
+    "genre": "スピーカー・音響処理"
+  },
+  {
+    "id": "audio-jbl-vtx-v25",
+    "name": "VTX V25",
+    "reading": "ぶいてぃーえっくすぶいにじゅうご",
+    "english": "JBL VTX V25",
+    "aliases": [
+      "V25",
+      "JBL V25",
+      "VTX-V25",
+      "V25-II",
+      "VTX V25-II",
+      "VTX V25-II-CS"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "JBL Professionalの大型ラインアレイスピーカー。縦に何台もつないで吊り、大規模なコンサートツアーや会場の常設設備で使う。初代V25は生産終了で、今の製品は改良型のV25-II。",
+    "detail": "ひとことで言うと「15インチ2発の大きな音を、高さ約41cmの箱に収めた吊りスピーカー」。1台の中に低域・中域・高域がそろう3ウェイで、横の広がりは90°。高域には、1つの筐体に振動板とボイスコイルを2組入れたD2というドライバーを3個使う。V25-IIは高域の音の通り道（ウェーブガイド）を作り直した後継で、10kHzより上の感度が約10dB上がり、遠くまで届きやすくなった。箱の寸法・重さと横の広がりは初代と同じで、初代もキットでV25-II相当に改造できる。",
+    "usage": "ツアーやフェス、ライブ会場の常設設備で、メインスピーカーとしてステージの左右に吊って使う。",
+    "examples": [
+      "設計するとき：JBLのソフトLine Array Calculator IIで、台数と箱どうしの角度を決めて客席への届き方を予測する。予測は直接音だけで、部屋の響きは入らない。",
+      "鳴らすとき：CrownのI-Tech HDシリーズのアンプに、JBLが用意した専用プリセットを読み込む。設定と操作はPerformance Managerで行う。",
+      "プリセットを選ぶとき（V25-II）：1台だけならST、4〜8台ならLT、8台以上ならXLT。",
+      "サブウーファーと組むとき（V25-II）：プリセットはV25-II 3台にS28またはG28 2台の割合を基準に作られている。つなぎ目は60Hz、80Hz、重ねて鳴らすXから選び、V25-IIとサブで同じものにそろえる。",
+      "ステージの近くまで届かせるとき（V25-II）：列の下に小型のVTX V20を専用アダプターで吊り足し、V20側は「V20 DF」プリセットにする。",
+      "国内の例：Zepp大阪ベイサイド（2017年開業）は、V25を8基、下向き用のV20を2基、サブウーファーのS28を6基で導入した。"
+    ],
+    "pitfalls": [
+      "資料に「V25」とだけあるときは、初代かV25-IIかを確かめる。箱の大きさも重さも同じだが、高域の部品が違う。",
+      "V25-IIのプリセットST・LT・XLTを、1つの列の中で混ぜない。",
+      "V25-IIとV25-II-CSは音の仕様が同じで、吊り方が違う。CSは圧縮式の吊り金具付きで、3〜4台を縦に積んだまま運べる専用台車に対応し、選べる角度も少し違う。",
+      "1台82.6kgある。吊れる台数や荷重は、この説明ではなくメーカーの資料と設計データで確認する。",
+      "V20は名前が似ているが、低域が10インチ2発の小型モデルで別の製品。"
+    ],
+    "japan": "ヒビノやサンレコは「VTX-V25」とハイフンを入れて書く。国内ではヒビノが2012年6月に発売した。ヒビノの現在の製品ページに載っているVシリーズのフルレンジはV20だけ。",
+    "us": "JBL VTX V25。2012年1月に発表された。",
+    "uk": "JBL VTX V25。",
+    "note": "2026年12月時点で、JBLの製品ページは初代V25を生産終了と表示し、V25-IIとV25-II-CSをVシリーズの製品として載せている。V25-IIの国内での扱いは確認できなかった。",
+    "related": [
+      "ラインアレイ",
+      "メインスピーカー",
+      "サブウーファー",
+      "カーディオイドサブ",
+      "パワーアンプ",
+      "クロスオーバー",
+      "speakON",
+      "L-Acoustics L1"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK"
+    ],
+    "sources": [
+      {
+        "label": "JBL Professional｜VTX V25",
+        "url": "https://jblpro.com/en-US/products/vtx-v25"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II",
+        "url": "https://jblpro.com/en-US/products/vtx-v25-ii"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II-CS",
+        "url": "https://jblpro.com/en-US/products/vtx-v25-ii-cs"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II Preset Guide（KOMORA掲載）",
+        "url": "https://komora.com/assets/files/products/acust_system/vtx/vtxv25ii/vtx_20v25-ii_20r1.4_20preset_20readme_20v1.1.pdf"
+      },
+      {
+        "label": "ヒビノ｜JBL PROFESSIONAL VTX SERIESを発売（2012年）",
+        "url": "https://marketing.hibino.co.jp/information/1829.html"
+      },
+      {
+        "label": "ヒビノ｜VTX V Series",
+        "url": "https://marketing.hibino.co.jp/jblpro/506/"
+      },
+      {
+        "label": "Mix｜VTX V25-IIの発表（2015年）",
+        "url": "https://www.mixonline.com/the-wire/harman-s-jbl-professional-vtx-v25-ii-shows-commitment-keeping-vtx-customers-cutting-edge-424349"
+      },
+      {
+        "label": "SoundTech（英国）｜VTX V25-IIの紹介",
+        "url": "https://soundtech.co.uk/professional-audio/jbl/news/harmans-jbl-professional-introduces-vtx-v25-ii"
+      },
+      {
+        "label": "SVC｜VTXシリーズの発表（2012年）",
+        "url": "https://www.svconline.com/the-wire/harman-s-jbl-professional-introduces-next-generation-vtx-line-array-series-winter-namm-2012-383304"
+      },
+      {
+        "label": "サンレコ｜音響設備ファイル Zepp大阪ベイサイド",
+        "url": "https://www.snrec.jp/entry/magazine/setsubi/64343"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-30",
+    "manufacturer": "JBL Professional",
+    "specs": [
+      {
+        "label": "販売状況",
+        "value": "V25は生産終了。V25-II、V25-II-CSはメーカーが掲載中"
+      },
+      {
+        "label": "スピーカー構成",
+        "value": "低域15インチ×2、中域8インチ×4、高域D2ドライバー×3"
+      },
+      {
+        "label": "再生帯域（-10dB）",
+        "value": "V25 35Hz〜20kHz / V25-II 35Hz〜18kHz"
+      },
+      {
+        "label": "横の広がり",
+        "value": "90°"
+      },
+      {
+        "label": "最大音圧（ピーク、V25-II）",
+        "value": "低域141dB、中域140.5dB、高域149.5dB"
+      },
+      {
+        "label": "許容入力（連続、V25）",
+        "value": "低域4,000W、中域1,400W、高域600W"
+      },
+      {
+        "label": "インピーダンス",
+        "value": "低域8Ω×2、中域8Ω、高域8Ω"
+      },
+      {
+        "label": "箱どうしの角度",
+        "value": "V25-II 0〜10°（1°きざみ） / V25-II-CS 0〜9°（10段階）"
+      },
+      {
+        "label": "吊り枠",
+        "value": "VTX V25 AFで最大24台（列の形による）。地面に積むこともできる"
+      },
+      {
+        "label": "アンプ",
+        "value": "Crown I-Tech HDシリーズ"
+      },
+      {
+        "label": "大きさ・重さ",
+        "value": "幅1,223×高さ414×奥行614mm、82.6kg"
       }
     ],
     "genre": "スピーカー・音響処理"
