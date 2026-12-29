@@ -3154,29 +3154,29 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Danteのネットワークを流れる音を、その場で聴いたりメーターで見たりして確かめる機材の呼び名。LANケーブルでつなぎ、選んだチャンネルを内蔵スピーカーやヘッドホンで聴く。",
-    "hash": "30ec1c6b9448917e0321c79aae0b9bd33a454e400baa75184ee6d159f627b447",
+    "hash": "7c4e228fed3c18113821acb47dd5fee671877f37370fdd1d6bfd3e57948a89b6",
     "fields": {
       "id": "138dad2d2daf81f7f3f0673ce03b56d799223a587f9431c0149e64b90a1dd68f",
       "name": "cc693f63f06a339a0fa093fdf305fa82ef7c97459a4e15bdcee7152e436f6cf1",
       "reading": "72e017111209346cb5835b5e241219ac71beffeb18d469e73f6e9f766728c301",
       "english": "ac63f43415c48072ecc91934d947ca7bc2ed1df604826aa83cd31120848a2cdd",
-      "aliases": "494266cefb53df1b39669894d184786445e910e1634e25a869ce3dcb40376efe",
+      "aliases": "5fcbe83bae62f5a3b13aae6afe7495531900e21a5446b20be40e49902e144a39",
       "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
       "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
       "definition": "95e3b841a7cec89ac9011033fbb596abd99d30beda692c13d4aa6bf72625ea81",
       "detail": "4d6758660bd0f6c6c7007d0bc376f21eab37021c1f248bedf923e3f408fcb605",
       "usage": "cbff85aabd9a8429d5dd76ad099bd041c51a83137f8bc4efb5451efd0d8c98fc",
-      "examples": "f4bf15bcb3b4b9229150da6240788adb0c74f42aa4b44eb5c1850ea3c7740481",
+      "examples": "ca1a8632835e16b0bf998c013079959ce62ef38b078d350f97506cdfc4f884df",
       "pitfalls": "a9f88a6fe18c12a492c308d185638d362c32f733a22ddc1fd7411d126bc64a7c",
       "japan": "04b4db7b9994e23387cda499fc3f8f485a549ec24d9343ddb694c1561f486c15",
       "us": "6314993d43787fbf51b4e8171a15aea99f76ffe153d3774ea2fe35894789fd66",
       "uk": "4c61b79c1218d80c429605fc521a44e95614e0685ae9e9d92b00cc128c6e8fe9",
       "note": "874d7f0e8722c10dcf0b25171f255db72d266f993a67164dfa995369c13360ab",
-      "related": "6128736337796f2245ed429a29d9820437f62795799024bd89abcb3460655e8f",
+      "related": "8020e1cfecb90d4cb1fff33071b2bd9e9e776785d6d34cdebad78191ef8832a0",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
-      "sources": "71bd843d04bf06543ed879c76428385c2a0d0286855fb794995a21c11e318f1c",
+      "sources": "0b5d2b1675a5e12012809ee8f6181dcc9420c8b6032251d5f0b7c8bf50f48792",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
-      "specs": "d23f2b49c43c9d92c35cc4f64c94c426aecee97649ac3a4d125b3fd9e7804e40",
+      "specs": "bd5d1fee379c9b2ac05a674cc183425c43401f5426128b3ff0847bd40d11c723",
       "genre": "9a8fb17fea048ea76f7fd3e73595df02a1a998967a057f7be118f6123a58e7c5"
     },
     "sources": [
@@ -3195,10 +3195,6 @@
       {
         "label": "ヒビノエレクトリ｜Nixer RL64〜256",
         "url": "https://www.electori.co.jp/nixer/rl_dante.php"
-      },
-      {
-        "label": "ヒビノエレクトリ｜PD Dante 日本語マニュアル",
-        "url": "https://www.electori.co.jp/nixer/download/PD-Dante-Manualjp-v3.00.pdf"
       },
       {
         "label": "Focusrite｜RedNet AM2",
@@ -8069,6 +8065,61 @@
       {
         "label": "全国公立文化施設協会・劇場用語ハンドブック",
         "url": "https://www.zenkoubun.jp/publication/pdf/afca/h25_yougo_hb2014.pdf"
+      }
+    ]
+  },
+  {
+    "id": "audio-nixer-pd-dante",
+    "name": "PD Dante",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "Nixer（英国）の持ち運べるDanteモニター。5インチのタッチ画面で最大64chの音の有無を見ながら、選んだチャンネルを内蔵スピーカーやヘッドホンで聴く。Danteのパッチ変更やテスト信号の送り出しもできる。",
+    "hash": "8c29f49c6f576a0b833a497086f6509860a55867423cabc4657ffe8765bbcab0",
+    "fields": {
+      "id": "d7751b91434a8e5254cb746bf37ada2bafc5e3dba052b2660a6f413d81f53ece",
+      "name": "711bfce20545b40aebdc0050c0e29356429292024d087f357905778e1fce2cad",
+      "reading": "72bd3e52c6c696deb158d5cd08bf4ea6ade2af831a5bbd9affaf571294889193",
+      "english": "0d436473ef4708c55d8473b918b83ad6fb17691dc630b65ff2fdd30972a57e04",
+      "aliases": "04437eda75b232ec75a77e66588b320fcc8f53be338654703bafe807367250a8",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "48546d71ad461e9cf623e9010f50cbf0c9742d6b14a1c3c4d3b4195596382c2c",
+      "detail": "3b31fb06b807fad2b6574bbeb1f9cd291931bc7b48f603ad057a4f18027c2043",
+      "usage": "38a62fa83224d911766bf091ffe0deb47e9f9efda5a00d8588c23233ac1beafb",
+      "examples": "7fcf21333cfbd885187944c41bc246cf2b600d551b6982623dc62854e8a03116",
+      "pitfalls": "223c5d0e6a5e62518ef3ef442ad820a617a52d0e0eb9e860c1075dd209c18f4f",
+      "japan": "900e79f95d279e0e833bd0a9b1385ce0fdcf05a907324bad25593a75e026a8bd",
+      "us": "a32e4d63185950028c08c42ca1c1e4839ca6085f769e8414f8b8d3d54c5b0b7f",
+      "uk": "267c6bbfb7d81011bcc8ef4a796339fda58713708d10ad3cf22be798a3d6763f",
+      "note": "39a6330448f59b5413d11b868c6dd1799c9dd7227636f3479d48889b9cbe889c",
+      "related": "0667b69e9f7f0dfb8a335644ada34a774982d740479f85df5c408f9cf68cfe36",
+      "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
+      "sources": "f5e302e60a5cecbe5c9871a13fc4370279c1571134f5c6fa7626fa4c776f10c2",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "f6d3fffe2341d3f547fecd517411008cb74b43aa895d76dfa3e3185df1ad3ef3",
+      "specs": "943023f8898c06a595a350610ce61426c26d8d405fceff0724f060b422bd5169",
+      "genre": "9a8fb17fea048ea76f7fd3e73595df02a1a998967a057f7be118f6123a58e7c5"
+    },
+    "sources": [
+      {
+        "label": "Nixer Pro Audio｜PD Series",
+        "url": "https://nixerproaudio.com/products/pd-series"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer PD Dante",
+        "url": "https://www.electori.co.jp/nixer/pd_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜PD Dante 日本語マニュアル v3.00",
+        "url": "https://www.electori.co.jp/nixer/download/PD-Dante-Manualjp-v3.00.pdf"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer アクセサリー",
+        "url": "https://www.electori.co.jp/nixer/acc.php"
+      },
+      {
+        "label": "Markertek｜Nixer PD DANTE",
+        "url": "https://www.markertek.com/product/npa-pddante/nixer-pd-dante-portable-dante-diagnostic-tool-and-audio-monitor"
       }
     ]
   },
