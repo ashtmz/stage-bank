@@ -5087,7 +5087,8 @@
       "Dante",
       "ドロップアウト",
       "フェイルオーバー",
-      "Q-SYS"
+      "Q-SYS",
+      "Danteモニター"
     ],
     "regions": [
       "JP",
@@ -5134,7 +5135,8 @@
     "note": "",
     "related": [
       "ユニキャスト",
-      "マルチキャスト"
+      "マルチキャスト",
+      "Danteモニター"
     ],
     "regions": [
       "JP",
@@ -8951,6 +8953,125 @@
     "genre": "測定機器"
   },
   {
+    "id": "audio-dante-monitor",
+    "name": "Danteモニター",
+    "reading": "だんてもにたー",
+    "english": "Dante monitor / Dante confidence monitor",
+    "aliases": [
+      "ダンテモニター",
+      "Danteモニタリングツール",
+      "Dante confidence monitor",
+      "Nixer PD Dante",
+      "Nixer RD Dante",
+      "Nixer RLC64",
+      "Nixer RL64"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "Danteのネットワークを流れる音を、その場で聴いたりメーターで見たりして確かめる機材の呼び名。LANケーブルでつなぎ、選んだチャンネルを内蔵スピーカーやヘッドホンで聴く。",
+    "detail": "ひとことで言うと「LANの中の音に当てる聴診器」。Danteの音はLANケーブルを通るので、アナログ線のようにヘッドホンを直接さして聴くことはできない。Danteモニターを同じネットワークにつなげば、卓を触らずに、どのチャンネルに音が来ているかを耳と目で確かめられる。代表的なのはNixerの製品で、手のひらサイズのPD Dante、2UラックのRD Dante、1UラックのRLC64とRL64〜256がある。どれも多チャンネルのメーターとスピーカー、ヘッドホン端子を1台にまとめている。2chだけを聴くFocusrite RedNet AM2のような小型機もある。",
+    "usage": "ステージラック・卓・録音機などをDanteでつないだ現場で、音がどこまで届いているかを切り分けるときに使う。",
+    "examples": [
+      "初めてつなぐとき（PD Dante）：PoE対応スイッチにLANケーブルでつなぐか、USBで給電する。Dante Controllerに本体が出てきたら、聴きたいチャンネルを本体の入力へパッチする。",
+      "パソコンがないとき（PD Dante）：本体のDanteメニューからも、送り元とチャンネルを選んでパッチできる。",
+      "音が来ないとき：送り側のチャンネルをモニターで受けてみる。モニターで聴こえれば送り側は生きているので、受け側の機器やパッチを疑う。",
+      "次々に聴き比べるとき（PD Dante）：Listenモードにすると、触ったチャンネルだけがL/Rから出る。Mixモードなら複数を混ぜて聴ける。",
+      "音を出して確かめるとき（PD Dante・RD Dante）：内蔵のテスト信号（サイン波、ピンクノイズなど）をDanteへ送り、受け側の機器まで届くかを見る。",
+      "置き場所で選ぶとき：持ち歩いて点検するならPD Dante、ラックに入れて見張るならRD Dante・RLC64・RL64〜256。"
+    ],
+    "pitfalls": [
+      "つないだだけでは音は出ない。ほかのDante機器と同じく、聴きたいチャンネルを受けるパッチ（サブスクリプション）がいる。",
+      "モニターも受信機の1台として数えられる。ユニキャストでは受け手ごとに送り側のフローを使うので、送り先の多い機器ではフロー数の上限に気をつける。",
+      "サンプリング周波数が合わないチャンネルは受けられない。96kHzでは、PD Dante・RD Dante・RLC64で受けられる数が64chから32chに減る。",
+      "演奏者への返しに使うモニタースピーカーや、イヤーモニターのことではない。",
+      "Dante入力の付いたスピーカー（Fostex 6301DTなど）も、海外の販売店では「Dante monitor」と呼ばれることがある。こちらは音を出すのが役目で、多チャンネルのメーターやチャンネル選びの機能を持つ確認用の機材とは別物。",
+      "RLC64とRL64〜256にはDante版とRavenna版があり、買うときに選ぶ。"
+    ],
+    "japan": "国内代理店のヒビノエレクトリは、Nixer PD DanteとRD Danteを「Danteモニター」、シリーズ全体を「Danteモニタリングツール」と紹介している。",
+    "us": "Dante confidence monitor、Dante monitoring toolなどと呼ぶ。",
+    "uk": "confidence monitorなどと呼ぶ（Nixerは英国のメーカー）。",
+    "note": "特定の1製品の名前ではなく、機材の種類の呼び名としてまとめた。仕様は2026年12月時点の国内代理店とメーカーのページによる。国内価格は確認できなかった。",
+    "related": [
+      "Dante",
+      "サブスクリプション",
+      "Danteフロー",
+      "PFL",
+      "Dante冗長伝送",
+      "AES67",
+      "RAVENNA",
+      "PoE",
+      "ADP-DAI / ADP-DAO"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK"
+    ],
+    "sources": [
+      {
+        "label": "ヒビノエレクトリ｜Nixer PD Dante",
+        "url": "https://www.electori.co.jp/nixer/pd_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer RD Dante",
+        "url": "https://www.electori.co.jp/nixer/rd_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer RLC64",
+        "url": "https://www.electori.co.jp/nixer/rlc64_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer RL64〜256",
+        "url": "https://www.electori.co.jp/nixer/rl_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜PD Dante 日本語マニュアル",
+        "url": "https://www.electori.co.jp/nixer/download/PD-Dante-Manualjp-v3.00.pdf"
+      },
+      {
+        "label": "Focusrite｜RedNet AM2",
+        "url": "https://focusrite.com/products/rednet-am2"
+      },
+      {
+        "label": "Audinate｜Routing Media",
+        "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/routing_media.htm"
+      },
+      {
+        "label": "TV Tech｜Nixer RLC64（confidence monitorの用例）",
+        "url": "https://www.tvtechnology.com/news/nixer-pro-audio-launches-compact-aoip-confidence-monitor-and-mixing-unit"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-29",
+    "specs": [
+      {
+        "label": "PD Dante（持ち運び）",
+        "value": "64ch（96kHzは32ch）、173×106×34mm・0.5kg、PoEまたはUSB給電"
+      },
+      {
+        "label": "RD Dante（2Uラック）",
+        "value": "64ch（96kHzは32ch）、25W×2のスピーカー、7.5kg、DC 24V"
+      },
+      {
+        "label": "RLC64（1Uラック）",
+        "value": "64ch（96kHzは32ch）、奥行120mm・2.0kg、PoEまたはDC 24V"
+      },
+      {
+        "label": "RL64〜256（1Uラック）",
+        "value": "64〜256ch（96kHzは最大128ch）、奥行210mm・3.0kg、DC 24V"
+      },
+      {
+        "label": "音の出口（Nixer共通）",
+        "value": "内蔵スピーカー、ヘッドホン、アナログライン、AES"
+      },
+      {
+        "label": "RedNet AM2（Focusrite）",
+        "value": "2ch、ヘッドホンとXLRライン出力、PoEまたはDC 12V"
+      }
+    ],
+    "genre": "測定機器"
+  },
+  {
     "id": "audio-dvs-pro",
     "name": "Dante Virtual Soundcard PRO",
     "reading": "だんてばーちゃるさうんどかーどぷろ",
@@ -10160,7 +10281,8 @@
       "PoE",
       "ラインレベル",
       "dBu",
-      "Tio1608-D"
+      "Tio1608-D",
+      "Danteモニター"
     ],
     "regions": [
       "JP",
