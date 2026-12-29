@@ -1,5 +1,470 @@
 [
   {
+    "id": "2026-12-29-01",
+    "date": "2026-12-29",
+    "title": "機材「Q-SYS」を追加",
+    "summary": "QSCの音響・映像・制御システムQ-SYSを、Coreの選び方、周辺機器、2台組の注意点、Dante・AVBとの関係を含めて1項目にまとめ、関連する10項目からつないだ。",
+    "type": "update",
+    "total": 1253,
+    "contentHash": "fed88191ea618b1f9480ff8907de028cf26ecba2191ba93827e11c1e7d4a767d",
+    "added": [
+      {
+        "id": "audio-qsys",
+        "name": "Q-SYS",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "米国QSCの、音響・映像・機器制御を1つにまとめる設備向けシステム。「Core」という本体に音の処理と操作を集め、入出力の端末・アンプ・タッチパネルなどをネットワークでつないで使う。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-aes67-term",
+        "name": "AES67",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "高性能な音声ストリーミングをIPネットワークで相互運用するための規格。既存の複数方式が共通して扱える条件を定める。",
+        "previousName": "AES67",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-allen-heath-dlive",
+        "name": "dLive",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Allen & Heathの大型デジタルミキサーのシリーズ。フェーダーの付いた操作卓（サーフェス）と、音の処理とマイク入力を受け持つラック（MixRack）が別々になっていて、好きな組み合わせで1つの卓として使う。",
+        "previousName": "dLive",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-dante",
+        "name": "Dante",
+        "category": "audio",
+        "kind": "term",
+        "summary": "Audinateが開発するネットワークを使った音声・映像の伝送技術。対応機器間でチャンネルの接続や同期を行う。",
+        "previousName": "Dante",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-dante-redundancy",
+        "name": "Dante冗長伝送",
+        "category": "audio",
+        "kind": "technology",
+        "summary": "対応機器で同じ音声を独立した二つのネットワークへ送り、一方の経路障害に備えるDanteの仕組み。通常の二口スイッチ接続と異なる。",
+        "previousName": "Dante冗長伝送",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-galileo-galaxy",
+        "name": "GALAXY",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Meyer Soundのスピーカー用プロセッサー。卓からの信号を受けて、スピーカーごとに音量・ディレイ・EQを整えて送り出す。音声はMilan（AVB）のネットワークでも受け渡しできる。",
+        "previousName": "GALAXY",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "network-failover",
+        "name": "フェイルオーバー",
+        "category": "network",
+        "kind": "technology",
+        "summary": "使っている系統が止まったとき、待っていた予備の系統へ機器が自動で切り替えて動き続けること。予備を持つこと（冗長）そのものではなく、予備へ移る動きを指す。",
+        "previousName": "フェイルオーバー",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "network-netgear-m4250-10g2f",
+        "name": "NETGEAR M4250-10G2F-PoE+",
+        "category": "network",
+        "kind": "equipment",
+        "summary": "NETGEARのAV向けスイッチM4250シリーズの小型機。1Gポート10口（うち8口がPoE+）と1GのSFP 2口を持ち、Danteなどの設定をプリセットで選べる。",
+        "previousName": "NETGEAR M4250-10G2F-PoE+",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "network-netgear-m4250-26g4xf",
+        "name": "NETGEAR M4250-26G4XF-PoE+",
+        "category": "network",
+        "kind": "equipment",
+        "summary": "AV機器をつなぐことを前提に作られた、NETGEARのPoE+スイッチ。PoE+の1Gポート24口に加えて、10GのSFP+を4口持ち、Danteなどの設定をプリセットで選べる。",
+        "previousName": "NETGEAR M4250-26G4XF-PoE+",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "network-netgear-m4250-40g8f",
+        "name": "NETGEAR M4250-40G8F-PoE+",
+        "category": "network",
+        "kind": "equipment",
+        "summary": "AV機器をつなぐことを前提に作られた、NETGEARの48ポートのネットワークスイッチ。40ポートからPoE+で給電でき、Danteなどの設定をプリセットで選べる。",
+        "previousName": "NETGEAR M4250-40G8F-PoE+",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "network-switch",
+        "name": "ネットワークスイッチ",
+        "category": "network",
+        "kind": "technology",
+        "summary": "複数の Ethernet 機器を接続し、フレームを適切なポートへ転送する装置。映像スイッチャーとは役割が異なる。",
+        "previousName": "ネットワークスイッチ",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Dante｜Information for Network Administrators",
+        "url": "https://www.getdante.com/wp-content/uploads/2025/12/Information-for-Network-Admins-v6.pdf"
+      },
+      {
+        "label": "Audio Engineering Society｜AES67",
+        "url": "https://aes.org/publications/standards-store/?id=140"
+      },
+      {
+        "label": "Allen & Heath｜SMPTE ST 2110",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/23638561086353-SMPTE-ST-2110"
+      },
+      {
+        "label": "Audinate｜Routing Media",
+        "url": "https://dev.audinate.com/GA/dante-controller/userguide/webhelp/content/routing_media.htm"
+      },
+      {
+        "label": "Allen & Heath｜dLive 製品ページ",
+        "url": "https://www.allen-heath.com/hardware/dlive/"
+      },
+      {
+        "label": "Allen & Heath｜dLive Surfaces",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/dlive-surfaces/"
+      },
+      {
+        "label": "Allen & Heath｜dLive MixRacks",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/dlive-mixracks/"
+      },
+      {
+        "label": "Allen & Heath｜DM64 RackUltraFX Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2025/03/DM64U-Datasheet.pdf"
+      },
+      {
+        "label": "Allen & Heath｜CDM32 RackUltraFX Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2025/03/CDM32U-Datasheet.pdf"
+      },
+      {
+        "label": "Allen & Heath｜CDM64 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/CDM64-Datasheet-1.pdf"
+      },
+      {
+        "label": "Allen & Heath｜S7000 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/S7000-Datasheet-2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜S3000 Datasheet",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/S3000-Datasheet-2.pdf"
+      },
+      {
+        "label": "Allen & Heath｜C Class Surface Getting Started Guide",
+        "url": "https://www.allen-heath.com/content/uploads/2023/07/AP10826_3-dLive-C-Surface-Getting-Started-Guide-Issue-3.pdf"
+      },
+      {
+        "label": "Allen & Heath｜DM MixRack Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/40720010325649-DM-MixRack-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜CDM MixRack Getting Started Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/40573243722641-CDM-MixRack-Getting-Started-Guide"
+      },
+      {
+        "label": "Allen & Heath｜dLive Connection Troubleshooter",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/4402900151185-dLive-Connection-Troubleshooter"
+      },
+      {
+        "label": "Allen & Heath｜dLive Brochure",
+        "url": "https://www.allen-heath.com/content/uploads/2023/05/AH-dLive-Brochure-19-AP11271_2-Web.pdf"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：MixRack Setup",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39799812963729-MixRack-Setup"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：I/O",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39794622496145-I-O"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Scenes",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39796743431697-Scenes"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Multi-Surface",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39826563650065-Multi-Surface"
+      },
+      {
+        "label": "Allen & Heath｜dLive Reference Guide：Shows / Utility",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/39822377006865-Shows-Utility"
+      },
+      {
+        "label": "Allen & Heath｜DX & GX System Guide",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/48830893970193-DX-GX-System-Guide"
+      },
+      {
+        "label": "Allen & Heath｜RackUltra FX Card",
+        "url": "https://www.allen-heath.com/hardware/dlive-series/rackultra-fx/card/"
+      },
+      {
+        "label": "Allen & Heath｜dLive Firmware Release Notes V2.12",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/42059219284753-dLive-Firmware-Release-Notes-Firmware-Version-2-12"
+      },
+      {
+        "label": "ヒビノインターサウンド｜dLive",
+        "url": "https://www.hibino-intersound.co.jp/allen-heath/84/"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY",
+        "url": "https://meyersound.com/product/galileo-galaxy/"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY Network Platform",
+        "url": "https://docs.meyersound.com/products/en/galileo-galaxy-network-platform.html"
+      },
+      {
+        "label": "Meyer Sound｜GALAXY Enclosures and I/O",
+        "url": "https://docs.meyersound.com/products/en/galaxy-enclosures-and-i-o.html"
+      },
+      {
+        "label": "Meyer Sound｜Datasheet — Galileo GALAXY 816",
+        "url": "https://docs-prod.meyersound.com/products/en/datasheet---galileo-galaxy-816.html"
+      },
+      {
+        "label": "Meyer Sound｜User Guide — Galileo GALAXY",
+        "url": "https://docs.meyersound.com/products/en/user-guide---galileo-galaxy.html"
+      },
+      {
+        "label": "Meyer Sound｜Low-Mid Beam Control",
+        "url": "https://docs.meyersound.com/products/en/low-mid-beam-control.html"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY 発表（2016年）",
+        "url": "https://meyersound.com/news/galileo-galaxy-infocomm"
+      },
+      {
+        "label": "Q-SYS｜Core 24f",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-24f/"
+      },
+      {
+        "label": "Q-SYS｜Core 8 Flex",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-8-flex/"
+      },
+      {
+        "label": "Q-SYS｜Core Nano",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-nano/"
+      },
+      {
+        "label": "Q-SYS｜NV-32-H (Core Capable)",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/nv-32-h-core-capable/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X10",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x10/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X20r",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x20r/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X50r",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x50r/"
+      },
+      {
+        "label": "Q-SYS｜Core Comparison Chart",
+        "url": "https://www.qsys.com/resource-files/productresources/dn/dsp_cores/q_dn_core_comparison_chart.pdf"
+      },
+      {
+        "label": "Q-SYS｜QIO Series",
+        "url": "https://www.qsys.com/products-solutions/q-sys/control-io-controllers/qio-series/"
+      },
+      {
+        "label": "Q-SYS｜CX-Q Series（生産終了の表示）",
+        "url": "https://www.qsys.com/products-solutions/q-sys/audio-network-amplifiers/cx-q-series/"
+      },
+      {
+        "label": "Q-SYS｜Discontinued Q-SYS Processors",
+        "url": "https://www.qsys.com/products-solutions/discontinued-products/q-sys-legacy-dsp/"
+      },
+      {
+        "label": "Q-SYS｜Q-SYS Designer Software",
+        "url": "https://www.qsys.com/products-solutions/q-sys/software/q-sys-designer-software/"
+      },
+      {
+        "label": "Q-SYS Help｜What's New in Q-SYS 10.5",
+        "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Installing and Updating Q-SYS Software and Firmware",
+        "url": "https://help.qsys.com/Content/Q-Sys_Designer/0015_Installing_Q-SYS.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Software Requirements",
+        "url": "https://help.qsys.com/Content/Q-SYS_Compatibility/Software_Requirements.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Compatibility by Software Version",
+        "url": "https://help.qsys.com/Content/Q-SYS_Compatibility/Hardware_Compatibility_QDS_Version.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Licensing",
+        "url": "https://help.qsys.com/content/Core_Manager/Core_Management/Licensing.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Q-SYS Redundancy",
+        "url": "https://help.qsys.com/content/Redundancy/Redundancy.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Q-SYS Core Redundancy",
+        "url": "https://help.qsys.com/Content/Redundancy/Redundancy_Core.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Clocking, Audio, Video, & Control",
+        "url": "https://help.qsys.com/Content/Networking/Clocking_Audio_Video_Control.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Network Switches & Infrastructure",
+        "url": "https://help.qsys.com/q-sys_10.0/Content/Networking/Switches_Infrastructure.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Dante Audio",
+        "url": "https://help.qsys.com/q-sys_10.3/Content/Networking/Dante_Audio.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Software Dante TX",
+        "url": "https://help.qsys.com/Content/Schematic_Library/soft_dante_output.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Other Networked Audio（AES67・AVB）",
+        "url": "https://help.qsys.com/q-sys_10.3/Content/Networking/Other_Networked_Audio.htm"
+      },
+      {
+        "label": "Q-SYS｜Royal Theatre の導入事例",
+        "url": "https://www.qsys.com/resources/news/detail/vancouver-islands-largest-performance-theatre-selects-q-sys-for-network-audio-and-control/"
+      },
+      {
+        "label": "Q-SYS｜One Night Records の導入事例",
+        "url": "https://www.qsys.com/resource-files/casestudies/q_cs_onenightrecords_case_study.pdf"
+      },
+      {
+        "label": "Q-SYS｜横浜スタジアムの導入事例",
+        "url": "https://jp.qsys.com/resources/news/detail/yokohama-stadium-hits-a-home-run-with-the-q-sys-audio-video-and-control-ecosystem/"
+      },
+      {
+        "label": "AV.technology｜Footbridge Theatre",
+        "url": "https://av.technology/case-studies/footbridge-theatre"
+      },
+      {
+        "label": "音響特機｜QSC社輸入代理店業務終了のご案内",
+        "url": "https://www.otk.co.jp/media/news/a122"
+      },
+      {
+        "label": "ヒビノインターサウンド｜QSC社、Q-SYS関連製品の国内輸入販売業務を開始（2022年）",
+        "url": "https://www.hibino-intersound.co.jp/information/6885.html"
+      },
+      {
+        "label": "ヒビノインターサウンド（取扱ブランド一覧）",
+        "url": "https://www.hibino-intersound.co.jp/"
+      },
+      {
+        "label": "tvONE｜オートメーション（「Q-シス」の表記）",
+        "url": "https://tvone.com/ja/about/creative-partnerships/automation"
+      },
+      {
+        "label": "Yamaha｜ネットワーク設計",
+        "url": "https://usa.yamaha.com/products/contents/proaudio/docs/dante_network_design_guide/101_network_switches.html"
+      },
+      {
+        "label": "NIST CSRC｜Glossary: failover",
+        "url": "https://csrc.nist.gov/glossary/term/failover"
+      },
+      {
+        "label": "Audinate｜Redundant Networks（Dante Domain Manager）",
+        "url": "https://dev.audinate.com/GA/ddm/userguide/webhelp/content/redundant_networks.htm"
+      },
+      {
+        "label": "Meyer Sound｜Network Configurations",
+        "url": "https://docs.meyersound.com/products/en/network-configurations.html"
+      },
+      {
+        "label": "iConnectivity｜Creating a Redundant Playback Rig with PlayAUDIO1U",
+        "url": "https://www.iconnectivity.com/blog/creating-a-redundant-playback-rig-with-playaudio1u"
+      },
+      {
+        "label": "Shure｜AXT400 User Guide",
+        "url": "https://www.manualslib.com/manual/1767623/Shure-Axt400.html"
+      },
+      {
+        "label": "AWS Elemental MediaLive｜SMPTE 2022-7",
+        "url": "https://docs.aws.amazon.com/medialive/latest/ug/multicast-2022-7.html"
+      },
+      {
+        "label": "NETGEAR｜M4250-40G8F-PoE+ (GSM4248P) 製品ページ",
+        "url": "https://www.netgear.com/business/wired/switches/fully-managed/gsm4248p/"
+      },
+      {
+        "label": "NETGEAR｜M4250 Datasheet",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_Datasheet.pdf"
+      },
+      {
+        "label": "NETGEAR｜M4250 Installation Guide",
+        "url": "https://www.downloads.netgear.com/files/GDC/M4250/M4250_IG_EN.pdf"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Series port and PoE configurations",
+        "url": "https://kb.netgear.com/000064904/NETGEAR-AV-Line-of-Fully-Managed-Switches-M4250-Series"
+      },
+      {
+        "label": "NETGEAR KB｜Updating M4250 firmware using the AV UI",
+        "url": "https://kb.netgear.com/000062309/How-do-I-update-the-firmware-on-my-M4250-using-the-AV-UI"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Firmware Version 13.0.7.7",
+        "url": "https://kb.netgear.com/000071694/M4250H-Firmware-Version-13-0-7-7"
+      },
+      {
+        "label": "NETGEAR｜Installing the Engage Controller",
+        "url": "https://www.downloads.netgear.com/files/GDC/Managed_Switches/Documents/Installing-the-Engage-Controller.pdf"
+      },
+      {
+        "label": "NETGEAR｜M4250-26G4XF-PoE+ (GSM4230PX) 製品ページ",
+        "url": "https://www.netgear.com/uk/business/wired/switches/fully-managed/gsm4230px/"
+      },
+      {
+        "label": "NETGEAR｜GSM4212P 製品ページ（日本）",
+        "url": "https://www.netgear.com/jp/business/wired/switches/fully-managed/gsm4212p/"
+      },
+      {
+        "label": "NETGEAR｜M4250-10G2F-PoE+ (GSM4212P) 製品ページ",
+        "url": "https://www.netgear.com/be/business/wired/switches/fully-managed/gsm4212p/"
+      },
+      {
+        "label": "NETGEAR KB｜M4250 Firmware Version 13.0.7.7",
+        "url": "https://kb.netgear.com/000071693/M4250-Firmware-Version-13-0-7-7"
+      }
+    ]
+  },
+  {
     "id": "2026-12-28-03",
     "date": "2026-12-28",
     "title": "ミレニア（Millennia HV-3シリーズ）を機材に追加",

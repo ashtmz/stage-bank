@@ -351,7 +351,7 @@
     "category": "audio",
     "kind": "technology",
     "definition": "高性能な音声ストリーミングをIPネットワークで相互運用するための規格。既存の複数方式が共通して扱える条件を定める。",
-    "hash": "3a51fac64e6a82043f48d5e63c00b8193a5adf288f02d37ed6c0eb20386ce085",
+    "hash": "7599bd3760cbaef4bd3c4040719fedc958f73fff857cb43b2c2e1f84a5c4d4ac",
     "fields": {
       "id": "d2038ea9b7432f06a335489778ee701ae71d047ef9b141b88979bcb7a037cb6d",
       "name": "20596f96fd49e928fe9d224986edff6ce53e34f4c87710bae799ab7028e75eec",
@@ -366,7 +366,7 @@
       "us": "d84453e9fe3091e2af535ed3ae0406f0c379c7d85ad83c9173472b1545f2debd",
       "uk": "d84453e9fe3091e2af535ed3ae0406f0c379c7d85ad83c9173472b1545f2debd",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "19ec9dd99e26715352a840c94d73e8a7efb713ce82719866cc611abdb4b9bd32",
+      "related": "34be698ea1a3d221b0d62492351aaecaea17c5b9e9ffd5d507fe41f74ecad98c",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "fdcd08d0a83ad19e03a4f06f560c425f7b276db51adedcbed099321923e73854",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
@@ -507,7 +507,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Allen & Heathの大型デジタルミキサーのシリーズ。フェーダーの付いた操作卓（サーフェス）と、音の処理とマイク入力を受け持つラック（MixRack）が別々になっていて、好きな組み合わせで1つの卓として使う。",
-    "hash": "90f2e338bbf8607191ddb2cd47e90845ca982a8bc91e78cd495976b69d14497d",
+    "hash": "60f7b786af4dd6595f69df467df5f6dad60e6b938cebece017478e45f1bd2494",
     "fields": {
       "id": "da9ad31f274a0679ab261fe2a26e61ac667660e1cac298169eb3716c322d3214",
       "name": "01f2a6d1d41eab8dce85e2941b110e533c3faf258225e99d017dcddd2b39e9f4",
@@ -525,7 +525,7 @@
       "us": "667744d89679640fd10bac019bdfef872640e653e8f894ea7d5cfdf249a7cdcc",
       "uk": "9d2081b6767a72bf2183dfefa234fc94c7d3c69f04ee1246fb9f54a660345fd9",
       "note": "db6162aa935ac4ad196e41059d37b3522b9da57777a5f956dbdd63d6099371ce",
-      "related": "12240f534d9b868c0df473d0f50a63ad73f7f6e63947141c9bde08fe697b45e8",
+      "related": "d321a0bfd60bf07b864635f3a416eec5c488362eccd398b21ca8c34bfe593794",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "63402e0b22bcc31ebe454aa051f741bd85bbcdd2c18bea1aa3842daeee383971",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -2945,7 +2945,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "Audinateが開発するネットワークを使った音声・映像の伝送技術。対応機器間でチャンネルの接続や同期を行う。",
-    "hash": "055efead968729656a7c6eae61c2e71cb600980747e2a7fee47874d4d942f867",
+    "hash": "d90f64b222d72a856289e0b28fbd2e2dd571959cff04481bcc2ff644be851cd5",
     "fields": {
       "id": "380bee2c1f1dd296f8d82675fbeecfe69e8c6bf2efd463347f5f144803a04e46",
       "name": "aaaa28d162c9b8b5cc130e26bbcea7e7df35f2287bdf66cc736415fd017b26e8",
@@ -2960,7 +2960,7 @@
       "us": "a310478d78e7d37c042f9afae57b007deafdb92fc92dc453764d70de72a9a1c4",
       "uk": "a310478d78e7d37c042f9afae57b007deafdb92fc92dc453764d70de72a9a1c4",
       "note": "117efe09e0752e5774df0a2fc8c771747c9304257ce55c468ed22027b587d165",
-      "related": "1078b3e067afb7db34ec6a5acbbaebcfa48174237a5848355504390483b989bb",
+      "related": "597c1e476b1a748ba0bb9b58ba4404a2ed26c7b68ed639a654a8267e1974ed9f",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "8500e0491e04cd873c87887128b034cefcf0bc7eb822349ef5aa95aacb68ff9f",
       "detail": "615059db4650a5c95452ba76080fa4799b98d0260434fcb2f45995ede3d9c68b",
@@ -3154,7 +3154,7 @@
     "category": "audio",
     "kind": "technology",
     "definition": "対応機器で同じ音声を独立した二つのネットワークへ送り、一方の経路障害に備えるDanteの仕組み。通常の二口スイッチ接続と異なる。",
-    "hash": "5a3c3a38a73623d40fbaf0a136bb8a96122884aa7dbcae4190f952e4d90651ed",
+    "hash": "57c9d7388b45223a806cab9afdfbe8c73e4d715d74b8fe3235cd70f05918dfa8",
     "fields": {
       "id": "1ef19a8b26f51d69a9456700c9d4df8a7be322437f776efe35de05b797a18126",
       "name": "75962d9836d6f0467bfa7d84351123a7dd8075b9356b8edbab349769151f1a4d",
@@ -3169,7 +3169,7 @@
       "us": "3dcbeb3b4601800e17491720e1213d06a558774886cd3c11d98b5c393b067999",
       "uk": "3dcbeb3b4601800e17491720e1213d06a558774886cd3c11d98b5c393b067999",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "38b355c5b06f5bb49ef5181e19e03cdcf80f657a8730c0035459e9ba99b5621d",
+      "related": "0e625e038cba91b66b67da032ab1ecc564762d92c0d5441eb58bab35f072d7a8",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "d720773080116050aabf94f2c15488ff20329b7791bdfecb48898868032421c3",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
@@ -5222,7 +5222,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Meyer Soundのスピーカー用プロセッサー。卓からの信号を受けて、スピーカーごとに音量・ディレイ・EQを整えて送り出す。音声はMilan（AVB）のネットワークでも受け渡しできる。",
-    "hash": "ed75eed86a2bf904d5839dfe66bf951f5524d39ca7988452d7c600198212a503",
+    "hash": "053a5a74a94e397449355095b733ae5798f434213d026c10ed985dc63be67d58",
     "fields": {
       "id": "79fdc780063fc42df71ad18be26a183930a9ebe3022a7dd55e0f9610663f109d",
       "name": "cf2e1bca22286ba51f895f9d2b32b6b23fb623d0fc67898e8d2059c0f6ac3dbd",
@@ -5240,7 +5240,7 @@
       "us": "ce7307dbadb6ceeb26c850026dfa3f06ec1af7ef0f01834ccf18ed52b181c8c5",
       "uk": "ce7307dbadb6ceeb26c850026dfa3f06ec1af7ef0f01834ccf18ed52b181c8c5",
       "note": "1dc0fa84c75f9a3991dd6aee0aba654ececf48365d5c6d964338814d3b0f17f3",
-      "related": "0ea5abf09f8abb325bfc454245e5e0a79cc4c9b0d9c1cf18ee465027e5c8b39e",
+      "related": "8852c7d423ddba59d13ac0b0c9cd9d8ea62ecdb67d733932cb3521964cf66909",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "c396ce2f2af2e6d8102fb4ac372a39e057330fbb47ab08c385455e21ab338036",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -9516,6 +9516,170 @@
       {
         "label": "ヤマハ｜Equalization",
         "url": "https://hub.yamaha.com/proaudio/livesound/eq/"
+      }
+    ]
+  },
+  {
+    "id": "audio-qsys",
+    "name": "Q-SYS",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "米国QSCの、音響・映像・機器制御を1つにまとめる設備向けシステム。「Core」という本体に音の処理と操作を集め、入出力の端末・アンプ・タッチパネルなどをネットワークでつないで使う。",
+    "hash": "aee3407755895a8551f3931fdeee6777bd266b3f28a3abf61df39e68918c0304",
+    "fields": {
+      "id": "1d7f00aee721fc7606e3ae45ea965ae1941c9622e846357618765bfcc257a11d",
+      "name": "cc31af0ced9de519dfd47534522a7321355434f76ffcb3fc177af2d322d210fc",
+      "reading": "b282676d6bfa6c007dab0b22ead1e0ccb7179567f03633d592049fea85a6f81d",
+      "english": "1f589fdc19f577a34f1e05ef3574548eb8d7ee9cb11f99a31549d4b477c99ad9",
+      "aliases": "9800b902689cc1bd4758ad20bcc0354811cf5781ae7bc1f72463baf40fceaeff",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "052ec2a97d7016fcd0747081648d534117c6f7f7a9834e98f4ee10ed0363bda3",
+      "detail": "940f513aae6e167f1162ea4cf119b817391fa5ae747d4c42a8604d7062f5b7f9",
+      "usage": "726058eace2a2ea3df362b7877374abeab038f1415d03d6b39abaad60e31ac91",
+      "examples": "c83d42031d5ef72841865c62af18ba06dd64055ef9ebf6f347e3191e4f821aed",
+      "pitfalls": "5c927b7f78c91f0d5a3a3b67c3867667e0fe8e18b61b8ce2adc256dda0936650",
+      "japan": "baa1771cace3203bc2cce25ce400f5aaea39e44ae5038277ce76417a1870e8b4",
+      "us": "bbc20783aeeda6bb1b713574717af63567cee2b66961b37691a8b609848e83b5",
+      "uk": "bbc20783aeeda6bb1b713574717af63567cee2b66961b37691a8b609848e83b5",
+      "note": "42988b6417b906a65707282d971307a630dac89deba697d7ad83950cb7173bb1",
+      "related": "88c71099f83637da27c435b593518eabe3ca618300b36b5f18b43b662ab8ee98",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "ecd3a510d0821bc5efd22f0a1009dccef46f154fe4988b454ee87a439022f314",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "2a78808b99ef109df2e88683ea95ec29bb49af42d3291c8d9cdcd1e362e0154e",
+      "version": "4455409ff1dd1d079882d4b47523aef7059ea2fdae8d1447620fa86fd53323b2",
+      "specs": "337dfc845970a8560f0b9550641d41003a52f4fda6b95567c8b3f6cb525aa5e6",
+      "genre": "55b8a42cdc84dd961d625f53d2121bc81fcdaf01f2f6dbb4b378dcbfe242e1d6"
+    },
+    "sources": [
+      {
+        "label": "Q-SYS｜Core 24f",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-24f/"
+      },
+      {
+        "label": "Q-SYS｜Core 8 Flex",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-8-flex/"
+      },
+      {
+        "label": "Q-SYS｜Core Nano",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-nano/"
+      },
+      {
+        "label": "Q-SYS｜NV-32-H (Core Capable)",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/nv-32-h-core-capable/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X10",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x10/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X20r",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x20r/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X50r",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x50r/"
+      },
+      {
+        "label": "Q-SYS｜Core Comparison Chart",
+        "url": "https://www.qsys.com/resource-files/productresources/dn/dsp_cores/q_dn_core_comparison_chart.pdf"
+      },
+      {
+        "label": "Q-SYS｜QIO Series",
+        "url": "https://www.qsys.com/products-solutions/q-sys/control-io-controllers/qio-series/"
+      },
+      {
+        "label": "Q-SYS｜CX-Q Series（生産終了の表示）",
+        "url": "https://www.qsys.com/products-solutions/q-sys/audio-network-amplifiers/cx-q-series/"
+      },
+      {
+        "label": "Q-SYS｜Discontinued Q-SYS Processors",
+        "url": "https://www.qsys.com/products-solutions/discontinued-products/q-sys-legacy-dsp/"
+      },
+      {
+        "label": "Q-SYS｜Q-SYS Designer Software",
+        "url": "https://www.qsys.com/products-solutions/q-sys/software/q-sys-designer-software/"
+      },
+      {
+        "label": "Q-SYS Help｜What's New in Q-SYS 10.5",
+        "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Installing and Updating Q-SYS Software and Firmware",
+        "url": "https://help.qsys.com/Content/Q-Sys_Designer/0015_Installing_Q-SYS.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Software Requirements",
+        "url": "https://help.qsys.com/Content/Q-SYS_Compatibility/Software_Requirements.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Compatibility by Software Version",
+        "url": "https://help.qsys.com/Content/Q-SYS_Compatibility/Hardware_Compatibility_QDS_Version.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Licensing",
+        "url": "https://help.qsys.com/content/Core_Manager/Core_Management/Licensing.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Q-SYS Redundancy",
+        "url": "https://help.qsys.com/content/Redundancy/Redundancy.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Q-SYS Core Redundancy",
+        "url": "https://help.qsys.com/Content/Redundancy/Redundancy_Core.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Clocking, Audio, Video, & Control",
+        "url": "https://help.qsys.com/Content/Networking/Clocking_Audio_Video_Control.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Network Switches & Infrastructure",
+        "url": "https://help.qsys.com/q-sys_10.0/Content/Networking/Switches_Infrastructure.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Dante Audio",
+        "url": "https://help.qsys.com/q-sys_10.3/Content/Networking/Dante_Audio.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Software Dante TX",
+        "url": "https://help.qsys.com/Content/Schematic_Library/soft_dante_output.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Other Networked Audio（AES67・AVB）",
+        "url": "https://help.qsys.com/q-sys_10.3/Content/Networking/Other_Networked_Audio.htm"
+      },
+      {
+        "label": "Q-SYS｜Royal Theatre の導入事例",
+        "url": "https://www.qsys.com/resources/news/detail/vancouver-islands-largest-performance-theatre-selects-q-sys-for-network-audio-and-control/"
+      },
+      {
+        "label": "Q-SYS｜One Night Records の導入事例",
+        "url": "https://www.qsys.com/resource-files/casestudies/q_cs_onenightrecords_case_study.pdf"
+      },
+      {
+        "label": "Q-SYS｜横浜スタジアムの導入事例",
+        "url": "https://jp.qsys.com/resources/news/detail/yokohama-stadium-hits-a-home-run-with-the-q-sys-audio-video-and-control-ecosystem/"
+      },
+      {
+        "label": "AV.technology｜Footbridge Theatre",
+        "url": "https://av.technology/case-studies/footbridge-theatre"
+      },
+      {
+        "label": "音響特機｜QSC社輸入代理店業務終了のご案内",
+        "url": "https://www.otk.co.jp/media/news/a122"
+      },
+      {
+        "label": "ヒビノインターサウンド｜QSC社、Q-SYS関連製品の国内輸入販売業務を開始（2022年）",
+        "url": "https://www.hibino-intersound.co.jp/information/6885.html"
+      },
+      {
+        "label": "ヒビノインターサウンド（取扱ブランド一覧）",
+        "url": "https://www.hibino-intersound.co.jp/"
+      },
+      {
+        "label": "tvONE｜オートメーション（「Q-シス」の表記）",
+        "url": "https://tvone.com/ja/about/creative-partnerships/automation"
       }
     ]
   },
@@ -24469,7 +24633,7 @@
     "category": "network",
     "kind": "technology",
     "definition": "使っている系統が止まったとき、待っていた予備の系統へ機器が自動で切り替えて動き続けること。予備を持つこと（冗長）そのものではなく、予備へ移る動きを指す。",
-    "hash": "21268207eb27ac1cb10ab457c3b7e7873516af4afad17300d125bd0041229845",
+    "hash": "29521c99b5c5ca70889f378cfa9b33e88990c83298a6d12486d4b9e69c15c284",
     "fields": {
       "id": "1c52355050ed47e017d6eb5a82cfe19501791c0dfcb27863a8be32a72c14bdd1",
       "name": "18e103460fd1e6fb7b7f885f5805d56b5520e28c34309327fefaab942b209813",
@@ -24484,7 +24648,7 @@
       "us": "cd0a90873386e1f8c1ae3f37bd111fb2b4f60ec1e80dfcc7cce31b385935bcfe",
       "uk": "cd0a90873386e1f8c1ae3f37bd111fb2b4f60ec1e80dfcc7cce31b385935bcfe",
       "note": "c21ddd2d57a6ab29a9decea11ce2abc34fb20c4631530cd21bdbecef0a425907",
-      "related": "5762b0a1a7a7a545f26a4c1b517ea4a1dccdf663d430027304504b80c134f8f0",
+      "related": "cf7b2db0f26191c6d49e345d5664bf3f6708d628dece5729ea040bfd2678134c",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "eb41aeb1f16e0ef1b0f2bff80bb78c0d4fa8d53b638c28ee259974ba67fd21e7",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca",
@@ -25037,7 +25201,7 @@
     "category": "network",
     "kind": "equipment",
     "definition": "NETGEARのAV向けスイッチM4250シリーズの小型機。1Gポート10口（うち8口がPoE+）と1GのSFP 2口を持ち、Danteなどの設定をプリセットで選べる。",
-    "hash": "5b72800146e774a36b88196e99f2ed72d00ff2448d3ec7f68d2073b729eb3ad7",
+    "hash": "01d15bab32116838375dc047ca3f054464588cdb3c9e2735677dcfcb347643e7",
     "fields": {
       "id": "540961890b4fb9eb254f426e1926ddc61b27f3371354e6280314a65eda6851ae",
       "name": "6ad40f5537f605579b3f58a6f7f88609af72138f19a09741051b5341bac6b2f7",
@@ -25055,7 +25219,7 @@
       "us": "eccaa4e717f2f72fc32e4113d6d4e7c62f437aa3d07d32af1b87cd4e5509f9b0",
       "uk": "eccaa4e717f2f72fc32e4113d6d4e7c62f437aa3d07d32af1b87cd4e5509f9b0",
       "note": "5559333aab9b7c50a03eeeb4f6976f70823ba85684ae41ff869de3364e22807b",
-      "related": "758fedfe7d01eeeeed84e5748f20de51686b0839b79f823414de391c94e0b8f7",
+      "related": "9fb14cd7b10fc018d47999153d9cde015693dbc10ddb7e6a64ccac0032295614",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "28ecc0fde7a07b0655831046d19b3e2eae7e692496eb2c8ea08f12cca5579a43",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -25101,7 +25265,7 @@
     "category": "network",
     "kind": "equipment",
     "definition": "AV機器をつなぐことを前提に作られた、NETGEARのPoE+スイッチ。PoE+の1Gポート24口に加えて、10GのSFP+を4口持ち、Danteなどの設定をプリセットで選べる。",
-    "hash": "d5af33bc88f8c1bafb6814e90b9704fb89db10a58f872debd6772c3856378ad0",
+    "hash": "f1922d96d6006fc13df896a2878663539a2373a9f7d42d8619bb38baec811a15",
     "fields": {
       "id": "8e65dbba473eb0980ea40b90690aceecff6a6138d8b4e73324c984dc0c38c64a",
       "name": "36972a89dce437ad44a2c5dca56ceef1dbc1e8decf55b0ce6151a3c688ef80c2",
@@ -25119,7 +25283,7 @@
       "us": "60a53a12138b66f78c26db546d6947f80d613ccbf6baecadb7bf908cb6dcfba5",
       "uk": "60a53a12138b66f78c26db546d6947f80d613ccbf6baecadb7bf908cb6dcfba5",
       "note": "7f4f9e234d8abbe1b72196079ceb119b01a09c2d0987f04ee661ab5b664401cc",
-      "related": "3f76eee4d16bb89cffb342a84ca8ee45eaf222a8582a5601cd4d1864371c933e",
+      "related": "62888879badd04b735faf88507808e226479947963a4e651c4658a517512cc10",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "df50eaada8224ec3ef9e459b6413ce2774caaa872274637a96ea9134e74f3425",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -25153,7 +25317,7 @@
     "category": "network",
     "kind": "equipment",
     "definition": "AV機器をつなぐことを前提に作られた、NETGEARの48ポートのネットワークスイッチ。40ポートからPoE+で給電でき、Danteなどの設定をプリセットで選べる。",
-    "hash": "62fd7aa21e67e60bb21c3ff9d30529a6a01758ef8e881d67f1bf208e256f4448",
+    "hash": "f17fd2716438c86428284450d09299fda369e1a5e0cf13e06ec855a270fe7b10",
     "fields": {
       "id": "2c8ff405327aeaef9428a085636b62a337415649e14be56296344e35bcb2556c",
       "name": "f0dca9f5e33888fdfb5230cf249d4230fd88d58c70c134128ed82720ddb48d93",
@@ -25171,7 +25335,7 @@
       "us": "6f860a4cee4e3c3c679c133b33f62f011849b23868178cf43f7e0a7977844cba",
       "uk": "6f860a4cee4e3c3c679c133b33f62f011849b23868178cf43f7e0a7977844cba",
       "note": "ad15681cac70665a6e7d5a3d2296fcf6e2c4b3998abfcf5dcba4f0fa6ae49d7d",
-      "related": "2b07f20cb6cb74a225a2c07d988e99ec64574019b582ca076a0ed10a7cc80df8",
+      "related": "6a6ea61b20851c4373ad577523dfa66743fb96892c5ae51695cdeca380104b8d",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "ee4d82775a80b68a99bd625c714e6382bc56df584b0fc3d388341ee35fa33100",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -25764,7 +25928,7 @@
     "category": "network",
     "kind": "technology",
     "definition": "複数の Ethernet 機器を接続し、フレームを適切なポートへ転送する装置。映像スイッチャーとは役割が異なる。",
-    "hash": "01b5769ae3256cca35cfb09e2eab2e840ed34c9c9b0460f1bdfc09c596241e73",
+    "hash": "b7c4bbbf9721f662edea2e28990f4ce56cd280b2629bb70e02b4f4d8520457c1",
     "fields": {
       "id": "16e545f127109451346ba4603afbebb4ee00955f19282142281faeb0a74d2182",
       "name": "94efbad3c3ac197418393d9ad20b39c4092b5d3f552139f68b3a088161f29e2a",
@@ -25782,7 +25946,7 @@
       "us": "d48cb20f790262c082c4cebd456d8d796d2a0c5848a0253ad1c5ece72c602975",
       "uk": "d48cb20f790262c082c4cebd456d8d796d2a0c5848a0253ad1c5ece72c602975",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "f70832555bb703b364c72a86fcfee18e4f7d441aa30066b4be90468844bab2cc",
+      "related": "b875457fd1ef692db36a9f33adde375d5cee4a7a69f35489f3b112e7e107d01d",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "6ddd144051d01098a4c6fa0a57984bbf19914e5f9ce9141e4190233992b288f9",
       "kind": "340a0c256abdc73f18e650691fbcf736797cea7812ad2e6425daa2ac9f6a6aca"
