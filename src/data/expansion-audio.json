@@ -8961,7 +8961,6 @@
       "ダンテモニター",
       "Danteモニタリングツール",
       "Dante confidence monitor",
-      "Nixer PD Dante",
       "Nixer RD Dante",
       "Nixer RLC64",
       "Nixer RL64"
@@ -8972,12 +8971,11 @@
     "detail": "ひとことで言うと「LANの中の音に当てる聴診器」。Danteの音はLANケーブルを通るので、アナログ線のようにヘッドホンを直接さして聴くことはできない。Danteモニターを同じネットワークにつなげば、卓を触らずに、どのチャンネルに音が来ているかを耳と目で確かめられる。代表的なのはNixerの製品で、手のひらサイズのPD Dante、2UラックのRD Dante、1UラックのRLC64とRL64〜256がある。どれも多チャンネルのメーターとスピーカー、ヘッドホン端子を1台にまとめている。2chだけを聴くFocusrite RedNet AM2のような小型機もある。",
     "usage": "ステージラック・卓・録音機などをDanteでつないだ現場で、音がどこまで届いているかを切り分けるときに使う。",
     "examples": [
-      "初めてつなぐとき（PD Dante）：PoE対応スイッチにLANケーブルでつなぐか、USBで給電する。Dante Controllerに本体が出てきたら、聴きたいチャンネルを本体の入力へパッチする。",
-      "パソコンがないとき（PD Dante）：本体のDanteメニューからも、送り元とチャンネルを選んでパッチできる。",
+      "初めてつなぐとき：Danteと同じネットワークにつなぎ、Dante Controllerで聴きたいチャンネルをモニターの入力へパッチする。",
       "音が来ないとき：送り側のチャンネルをモニターで受けてみる。モニターで聴こえれば送り側は生きているので、受け側の機器やパッチを疑う。",
-      "次々に聴き比べるとき（PD Dante）：Listenモードにすると、触ったチャンネルだけがL/Rから出る。Mixモードなら複数を混ぜて聴ける。",
-      "音を出して確かめるとき（PD Dante・RD Dante）：内蔵のテスト信号（サイン波、ピンクノイズなど）をDanteへ送り、受け側の機器まで届くかを見る。",
-      "置き場所で選ぶとき：持ち歩いて点検するならPD Dante、ラックに入れて見張るならRD Dante・RLC64・RL64〜256。"
+      "聴き方を選ぶとき（PD Dante・RD Dante）：触ったチャンネルだけを聴くモードと、複数を混ぜて聴くモードを切り替える。",
+      "音を出して確かめるとき（PD Dante・RD Dante）：内蔵のテスト信号をDanteへ送り、受け側の機器まで届くかを見る。",
+      "置き場所で選ぶとき：持ち歩いて点検するならPD Dante、ラックに入れて見張るならRD Dante・RLC64・RL64〜256。PD Danteの操作は「PD Dante」の項目にまとめた。"
     ],
     "pitfalls": [
       "つないだだけでは音は出ない。ほかのDante機器と同じく、聴きたいチャンネルを受けるパッチ（サブスクリプション）がいる。",
@@ -8992,6 +8990,7 @@
     "uk": "confidence monitorなどと呼ぶ（Nixerは英国のメーカー）。",
     "note": "特定の1製品の名前ではなく、機材の種類の呼び名としてまとめた。仕様は2026年12月時点の国内代理店とメーカーのページによる。国内価格は確認できなかった。",
     "related": [
+      "PD Dante",
       "Dante",
       "サブスクリプション",
       "Danteフロー",
@@ -9025,10 +9024,6 @@
         "url": "https://www.electori.co.jp/nixer/rl_dante.php"
       },
       {
-        "label": "ヒビノエレクトリ｜PD Dante 日本語マニュアル",
-        "url": "https://www.electori.co.jp/nixer/download/PD-Dante-Manualjp-v3.00.pdf"
-      },
-      {
         "label": "Focusrite｜RedNet AM2",
         "url": "https://focusrite.com/products/rednet-am2"
       },
@@ -9046,7 +9041,7 @@
     "specs": [
       {
         "label": "PD Dante（持ち運び）",
-        "value": "64ch（96kHzは32ch）、173×106×34mm・0.5kg、PoEまたはUSB給電"
+        "value": "64ch（96kHzは32ch）、0.5kg、PoEまたはUSB給電"
       },
       {
         "label": "RD Dante（2Uラック）",
@@ -9067,6 +9062,125 @@
       {
         "label": "RedNet AM2（Focusrite）",
         "value": "2ch、ヘッドホンとXLRライン出力、PoEまたはDC 12V"
+      }
+    ],
+    "genre": "測定機器"
+  },
+  {
+    "id": "audio-nixer-pd-dante",
+    "name": "PD Dante",
+    "reading": "ぴーでぃーだんて",
+    "english": "Nixer PD Dante",
+    "aliases": [
+      "Nixer PD Dante",
+      "PDダンテ",
+      "NIX00522"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "Nixer（英国）の持ち運べるDanteモニター。5インチのタッチ画面で最大64chの音の有無を見ながら、選んだチャンネルを内蔵スピーカーやヘッドホンで聴く。Danteのパッチ変更やテスト信号の送り出しもできる。",
+    "detail": "ひとことで言うと「Danteの点検に必要なことを、手のひらサイズの1台にまとめた道具」。聴く・見るだけでなく、ほかのDante機器どうしのパッチの追加と削除、機器名やサンプリング周波数の変更、テスト信号の送り出しまで本体だけでできる。電源はPoEかUSBなので、スイッチの空きポートにつなぐだけでも、モバイルバッテリーでも動く。同じ形で、Ravenna用のPD RavennaとMilan用のPD Milanもある。",
+    "usage": "仕込みやトラブルのとき、袖やラックの前でDanteの音がどこまで来ているかを確かめるのに使う。",
+    "examples": [
+      "初めてつなぐとき：LANケーブルをPrimaryのポートにさす。PoEのないスイッチならUSBでも給電する。画面左上の「P」が緑になればネットワークにつながっている。",
+      "聴きたい音を決めるとき：Dante Controllerか本体のDanteメニューで、聴きたいチャンネルを本体の入力へパッチする。",
+      "1本ずつ聴いて回るとき：Listenモードにする。チャンネルを触るたびに前の選択が外れ、今触ったものだけがL/Rから出る。",
+      "何本か混ぜて聴くとき：Mixモードにして、チャンネルごとにLとRへ割り当てる。",
+      "パソコンなしでパッチするとき：Danteメニューで送り側の機器に「Src」、受け側に「Dst」を選び、「Set Routing」からチャンネルを選んで「Route」を押す。",
+      "受け側まで届くか試すとき：内蔵のサイン波やピンクノイズをDanteへ送り、卓やアンプの入力で確かめる。",
+      "同じ現場に何度も行くとき：パッチと表示の設定を8つまで保存でき、電源を入れたときに自動で呼び出すこともできる。"
+    ],
+    "pitfalls": [
+      "見るだけの道具ではなく、本番中のネットワークのパッチや設定も変えられる。触らせたくないときは4桁のPINでロックしておく。",
+      "USB給電は1.5Aが必要。パソコンのUSBポートでは足りないことがあるので、付属のケーブルと、出力に余裕のある電源やバッテリーを使う。",
+      "Primary・Secondaryの2ポートは、スイッチとして使う設定と冗長用の設定を切り替える。冗長の設定では、2つを別々のネットワークにつなぐ。",
+      "96kHzで受けられるのは32chまで。AES67モードにすると48kHzに固定される。",
+      "内蔵スピーカーは低い音が苦手で、200Hzより下のテスト信号はほとんど聞こえない。",
+      "ラインとAESの出力は本体に直接XLRがなく、D-Sub 15ピンの変換ケーブルを使う。",
+      "2UラックのRD Danteは別の製品。スピーカーが大きく、電源はPoEではなくDC 24V。"
+    ],
+    "japan": "「PD Dante」と書く。国内代理店はヒビノエレクトリで、「Danteポータブルモニター」として紹介している。",
+    "us": "Nixer PD Dante。portable Dante diagnostic tool & audio monitorとして販売されている。",
+    "uk": "Nixer PD Dante。メーカーはportable monitoring and diagnostic / test toolと説明している。",
+    "note": "使い方は日本語マニュアルv3.00による。国内価格と、v3.00より新しいファームウェアがあるかは確認できなかった。",
+    "related": [
+      "Danteモニター",
+      "Dante",
+      "サブスクリプション",
+      "Dante冗長伝送",
+      "PFL",
+      "AES67",
+      "PoE",
+      "AES3",
+      "ピンクノイズ",
+      "Milan"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK"
+    ],
+    "sources": [
+      {
+        "label": "Nixer Pro Audio｜PD Series",
+        "url": "https://nixerproaudio.com/products/pd-series"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer PD Dante",
+        "url": "https://www.electori.co.jp/nixer/pd_dante.php"
+      },
+      {
+        "label": "ヒビノエレクトリ｜PD Dante 日本語マニュアル v3.00",
+        "url": "https://www.electori.co.jp/nixer/download/PD-Dante-Manualjp-v3.00.pdf"
+      },
+      {
+        "label": "ヒビノエレクトリ｜Nixer アクセサリー",
+        "url": "https://www.electori.co.jp/nixer/acc.php"
+      },
+      {
+        "label": "Markertek｜Nixer PD DANTE",
+        "url": "https://www.markertek.com/product/npa-pddante/nixer-pd-dante-portable-dante-diagnostic-tool-and-audio-monitor"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-29",
+    "manufacturer": "Nixer Pro Audio",
+    "specs": [
+      {
+        "label": "聴ける数",
+        "value": "64ch（48kHz）／32ch（96kHz）"
+      },
+      {
+        "label": "Dante",
+        "value": "44.1〜96kHz、16/24/32bit、AES67・Dante Domain Manager対応"
+      },
+      {
+        "label": "LAN",
+        "value": "1Gbps×2（スイッチ／冗長を切り替え）"
+      },
+      {
+        "label": "音の出口",
+        "value": "スピーカー（2W×2）、3.5mmヘッドホン、ライン出力とAES出力（D-Sub 15ピン）"
+      },
+      {
+        "label": "音の入口",
+        "value": "3.5mmステレオライン、ヘッドセットのマイク、AES（D-Sub 15ピン）。どれもDanteへ送れる"
+      },
+      {
+        "label": "テスト信号",
+        "value": "サイン波・矩形波・三角波・バースト・ホワイトノイズ・ピンクノイズ（50Hz〜10kHz）"
+      },
+      {
+        "label": "電源",
+        "value": "PoE（13W）またはUSB（1.5A）。両方つなぐと片方が落ちても動く"
+      },
+      {
+        "label": "大きさ・重さ",
+        "value": "幅173×奥行106×高さ34mm、0.5kg"
+      },
+      {
+        "label": "付属品（国内のパッケージ）",
+        "value": "バッグ、D-Sub 15ピンの変換ケーブル、卓上スタンド"
       }
     ],
     "genre": "測定機器"
