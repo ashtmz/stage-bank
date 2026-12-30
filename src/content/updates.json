@@ -1,5 +1,194 @@
 [
   {
+    "id": "2026-12-30-03",
+    "date": "2026-12-30",
+    "title": "VTX A12（JBL）を機材に追加",
+    "summary": "JBLのラインアレイスピーカーVTX A12を、横の広がりが違うA12WやV25との違い、組み方とあわせて機材ページに追加しました。",
+    "type": "update",
+    "total": 1257,
+    "contentHash": "160f038e584803ee789af2cd6f8cc35f536b5ad173b8a625b04690d0371e56a9",
+    "added": [
+      {
+        "id": "audio-jbl-vtx-a12",
+        "name": "VTX A12",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "JBL Professionalの12インチ2発のラインアレイスピーカー。縦に何台もつないで吊り、中〜大規模のツアーや会場の常設設備で使う。横の広がりが90°のA12と、120°のA12Wがある。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-frontfill",
+        "name": "フロントフィル",
+        "category": "audio",
+        "kind": "term",
+        "summary": "メインスピーカーだけでは届きにくい客席前方を補うスピーカー。主系統と音量や音の到達時間を合わせて設計する。",
+        "previousName": "フロントフィル",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-jbl-vtx-v25",
+        "name": "VTX V25",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "JBL Professionalの大型ラインアレイスピーカー。縦に何台もつないで吊り、大規模なコンサートツアーや会場の常設設備で使う。初代V25は生産終了で、今の製品は改良型のV25-II。",
+        "previousName": "VTX V25",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-l1-system",
+        "name": "L-Acoustics L1",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "L-Acousticsの大規模公演用ラインソース（吊りスピーカー）システム。遠くを受け持つL1と、最下段で近くまで届かせるL1Dを組み合わせる。",
+        "previousName": "L-Acoustics L1",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-line-array",
+        "name": "ラインアレイ",
+        "category": "audio",
+        "kind": "term",
+        "summary": "複数のスピーカーユニットや筐体を列状に配置して、相互の干渉を含めた指向性を設計するスピーカー構成。",
+        "previousName": "ラインアレイ",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-main",
+        "name": "メインスピーカー",
+        "category": "audio",
+        "kind": "term",
+        "summary": "客席へ主な音を届けるスピーカー系統。左右構成、中央構成など会場により異なり、補助スピーカーと組み合わせて使う。",
+        "previousName": "メインスピーカー",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-subwoofer",
+        "name": "サブウーファー",
+        "category": "audio",
+        "kind": "term",
+        "summary": "低い周波数帯域の再生を主に担当するスピーカー。メイン系統と帯域を分担し、設置や時間・極性の関係が再生に影響する。",
+        "previousName": "サブウーファー",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "ヤマハ｜Using DSP, Part 1: Powered Loudspeakers",
+        "url": "https://hub.yamaha.com/proaudio/livesound/using-dsp-part-1-powered-loudspeakers/"
+      },
+      {
+        "label": "Allen & Heath｜SQ+ Routing",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/46600488459025-SQ-Routing"
+      },
+      {
+        "label": "ヤマハ｜Loudspeakers",
+        "url": "https://usa.yamaha.com/products/contents/proaudio/loudspeakers/index.html"
+      },
+      {
+        "label": "L-Acoustics｜L1 System",
+        "url": "https://l-acoustics.com/products/l1-system/"
+      },
+      {
+        "label": "JBL Professional｜VTX V25",
+        "url": "https://jblpro.com/en-US/products/vtx-v25"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II",
+        "url": "https://jblpro.com/en-US/products/vtx-v25-ii"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II-CS",
+        "url": "https://jblpro.com/en-US/products/vtx-v25-ii-cs"
+      },
+      {
+        "label": "JBL Professional｜VTX V25-II Preset Guide（KOMORA掲載）",
+        "url": "https://komora.com/assets/files/products/acust_system/vtx/vtxv25ii/vtx_20v25-ii_20r1.4_20preset_20readme_20v1.1.pdf"
+      },
+      {
+        "label": "ヒビノ｜JBL PROFESSIONAL VTX SERIESを発売（2012年）",
+        "url": "https://marketing.hibino.co.jp/information/1829.html"
+      },
+      {
+        "label": "ヒビノ｜VTX V Series",
+        "url": "https://marketing.hibino.co.jp/jblpro/506/"
+      },
+      {
+        "label": "Mix｜VTX V25-IIの発表（2015年）",
+        "url": "https://www.mixonline.com/the-wire/harman-s-jbl-professional-vtx-v25-ii-shows-commitment-keeping-vtx-customers-cutting-edge-424349"
+      },
+      {
+        "label": "SoundTech（英国）｜VTX V25-IIの紹介",
+        "url": "https://soundtech.co.uk/professional-audio/jbl/news/harmans-jbl-professional-introduces-vtx-v25-ii"
+      },
+      {
+        "label": "SVC｜VTXシリーズの発表（2012年）",
+        "url": "https://www.svconline.com/the-wire/harman-s-jbl-professional-introduces-next-generation-vtx-line-array-series-winter-namm-2012-383304"
+      },
+      {
+        "label": "サンレコ｜音響設備ファイル Zepp大阪ベイサイド",
+        "url": "https://www.snrec.jp/entry/magazine/setsubi/64343"
+      },
+      {
+        "label": "JBL Professional｜VTX A12",
+        "url": "https://jblpro.com/en-US/products/vtx-a12"
+      },
+      {
+        "label": "JBL Professional｜VTX A12W",
+        "url": "https://jblpro.com/en-US/products/vtx-a12w"
+      },
+      {
+        "label": "JBL Professional｜VTX A12の発表（2017年）",
+        "url": "https://jblpro.com/en-US/news/harman-professional-solutions-leads-the-industry-forward-with-the-jbl-vtx-a12-line-array-loudspeaker"
+      },
+      {
+        "label": "JBL Professional｜VTX A12 User Manual（Knight Sound & Lighting掲載）",
+        "url": "https://goknight.com/content/documentation/VTX%20A12%20User%20Manual%20-%201000297494D-EN.pdf"
+      },
+      {
+        "label": "ヒビノ｜VTX-A12を発売（2017年）",
+        "url": "https://marketing.hibino.co.jp/information/3821.html"
+      },
+      {
+        "label": "ヒビノ｜VTX-A12 / VTX-A12W",
+        "url": "https://marketing.hibino.co.jp/jblpro/3839.html"
+      },
+      {
+        "label": "ヒビノ｜VTX A Seriesの特長",
+        "url": "https://marketing.hibino.co.jp/jblpro/4324.html"
+      },
+      {
+        "label": "ヒビノ｜KDDI維新ホールの導入事例",
+        "url": "https://marketing.hibino.co.jp/cases/case110/"
+      },
+      {
+        "label": "Lighting&Sound America｜VTX A12の技術レビュー",
+        "url": "https://www.lightingandsoundamerica.com/reprint/JBLVTXA12.pdf"
+      },
+      {
+        "label": "Live Design｜VTX A12Wの紹介（2017年）",
+        "url": "https://www.livedesignonline.com/sound/ldi-new-product-jbl-vtx-a12w-line-array-loudspeaker"
+      },
+      {
+        "label": "HARMAN｜VTX B35の発表（2026年）",
+        "url": "https://pro.harman.com/news/jbl-professional-expands-vtx-series-with-debut-of-b35-cardioid-subwoofers"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-02",
     "date": "2026-12-30",
     "title": "VTX V25（JBL）を機材に追加",
