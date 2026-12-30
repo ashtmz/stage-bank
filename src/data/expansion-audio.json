@@ -8346,7 +8346,8 @@
       "ラインアレイ",
       "ビームステアリング（音響）",
       "カーディオイド",
-      "VTX V25"
+      "VTX V25",
+      "VTX A12"
     ],
     "regions": [
       "JP",
@@ -8440,7 +8441,8 @@
       "パワーアンプ",
       "クロスオーバー",
       "speakON",
-      "L-Acoustics L1"
+      "L-Acoustics L1",
+      "VTX A12"
     ],
     "regions": [
       "JP",
@@ -8536,6 +8538,168 @@
       {
         "label": "大きさ・重さ",
         "value": "幅1,223×高さ414×奥行614mm、82.6kg"
+      }
+    ],
+    "genre": "スピーカー・音響処理"
+  },
+  {
+    "id": "audio-jbl-vtx-a12",
+    "name": "VTX A12",
+    "reading": "ぶいてぃーえっくすえーじゅうに",
+    "english": "JBL VTX A12",
+    "aliases": [
+      "A12",
+      "JBL A12",
+      "VTX-A12",
+      "A12W",
+      "VTX A12W",
+      "VTX-A12W"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "JBL Professionalの12インチ2発のラインアレイスピーカー。縦に何台もつないで吊り、中〜大規模のツアーや会場の常設設備で使う。横の広がりが90°のA12と、120°のA12Wがある。",
+    "detail": "ひとことで言うと「V25より小さく軽くして、吊る手間も減らした、ツアー向けの吊りスピーカー」。1台の中に低域・中域・高域がそろう3ウェイで、ドライバーも高域の音の通り道（ウェーブガイド）も新しく設計された。1台60.8kgで、V25（82.6kg）より約22kg軽く、高さも約8cm低い。先に箱どうしの角度を選んでから吊り上げると、金具が自動でその角度に固まるので、作業は2段階で済む。正面全体がグリルで覆われ、ほこりと水に強いIP55の箱になっている。",
+    "usage": "ツアーやフェス、ホールやライブ会場の常設設備で、メインスピーカーとしてステージの左右に吊って使う。",
+    "examples": [
+      "設計するとき：JBLのソフトLine Array Calculator 3で、台数と角度、吊り金具の条件を確かめる。結果はスマートフォンのArray LinkにQRコードで渡し、現場で吊り方の情報を見られる。",
+      "鳴らすとき：CrownのI-Tech 4x3500HDなら、1台（4チャンネル）でA12を3台まで。低域に2チャンネル、中域と高域に1チャンネルずつ使い、専用プリセットを読み込む。",
+      "プリセットを選ぶとき：列にして吊るなら「VTX A12」、1〜2台を前方の補助（フロントフィル）などに使うなら「FL」の付いたもの。サブウーファーと80Hzで分けるなら「80」の付いたものを選ぶ。",
+      "サブウーファーと組むとき：プリセットは、A12 3台にB28・S28・G28 2台の割合を基準に作られている。",
+      "前の客席まで広く届かせるとき：列の下のほうだけ、120°のA12Wに替える。",
+      "地面に積むとき：台車VTに専用の足（VT GND）を付けるか、サブウーファーB28の上にベースプレートを付けて、どちらも6台まで積める。",
+      "国内の例：KDDI維新ホール（山口市、2021年）は、左右に吊ったA12だけで2階席の後方から1階席の前方までをカバーし、サブウーファーのS28も一緒に吊っている。"
+    ],
+    "pitfalls": [
+      "A12とA12Wは正面からは見分けにくい。背面の入力パネルが青いほうがA12W。",
+      "A12とA12Wは同じ列に混ぜられるが、プリセットが違うので、アンプの同じ回線にはつながない。",
+      "「FL」のプリセットと通常のプリセットを、1つの列の中で混ぜない。",
+      "IP55でもコネクター部分は防水ではない。使わないspeakONの口もふさぐ。IP55は、正面が水平か下向きのときの性能。",
+      "VTX A8は名前が似ているが、低域が8インチの別の製品。",
+      "1台60.8kgある。吊れる台数や荷重は、この説明ではなくメーカーの資料と設計データで確認する。"
+    ],
+    "japan": "ヒビノは「VTX-A12」とハイフンを入れて書く。国内ではヒビノが2017年11月1日に発売し、A12・A12Wとも製品ページに載っている。価格はオープン。",
+    "us": "JBL VTX A12。2017年4月に発表され、横120°のA12Wが同じ年の12月に紹介された。",
+    "uk": "JBL VTX A12。",
+    "note": "2026年12月時点で、JBLの製品ページにはA12・A12Wとも現行品として載っている。2026年6月には、A12の列の上に直接つないで吊れるカーディオイドサブウーファーVTX B35も発表された。",
+    "related": [
+      "ラインアレイ",
+      "メインスピーカー",
+      "フロントフィル",
+      "サブウーファー",
+      "カーディオイドサブ",
+      "パワーアンプ",
+      "speakON",
+      "リギング",
+      "VTX V25",
+      "L-Acoustics L1"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK"
+    ],
+    "sources": [
+      {
+        "label": "JBL Professional｜VTX A12",
+        "url": "https://jblpro.com/en-US/products/vtx-a12"
+      },
+      {
+        "label": "JBL Professional｜VTX A12W",
+        "url": "https://jblpro.com/en-US/products/vtx-a12w"
+      },
+      {
+        "label": "JBL Professional｜VTX A12の発表（2017年）",
+        "url": "https://jblpro.com/en-US/news/harman-professional-solutions-leads-the-industry-forward-with-the-jbl-vtx-a12-line-array-loudspeaker"
+      },
+      {
+        "label": "JBL Professional｜VTX A12 User Manual（Knight Sound & Lighting掲載）",
+        "url": "https://goknight.com/content/documentation/VTX%20A12%20User%20Manual%20-%201000297494D-EN.pdf"
+      },
+      {
+        "label": "ヒビノ｜VTX-A12を発売（2017年）",
+        "url": "https://marketing.hibino.co.jp/information/3821.html"
+      },
+      {
+        "label": "ヒビノ｜VTX-A12 / VTX-A12W",
+        "url": "https://marketing.hibino.co.jp/jblpro/3839.html"
+      },
+      {
+        "label": "ヒビノ｜VTX A Seriesの特長",
+        "url": "https://marketing.hibino.co.jp/jblpro/4324.html"
+      },
+      {
+        "label": "ヒビノ｜KDDI維新ホールの導入事例",
+        "url": "https://marketing.hibino.co.jp/cases/case110/"
+      },
+      {
+        "label": "Lighting&Sound America｜VTX A12の技術レビュー",
+        "url": "https://www.lightingandsoundamerica.com/reprint/JBLVTXA12.pdf"
+      },
+      {
+        "label": "Live Design｜VTX A12Wの紹介（2017年）",
+        "url": "https://www.livedesignonline.com/sound/ldi-new-product-jbl-vtx-a12w-line-array-loudspeaker"
+      },
+      {
+        "label": "HARMAN｜VTX B35の発表（2026年）",
+        "url": "https://pro.harman.com/news/jbl-professional-expands-vtx-series-with-debut-of-b35-cardioid-subwoofers"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-30",
+    "manufacturer": "JBL Professional",
+    "announcedAt": "2017-04-03",
+    "specs": [
+      {
+        "label": "種類",
+        "value": "A12（横90°） / A12W（横120°）。大きさ・重さ・部品は同じ"
+      },
+      {
+        "label": "スピーカー構成",
+        "value": "低域12インチ×2、中域5.5インチ×4、高域2インチ×3"
+      },
+      {
+        "label": "再生帯域（-10dB）",
+        "value": "46Hz〜19kHz"
+      },
+      {
+        "label": "最大音圧（ピーク）",
+        "value": "146dB"
+      },
+      {
+        "label": "許容入力（連続）",
+        "value": "低域800W×2、中域400W、高域150W"
+      },
+      {
+        "label": "インピーダンス",
+        "value": "低域8Ω×2、中域8Ω、高域8Ω"
+      },
+      {
+        "label": "入力端子",
+        "value": "speakON（NL8）×2、並列"
+      },
+      {
+        "label": "箱どうしの角度",
+        "value": "0.25〜10°（11段階）"
+      },
+      {
+        "label": "吊れる台数",
+        "value": "初代の吊り枠（AF）で最大24台、サスペンションバー（SB）で最大18台。列の形で変わる"
+      },
+      {
+        "label": "アンプ",
+        "value": "Crown I-Tech HDシリーズ。4x3500HDは1台、12000HDは2台1組で、A12を3台まで"
+      },
+      {
+        "label": "防塵・防水",
+        "value": "IP55（コネクター部分を除く）"
+      },
+      {
+        "label": "運搬",
+        "value": "専用台車VTに4台"
+      },
+      {
+        "label": "大きさ・重さ",
+        "value": "幅1,118×高さ330×奥行495mm、60.8kg"
       }
     ],
     "genre": "スピーカー・音響処理"
