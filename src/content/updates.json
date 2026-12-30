@@ -1,5 +1,126 @@
 [
   {
+    "id": "2026-12-31-01",
+    "date": "2026-12-31",
+    "title": "照明用語「コンモ」を追加",
+    "summary": "複数の灯体を同じ回路につなぐ照明用語「コンモ」を追加し、二又・照明仕込み図・ディマー・パッチ・照明チャンネル・直から関連で行き来できるようにした。",
+    "type": "update",
+    "total": 1259,
+    "contentHash": "88f82b931f8a8fed3d555b9c8fd38395c11867054ae374e618555ed176326859",
+    "added": [
+      {
+        "id": "lighting-konmo",
+        "name": "コンモ",
+        "category": "lighting",
+        "kind": "term",
+        "summary": "複数の灯体を一つの回路に並列でつなぎ、まとめて点けたり明るさを変えたりできるようにすること。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "lighting-channel",
+        "name": "照明チャンネル",
+        "category": "lighting",
+        "kind": "term",
+        "summary": "照明卓で灯体や制御対象を呼び出すための論理的な番号や単位。DMXの一つのスロットとは意味が異なる場合がある。",
+        "previousName": "照明チャンネル",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "lighting-choku",
+        "name": "直",
+        "category": "lighting",
+        "kind": "term",
+        "summary": "照明の回路を、調光器を通さずに点灯すること。「六番をちょくって」のように動詞にしても使う。",
+        "previousName": "直",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "lighting-dimmer",
+        "name": "ディマー",
+        "category": "lighting",
+        "kind": "term",
+        "summary": "灯体の明るさを変える調光装置、または灯体内の明るさ制御を指す呼称。電源回路の方式と制御項目を区別する。",
+        "previousName": "ディマー",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "lighting-patch",
+        "name": "パッチ",
+        "category": "lighting",
+        "kind": "term",
+        "summary": "卓上のチャンネルと実際の出力アドレスや灯体の種類などを対応させる設定。物理配線を指す場合もある。",
+        "previousName": "パッチ",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "lighting-plot",
+        "name": "照明仕込み図",
+        "category": "lighting",
+        "kind": "term",
+        "summary": "灯体の種類、取付位置、向き、番号、色などを図面上に示した資料。仕込みや調整の共通情報として使う。",
+        "previousName": "照明仕込み図",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "network-futamata",
+        "name": "二又",
+        "category": "network",
+        "kind": "term",
+        "summary": "オス一つに対してメスが二つに分かれている接続コード。タコや分岐とも呼ぶ。",
+        "previousName": "二又",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "全国公立文化施設協会・劇場用語ハンドブック",
+        "url": "https://www.zenkoubun.jp/publication/pdf/afca/h25_yougo_hb2014.pdf"
+      },
+      {
+        "label": "照明機材の盛り合わせ｜照明仕込み図の描き方",
+        "url": "https://lightingkizai.com/blog-entry-98/"
+      },
+      {
+        "label": "初心者のための照明仕込み図の描き方",
+        "url": "https://xstage.kuragemoyou.com/archives/17595"
+      },
+      {
+        "label": "SCS照明 @ ウィキ｜コンモ",
+        "url": "https://w.atwiki.jp/scslighting/pages/72.html"
+      },
+      {
+        "label": "USITT｜Lighting Terminology",
+        "url": "https://www.usitt.org/sites/default/files/2020-07/BACKstage%20Lighting%20Terminology.pdf"
+      },
+      {
+        "label": "ETC｜Lighting Systems",
+        "url": "https://blog.etcconnect.com/stage-lighting-design-part-7"
+      },
+      {
+        "label": "ETC｜Planning Your Design",
+        "url": "https://blog.etcconnect.com/stage-lighting-design-part-8"
+      },
+      {
+        "label": "Yale｜Head Electrician",
+        "url": "https://up.yale.edu/roles-responsibilities/head-electrician"
+      }
+    ]
+  },
+  {
     "id": "2026-12-30-04",
     "date": "2026-12-30",
     "title": "VTX V20（JBL）を機材に追加",

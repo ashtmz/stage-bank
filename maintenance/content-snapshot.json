@@ -15485,7 +15485,7 @@
     "category": "lighting",
     "kind": "term",
     "definition": "照明卓で灯体や制御対象を呼び出すための論理的な番号や単位。DMXの一つのスロットとは意味が異なる場合がある。",
-    "hash": "0afd41dfa1c0f25495ec50990adf1092b84a5a4997716b6943dc164783ed2a0d",
+    "hash": "86ccdf05cde7c4a34356c026379288091d25834bbe6a7723fc0acd134600b7fb",
     "fields": {
       "id": "54cafa3088e51c1b9613af880dd12168814d7f6880b5d60d499f24fbfc11d69e",
       "name": "6383e2ef4ffca33318f731035d1f1c57d44f60d623680674655b2e7c060c0f6a",
@@ -15500,7 +15500,7 @@
       "us": "8194217974ab2086a4b5cdfe81bee580f64236c99cbddc0fed1ab7d764ff14ce",
       "uk": "8194217974ab2086a4b5cdfe81bee580f64236c99cbddc0fed1ab7d764ff14ce",
       "note": "e434cc0782e29eef0a43d6bcfa16eb210e8808bb074339145e1aa94535285f79",
-      "related": "1949df0cad14527573dfcb7773c58fbf8e8a0f096c9e7699a7db60c903fe37e3",
+      "related": "631f3044624f4cfff5cae519b46bc4e4b472c5ce50830996bfb2a6e398ec2cc3",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "961a78c10ae9e7d8dc13fcad946a2094c1b887b00af14c713b6778849f6eeca1",
       "detail": "7fae6c157fea20857faf050887e7e65e2cf69194e18c56e5536be23bab447557",
@@ -15553,7 +15553,7 @@
     "category": "lighting",
     "kind": "term",
     "definition": "照明の回路を、調光器を通さずに点灯すること。「六番をちょくって」のように動詞にしても使う。",
-    "hash": "4f7998a1501a3ea91499f7deb213ef8b9589795b409b7787b9256eaafd6b05bd",
+    "hash": "9443d8c6c6887fad76507ad812dae3613a07781d33e38979d8e97d020a8b6e95",
     "fields": {
       "id": "36353b471ae73d1cc0ff4c8dad8f8b69b94d9f9786aa4a31ded4ac7ec623d199",
       "name": "a83af487cf6ca48fcee11143bf91d70a05b792d072dcab266d09eda696b93cee",
@@ -15568,7 +15568,7 @@
       "us": "016d83dfec88216bf78dbaf2c164046e32db5e674d8d5f92d9fb47e02c24a9c8",
       "uk": "016d83dfec88216bf78dbaf2c164046e32db5e674d8d5f92d9fb47e02c24a9c8",
       "note": "086972fe11bb62b191e23387a93d5954ef410e2a909a80f8aff7453867691570",
-      "related": "2ed18d31e98d8ef1dc399c2a1b9cfbc1828e8ef09ccb55b06559c159a23fff27",
+      "related": "5f47b56afcd617e38dd9143a25a32541b9a51bb5ab0637750ab066ff6be70f08",
       "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
       "sources": "6aa3b086acc518e042d327b6f99bd016c92ce8993ccf2e39170281031aeb4cbf",
       "kind": "9c8c8be40fd165e634b628adb702feaf2e8ec4bfa2740ed216742cd0619b861a",
@@ -16421,7 +16421,7 @@
     "category": "lighting",
     "kind": "term",
     "definition": "灯体の明るさを変える調光装置、または灯体内の明るさ制御を指す呼称。電源回路の方式と制御項目を区別する。",
-    "hash": "bbed6d99d9bd4a14f38d06946689c53ae5dad4df9e67ccb1f0cee98e68263b50",
+    "hash": "8cd5fe6b250dca4c5c8a3ca915bb85bb86a27321f8b7ff854e10bba918b330bb",
     "fields": {
       "id": "d0a3542f4dbf62f459525f587790cc2be80de6e20f84278ff32d007ccaa4801b",
       "name": "7085e38794835e3fd81a6258f1899a9948c5011b4bcf13d781a57c7e9812557b",
@@ -16436,7 +16436,7 @@
       "us": "9a42d4fa558c0430d4bc77824a9c7271972d99f5d941830c963f7eae85bbfcfd",
       "uk": "9a42d4fa558c0430d4bc77824a9c7271972d99f5d941830c963f7eae85bbfcfd",
       "note": "808b82b66e5dbda86044384bf24e3e0abce4347b860fe2ff2f5a2298d36abacf",
-      "related": "d15593b816e0f7b04d5b360c73414ab4088e3b56541c679aac690ce2e6d237b8",
+      "related": "7f1dea18c3c5c68b75611e1813df9d886c8d2446ccd6509490784b98e3c73cf4",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "961a78c10ae9e7d8dc13fcad946a2094c1b887b00af14c713b6778849f6eeca1"
     },
@@ -18279,6 +18279,58 @@
     ]
   },
   {
+    "id": "lighting-konmo",
+    "name": "コンモ",
+    "category": "lighting",
+    "kind": "term",
+    "definition": "複数の灯体を一つの回路に並列でつなぎ、まとめて点けたり明るさを変えたりできるようにすること。",
+    "hash": "746a838284225ce36c7f60b477597300193947fc7041df69a7f949b74f51ca3d",
+    "fields": {
+      "id": "5373c15936bed0d99dfda20c91a178dd6c905a9fce3cf992839666a0029d4ace",
+      "name": "0c9bc3067e31a339cbebc989fcf5f495fa2655cdbb228746de0fa66d2cd73fa3",
+      "reading": "5c05d269bf6a1217840187c6f448e660a2e31bc00967475f2d313d50e0ab7506",
+      "english": "11dc2143c03712178538d3f0d5d0784df26a241bf80842aa0c94b9af22003a57",
+      "aliases": "41024131ecd1013027074193377550a08677611bb70cbe683297e794870f5f8a",
+      "category": "e7a687555838752aa6296c7f24238952f94ebd95dfde2e89ace8ab29360acf88",
+      "subcategory": "678134dcde5466f6a1540ddd6dec882b449dd0a27e2b2e4226bf1b70c705e426",
+      "definition": "7bd1de79d5021fce762c2bafcff1cf1f2e83c4fce1adec7bebf3028304d013c8",
+      "usage": "0900911b4c29920aba63cdb8ea14b38c8188ec2c99baa4676bdad286ba6b6be9",
+      "japan": "d92823ff9aeec3e12421d32cc7a1b8dbdf05daf35d001da84ab3e56bf2182319",
+      "us": "33487661229144e6067182c43c3ac06593b85ee77cfc0be2e1b6332f25a43aa5",
+      "uk": "bb62f745f3904320df7ffc0240402fd66bc7829e90125b484164ad597e9e7d56",
+      "note": "63268a6997a34f0aaaf486e73f407b1910df7711dc6edb9c04c041b6cc94dc91",
+      "related": "fea184051fd21dae85af4cda83016789b1d16e1fd15e7474dfa9dcade0af2749",
+      "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
+      "sources": "3747fde43e2310417561924798b3af780be6bf455b4d3d212ccba5ac99e00ad5",
+      "kind": "9c8c8be40fd165e634b628adb702feaf2e8ec4bfa2740ed216742cd0619b861a",
+      "detail": "e10781347305c8ea3375fcd197bfe03ea441a7e9e399d19b3027f06bccb2e1dd",
+      "examples": "227792530d67ae8a76fa21a104caa5b756e14c583c3c8e81d7cca598dac58772",
+      "pitfalls": "894366473228393049b2b54a6b790d03440450eba1aa85c7ed126bc6aefbf563"
+    },
+    "sources": [
+      {
+        "label": "全国公立文化施設協会・劇場用語ハンドブック",
+        "url": "https://www.zenkoubun.jp/publication/pdf/afca/h25_yougo_hb2014.pdf"
+      },
+      {
+        "label": "照明機材の盛り合わせ｜照明仕込み図の描き方",
+        "url": "https://lightingkizai.com/blog-entry-98/"
+      },
+      {
+        "label": "初心者のための照明仕込み図の描き方",
+        "url": "https://xstage.kuragemoyou.com/archives/17595"
+      },
+      {
+        "label": "SCS照明 @ ウィキ｜コンモ",
+        "url": "https://w.atwiki.jp/scslighting/pages/72.html"
+      },
+      {
+        "label": "USITT｜Lighting Terminology",
+        "url": "https://www.usitt.org/sites/default/files/2020-07/BACKstage%20Lighting%20Terminology.pdf"
+      }
+    ]
+  },
+  {
     "id": "lighting-kyakuden",
     "name": "客電",
     "category": "lighting",
@@ -19388,7 +19440,7 @@
     "category": "lighting",
     "kind": "term",
     "definition": "卓上のチャンネルと実際の出力アドレスや灯体の種類などを対応させる設定。物理配線を指す場合もある。",
-    "hash": "5681dc5c50d05ff73d884572723c82abb778a648b6b3165741454f22ae559d56",
+    "hash": "91ec64ccef4c63022fbba0e39d92b343afe9102086f28478ecacd6d0fa42f374",
     "fields": {
       "id": "58338603a96fba0f4d3e1e79be3387f815ec5ad9b0ea3b2d14a5b64e88d20866",
       "name": "7ffb9d98ba5b07086046b71e5cca83695553ce0f0862cb3b49f71d8a134ae04e",
@@ -19403,7 +19455,7 @@
       "us": "a9e2b73a97c592d6854586d411e31664c85833944e766a4cdaa32a53e57ac2b5",
       "uk": "a9e2b73a97c592d6854586d411e31664c85833944e766a4cdaa32a53e57ac2b5",
       "note": "649d1e26233315ed0a2cf16a8ff1889a1617f04676a746e04ecc7178e41760c1",
-      "related": "874398ce42c46944213b58e06a0415cfc72fbbfecab43355069723fdbd533741",
+      "related": "c1aaa9ef4cc7ab62b9526ddd82ef0ca52b06780615d86311a7fe261ecef805ea",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "961a78c10ae9e7d8dc13fcad946a2094c1b887b00af14c713b6778849f6eeca1",
       "detail": "c42ec6a711f1d9bf518b6ea7ce54cf80d67f3d4c6974a7097ecb095be89cf6a4",
@@ -19524,7 +19576,7 @@
     "category": "lighting",
     "kind": "term",
     "definition": "灯体の種類、取付位置、向き、番号、色などを図面上に示した資料。仕込みや調整の共通情報として使う。",
-    "hash": "e14d04788dda46600a2d663c5b1f534b510649cb70481276e718a0599934d154",
+    "hash": "04662877e6a81a20dd7989eaf636c16a80d81bb3158bed0f46e05991aa0a94b3",
     "fields": {
       "id": "204a6cc41135d6ca2bb5b50a8c3eec50584d95680b11185f7872d91497687ee6",
       "name": "2dace5a91656c404d5d210fad35118bdf0865972a7aa115851d06af938423da5",
@@ -19539,7 +19591,7 @@
       "us": "70e3beb0b3bad036f0ed27de90b431dfaa8753f005e8cf0d627ea98a7f7e25ce",
       "uk": "935613f5e14a8e5f4e9b1f2576b6c27b2173adf6271eeda8d388a9a325695995",
       "note": "529ea8e50933bdf2f04ee60e81a849e0fd7d7b899cd324161f89e0b5be9c0a1f",
-      "related": "8ef6a0632dba7253f9f60e7fd0d6baab5eaa04325bae3ee48a8e6a48ced8914a",
+      "related": "96416f3cde99d81ce70734114ac9992a541ef1a03e1f209bf8c6b42e46e8bc87",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "34b1c0908c4d0474e9efb5a29beea87ac29bf7485e2989cb6c419da12e29ca5d"
     },
@@ -25080,7 +25132,7 @@
     "category": "network",
     "kind": "term",
     "definition": "オス一つに対してメスが二つに分かれている接続コード。タコや分岐とも呼ぶ。",
-    "hash": "efa0d4b858d3ded8a5a7856c84f830d0503f2095f6edcb930540fa1ecd5637f8",
+    "hash": "57155c0c87213c1fbb10174a885ce2b002a5d177f020c2b4fefaf08942f718bf",
     "fields": {
       "id": "cbc3947166ccb561842c802ba9676bbaf3869c18107714fda6320319fa73dcad",
       "name": "76065eb39cd49a23a2f2a403ef9f0dd52e30dfbc6b2fb134bfaec6523b037796",
@@ -25095,7 +25147,7 @@
       "us": "b074ed09c9cc8565e59dfbdd06938b0e051a99b880ebab87f0e15fd929de5d75",
       "uk": "b074ed09c9cc8565e59dfbdd06938b0e051a99b880ebab87f0e15fd929de5d75",
       "note": "bd0f38b56eec3fd8e7dcecd5fa6a7f0d1505d69a54d3357ca168bcabb60d39e7",
-      "related": "abca207297b9059ef491185d7f39587ef3cd718907b0edd0d6655b2e6210ff3a",
+      "related": "4d0ff3bc958d0bee6d7845c3a01987e03aa317953a2620b70ba437fa168fb4f1",
       "regions": "a92c100630673027f4d0b81abda1edf381053a03ddfd846ab2faed8e956b998b",
       "sources": "6aa3b086acc518e042d327b6f99bd016c92ce8993ccf2e39170281031aeb4cbf",
       "kind": "9c8c8be40fd165e634b628adb702feaf2e8ec4bfa2740ed216742cd0619b861a",
