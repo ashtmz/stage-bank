@@ -5923,7 +5923,8 @@
     "related": [
       "サブウーファー",
       "エンドファイア",
-      "VTX V25"
+      "VTX V25",
+      "VTX V20"
     ],
     "regions": [
       "JP",
@@ -8442,7 +8443,8 @@
       "クロスオーバー",
       "speakON",
       "L-Acoustics L1",
-      "VTX A12"
+      "VTX A12",
+      "VTX V20"
     ],
     "regions": [
       "JP",
@@ -8543,6 +8545,156 @@
     "genre": "スピーカー・音響処理"
   },
   {
+    "id": "audio-jbl-vtx-v20",
+    "name": "VTX V20",
+    "reading": "ぶいてぃーえっくすぶいにじゅう",
+    "english": "JBL VTX V20",
+    "aliases": [
+      "V20",
+      "JBL V20",
+      "VTX-V20"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "JBL Professionalの中型ラインアレイスピーカー。縦につないで吊るか地面に積み、中規模のコンサートや会場の常設設備で使う。大型のVTX V25の下に足して、ステージ近くの客席を受け持つ使い方もある。",
+    "detail": "ひとことで言うと「V25の技術を、半分以下の重さの箱に収めた中型機」。1台の中に低域・中域・高域がそろう3ウェイで、横の広がりは105°とV25の90°より広い。低域は10インチ2発で、再生できる低さは60Hzまで。V25の35Hzより上で止まるので、低音をしっかり出したいときはサブウーファーと組む。アンプのつなぎ方は、最大の音量を出すアクティブと、アンプのチャンネル数を半分にできるパッシブの2通りから選べる。",
+    "usage": "中規模のコンサートや常設設備のメインスピーカーとして使う。少ない台数で、客席前方を補うフロントフィルや舞台横のサイドフィルにも使う。",
+    "examples": [
+      "アンプにつなぐとき（アクティブ）：低域2系統・中域・高域を別々のチャンネルで鳴らす。CrownのI-Tech 4x3500HD 1台で、並列につないだ3台を最大出力まで鳴らせる。",
+      "アンプを節約したいとき（パッシブ）：低域と、中高域の2チャンネルで鳴らす。音色は同じで、最大音圧が3dB下がる。音量を最優先しない常設設備に向く。",
+      "プリセットを選ぶとき：1〜3台ならST、4〜8台ならLT、8台以上ならXLT。",
+      "サブウーファーと組むとき：プリセットはV20 3台にサブ2台（S25、S28、G28のどれか）の割合を基準に作られている。S28はS25より低い音まで出る。",
+      "地面に積むとき：ベースプレート（VTX V20 BP）を使うと、床やサブウーファーの上に最大6台まで積める。",
+      "V25-IIの下に足すとき：専用アダプター（VTX V20 DF）で最大6台まで吊り足せる。",
+      "国内の例：ビルボードライブ東京（2017年）は、V20をメインに、サブウーファーのS25をV20で上下から挟み、いちばん上にG28を置いて吊った。3階層の客席に低音をそろえて届けるため。",
+      "国内の例：KDDI維新ホール（2021年）は、台車に載せたV20を舞台袖に置き、客席を平らにして展示会などを開くときに使う。"
+    ],
+    "pitfalls": [
+      "ST・LT・XLTのプリセットを、1つの列の中で混ぜない。",
+      "4極のスピコン（NL4）端子はパッシブ専用。アクティブで鳴らすときは8極（NL8）を使う。",
+      "横の広がりは、2014年の発売時の資料では110°、今のメーカーの仕様では105°。古い資料の数字と混ぜない。",
+      "V25とは箱の大きさも吊り枠も別。資料に「VTX」とだけあるときは型番まで確かめる。",
+      "吊れる台数や荷重は、この説明ではなくメーカーの資料と設計データで確認する。"
+    ],
+    "japan": "ヒビノは「VTX-V20」とハイフンを入れて書く。国内ではヒビノが2014年6月に発売し、価格はオープン。",
+    "us": "JBL VTX V20。2014年1月に発表された。",
+    "uk": "JBL VTX V20。2014年7月にロンドンで試聴会が開かれた。",
+    "note": "2026年12月時点で、JBLの生産終了品の一覧にV20はなく、VTX V Seriesの製品として載っている。ヒビノの2025年11月版カタログにも載っている。組み合わせるサブウーファーのうちG28は、JBLの一覧では生産終了。",
+    "related": [
+      "VTX V25",
+      "VTX A12",
+      "ラインアレイ",
+      "メインスピーカー",
+      "フロントフィル",
+      "サブウーファー",
+      "カーディオイドサブ",
+      "パワーアンプ",
+      "クロスオーバー",
+      "speakON"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK"
+    ],
+    "sources": [
+      {
+        "label": "JBL Professional｜VTX V20",
+        "url": "https://jblpro.com/en-US/products/vtx-v20"
+      },
+      {
+        "label": "JBL Professional｜VTX V20 Application Guidelines",
+        "url": "https://jblpro.com/en-US/site_elements/application-guidelines-vtx-v20-s25"
+      },
+      {
+        "label": "JBL Professional｜生産終了品の一覧",
+        "url": "https://jblpro.com/en-US/discontinued_products"
+      },
+      {
+        "label": "ヒビノ｜VTX-V20",
+        "url": "https://marketing.hibino.co.jp/jblpro/vtx-v20.html"
+      },
+      {
+        "label": "ヒビノ｜VTX-V20 仕様書（PDF）",
+        "url": "https://hibino-saleshub.com/media/files/_u/spec/file/VTX-V20.pdf"
+      },
+      {
+        "label": "ヒビノ｜VTX Series カタログ（2025年11月）",
+        "url": "https://hibino-saleshub.com/media/files/_u/catalog/file/JBL_PROFESSIONAL_VTX_Series_Catalog_202511.pdf"
+      },
+      {
+        "label": "ヒビノ｜VTX-V20、VTX-S25を発売（2014年）",
+        "url": "https://marketing.hibino.co.jp/information/2765.html"
+      },
+      {
+        "label": "ヒビノ｜事例 ビルボードライブ東京",
+        "url": "https://marketing.hibino.co.jp/cases/case081/"
+      },
+      {
+        "label": "ヒビノ｜事例 KDDI維新ホール",
+        "url": "https://marketing.hibino.co.jp/cases/case110/"
+      },
+      {
+        "label": "ProSoundWeb｜VTX V20とS25の発表（2014年）",
+        "url": "https://www.prosoundweb.com/jbl-professional-introduces-vtx-v20-line-array-and-s25-subwoofer/"
+      },
+      {
+        "label": "LSi Online（英国）｜VTX V20のロンドン試聴会（2014年）",
+        "url": "https://lsionline.com/news/new-jbl-vtx-v20-presented-in-london--vhvv0t"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2026-12-30",
+    "manufacturer": "JBL Professional",
+    "specs": [
+      {
+        "label": "販売状況",
+        "value": "メーカーが掲載中（2026年12月）"
+      },
+      {
+        "label": "スピーカー構成",
+        "value": "低域10インチ×2、中域×4、高域D2ドライバー×3"
+      },
+      {
+        "label": "再生帯域（-10dB）",
+        "value": "60Hz〜20kHz"
+      },
+      {
+        "label": "横の広がり",
+        "value": "105°"
+      },
+      {
+        "label": "最大音圧（ピーク）",
+        "value": "139dB"
+      },
+      {
+        "label": "インピーダンス",
+        "value": "アクティブ 低域8Ω×2、中域8Ω、高域8Ω / パッシブ 低域16Ω、中高域8Ω"
+      },
+      {
+        "label": "入力端子",
+        "value": "NL8×2、NL4×2（NL4はパッシブ専用）"
+      },
+      {
+        "label": "箱どうしの角度",
+        "value": "0〜12.5°（13段階）"
+      },
+      {
+        "label": "吊り枠",
+        "value": "VTX V20 AFで最大24台（列の形による）。地面に積むこともできる"
+      },
+      {
+        "label": "アンプ",
+        "value": "Crown I-Tech HDシリーズ"
+      },
+      {
+        "label": "大きさ・重さ",
+        "value": "幅911×高さ280×奥行402mm、40kg"
+      }
+    ],
+    "genre": "スピーカー・音響処理"
+  },
+  {
     "id": "audio-jbl-vtx-a12",
     "name": "VTX A12",
     "reading": "ぶいてぃーえっくすえーじゅうに",
@@ -8591,6 +8743,7 @@
       "speakON",
       "リギング",
       "VTX V25",
+      "VTX V20",
       "L-Acoustics L1"
     ],
     "regions": [
