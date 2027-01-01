@@ -8290,6 +8290,259 @@
     "genre": "映像スイッチャー・処理"
   },
   {
+    "id": "video-amx",
+    "name": "AMX",
+    "reading": "えーえむえっくす",
+    "english": "AMX control system (AMX by HARMAN)",
+    "aliases": [
+      "AMX by HARMAN",
+      "AMXコントロールシステム",
+      "AMXタッチパネル",
+      "AMX MUSE",
+      "AMX NetLinx",
+      "NetLinx NX",
+      "AMX Varia"
+    ],
+    "category": "video",
+    "subcategory": "機材・ソフト",
+    "definition": "映像・音響・照明などの機器を、1枚のタッチパネルからまとめて操作するための制御システム。米国AMX（HARMANのブランド）の製品群で、会議室やホールの常設設備に使う。",
+    "detail": "ひとことで言うと「機器ごとに違うリモコンを、1つの画面にまとめるしくみ」。中心になるのは「コントローラー」という箱で、タッチパネルのボタンが押されると、プロジェクターには電源オン、音響機器には音量、スクリーンには下降、というように、決めておいた命令をそれぞれに送る。命令はネットワーク、シリアル（RS-232など）、赤外線、リレー（接点）で出すので、メーカーの違う機器も一緒に動かせる。どのボタンで何をするかは、現場ごとにプログラムと画面を作って決める。コントローラーは、新しいMUSEシリーズと、以前からのNetLinx NXシリーズの2系統が並んでいる。",
+    "usage": "多目的ホール、講堂、会議室、議場、学校などで、専門のオペレーターがいない日でも、映像・音響・照明を同じ画面から扱えるようにする。",
+    "examples": [
+      "組み合わせを考えるとき：基本はコントローラー1台とタッチパネル1枚をネットワークでつなぐ形。部屋が増えたら、コントローラーやパネルを足していく。",
+      "コントローラーを選ぶとき：つなぐ機器の数と、シリアル・赤外線・リレー・I/Oの口の数で決める。電動スクリーンなどを接点で動かすなら、本体にリレーがあるMU-2300／MU-3300かNX-2200以上。MU-1000はネットワークだけで使う小型機。",
+      "操作画面を選ぶとき：現行のタッチパネルはVariaシリーズで、5.5型から15.6型まである。名前にSLが付く薄型は壁に埋め込むボックス向けで、ほかは壁・ガラス面・卓上（別売スタンド）に置ける。iPadなどの端末も、TPControlアプリと別途のライセンスでNXシリーズの操作画面にできる。",
+      "映像の切り替えもまとめたいとき：コントローラー、映像スイッチャー、音声ミキサー、アンプを1台に入れたDVX-3266-4Kがある。映像をネットワークで配るならSVSI（Nシリーズ）を使う。",
+      "音響機器を動かすとき：相手の機器がAMXからの制御に対応しているかを先に確かめる。d&bのアンプ（10D・30D・D20・D80）にはNXシリーズ向けの制御モジュールが用意され、電源、ゲイン、ミュート、プリセットを扱える。Meyer SoundのGALAXYも、AMXから制御できるとしている。",
+      "使用例（大阪）：読売テレビの10hall（テンホール）では、映像・音響・照明を1台のタブレットから操作できるようにし、総務や営業のスタッフでも催しを運営できるようにしている。",
+      "使用例（韓国）：城南アートセンターはNX-3200を中心に、コンサートホールの機器の操作と、ロビーの画面への映像配信をまとめている。"
+    ],
+    "pitfalls": [
+      "MUSEとNetLinx NXは作り方が違う。NXはNetLinxという専用の言語、MUSEはPython・JavaScript・Groovyや、画面上で部品をつなぐNode-REDを使う。NetLinxで書いたプログラムはMUSEでは動かないと、HARMANのフォーラムで説明されている。入れ替えるとき、プログラムはそのまま移せない。一方、以前のタッチパネル（Modero）やキーパッドはMUSEにもつなげる。",
+      "「LAN」と「ICSLan」の口は役割が違う。LANは館内のネットワーク用、ICSLanは制御する機器だけを分けてつなぐ口。MUシリーズでは、両方のアドレスの範囲が重なるとICSLanが止まる。ICSLan側は、初めからアドレスを配る設定（DHCP）になっている。",
+      "MU-1300のICSLanは資料が食い違う。メーカーの説明書では「なし」、日本の代理店のページでは「1口」。必要なら購入前に確かめる。",
+      "MUSEは、本体のファームウェア、Automator、VS Code拡張の版をそろえないと正しく動かない。",
+      "タッチパネルのMT-1002（Modero G5）は、代理店のページで「在庫限り」になっている。Variaは、前の機種向けに作ったTPDesign5の画面データを使える。",
+      "照明の古い信号規格「AMX192」とは別物。AMX192は1970年代後半にStrand Centuryが作った、DMX512より前のアナログの信号。"
+    ],
+    "japan": "国内ではヒビノエレクトリが扱い、日本語の製品サイトで「タッチパネルコントロールシステム」を主軸と紹介している。似た役割の製品を出す会社にCrestronやExtronがある。",
+    "us": "AMX。会社は1982年設立で、2014年にHARMANが買収し、AMX by HARMANと呼ばれるようになった。",
+    "uk": "AMX、AMX by HARMAN。",
+    "note": "機種と仕様は資料確認日のメーカーと国内代理店の資料による。コントローラーのMU・NXシリーズには音声や映像を通す端子がなく、音や映像の処理は別の機器が受け持つ。",
+    "related": [
+      "Q-SYS",
+      "GALAXY",
+      "映像スイッチャー",
+      "プロジェクター",
+      "PoE",
+      "Dante",
+      "DMX512"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "AMX｜MUSE Controllers",
+        "url": "https://www.amx.com/en-US/product_families/muse-controllers"
+      },
+      {
+        "label": "AMX｜NetLinx NX Controllers",
+        "url": "https://www.amx.com/en-US/product_families/netlinx-nx-controllers"
+      },
+      {
+        "label": "AMX｜Varia",
+        "url": "https://www.amx.com/en-US/product_families/varia"
+      },
+      {
+        "label": "HARMAN｜MU-Series Automation Controllers Instruction Manual（2024年1月22日版、B&H掲載）",
+        "url": "https://www.bhphotovideo.com/lit_files/1224260.pdf"
+      },
+      {
+        "label": "HARMAN｜AMX MUSE Programming Guide rev. 1.7",
+        "url": "https://adn.harmanpro.com/site_elements/resources/26380_1772840319/AMX%20MUSE%2C%20Programming%20Guide%2C%20rev_1-7_original.pdf"
+      },
+      {
+        "label": "HARMAN｜AMX MUSE Automator User Guide rev. 1.3",
+        "url": "https://adn.harmanpro.com/site_elements/resources/26343_1771000108/AMX%20MUSE,%20Automator%20User%20Guide,%20rev_1-3_original.pdf"
+      },
+      {
+        "label": "HARMAN｜AMX MUSE発表（2023年9月20日）",
+        "url": "https://pro.harman.com/news/amx-introduces-amx-muse-automation-platform-and-four-new-controllers"
+      },
+      {
+        "label": "HARMAN Professional Forums｜AMX Muse",
+        "url": "https://proforums.harman.com/amx/discussion/139041/amx-muse"
+      },
+      {
+        "label": "HARMAN｜AMX Varia G5 Control Persona",
+        "url": "https://pro.harman.com/insights/amx/enterprise-av-control-amx-varia-g5-control-persona/"
+      },
+      {
+        "label": "HARMAN｜AMX買収完了（2014年6月13日）",
+        "url": "https://news.harman.com/releases/harman-completes-acquisition-of-amx"
+      },
+      {
+        "label": "ヒビノエレクトリ｜AMX 日本語サイト",
+        "url": "https://amxjp.net/"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-1000",
+        "url": "https://amxjp.net/MU-1000.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-1300",
+        "url": "https://amxjp.net/MU-1300.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-2300",
+        "url": "https://amxjp.net/MU-2300.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-3300",
+        "url": "https://amxjp.net/MU-3300.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-1200",
+        "url": "https://amxjp.net/NX-1200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-2200",
+        "url": "https://amxjp.net/NX-2200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-3200",
+        "url": "https://amxjp.net/NX-3200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-4200",
+        "url": "https://amxjp.net/NX-4200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-SL50",
+        "url": "https://amxjp.net/VARIA-SL50.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-SL80",
+        "url": "https://amxjp.net/VARIA-SL80.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-100",
+        "url": "https://amxjp.net/VARIA-100.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-80",
+        "url": "https://amxjp.net/VARIA-80.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-150",
+        "url": "https://amxjp.net/VARIA-150.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MT-1002（在庫限りの表示）",
+        "url": "https://amxjp.net/MT-1002.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜TPC-IPA（TPControlのライセンス）",
+        "url": "https://amxjp.net/TPC-IPA.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜DVX-3266-4K",
+        "url": "https://amxjp.net/DVX-3266-4K.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NMX-ENC-N2612S（SVSI）",
+        "url": "https://amxjp.net/NMX-ENC-N2612S.html"
+      },
+      {
+        "label": "サウンドビジョン｜AMX",
+        "url": "https://www.soundvision.co.jp/corporate_product/avsystem/amx/"
+      },
+      {
+        "label": "d&b audiotechnik｜AMXとの統合",
+        "url": "https://www.dbaudio.com/jp/ja/solutions/integration-and-interoperability/amx/"
+      },
+      {
+        "label": "レスター｜讀賣テレビ放送 ホール映像音響設備",
+        "url": "https://www.restargp.com/service/case/solutions200501ytv/"
+      },
+      {
+        "label": "HARMAN｜Seongnam Arts Center の導入事例",
+        "url": "https://pro.harman.com/case_studies/seongnam-arts-center-south-korea"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY Network Platform",
+        "url": "https://docs.meyersound.com/products/en/galileo-galaxy-network-platform.html"
+      },
+      {
+        "label": "Smart Workplace Guide｜Crestron vs AMX vs Extron",
+        "url": "https://smartworkplaceguide.com/av-technology/crestron-vs-amx-vs-extron-2026-av-control-system-compared/"
+      },
+      {
+        "label": "ENTTEC｜A Short History of DMX512（AMX192）",
+        "url": "https://support.enttec.com/dmx/dmx-basics/a-short-history-of-dmx512"
+      },
+      {
+        "label": "Wikipedia｜AMX192",
+        "url": "https://en.wikipedia.org/wiki/AMX192"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2027-01-02",
+    "manufacturer": "AMX（HARMAN）",
+    "version": "MUSEファームウェア 1.4.87／Automator 1.3.17（2026年1月、公式のプログラミングガイドで確認）",
+    "specs": [
+      {
+        "label": "MU-1000（MUSE）",
+        "value": "ネットワークのみ（LAN、ICSLan）。PoEで動く小型機、約472g"
+      },
+      {
+        "label": "MU-1300（MUSE）",
+        "value": "シリアル2、赤外線2、I/O 4。リレーなし"
+      },
+      {
+        "label": "MU-2300（MUSE）",
+        "value": "シリアル4、リレー4、赤外線4、I/O 4、ICSLan。ラックサイズ"
+      },
+      {
+        "label": "MU-3300（MUSE）",
+        "value": "シリアル8、リレー8、赤外線8、I/O 8、ICSLan。ラックサイズ"
+      },
+      {
+        "label": "NX-1200（NetLinx）",
+        "value": "シリアル2、赤外線2、I/O 4。リレー・ICSLanなし"
+      },
+      {
+        "label": "NX-2200（NetLinx）",
+        "value": "シリアル4、リレー4、赤外線4、I/O 4、ICSLan 1"
+      },
+      {
+        "label": "NX-3200／NX-4200（NetLinx）",
+        "value": "シリアル8、リレー8、赤外線8、I/O 8。ICSLanは3200が1、4200が4（PoE給電付き）"
+      },
+      {
+        "label": "MUシリーズのリレー",
+        "value": "1接点あたり最大1A（DC 28VまたはAC 24Vまで、抵抗負荷）"
+      },
+      {
+        "label": "電源",
+        "value": "MU-1300／2300／3300は12V DC（電源アダプターPSR4.3Jは別売）、MU-1000はPoE"
+      },
+      {
+        "label": "タッチパネル（Varia）",
+        "value": "SL50（5.5型・縦）、SL80・80（8型）、100（10.1型）、150（15.6型）。PoE給電で、150だけPoE+"
+      },
+      {
+        "label": "作成ソフト",
+        "value": "MUSE：MUSE Automator、VS Code拡張。NX：NetLinx Studio。画面：TPDesign5"
+      }
+    ],
+    "genre": "統合制御システム"
+  },
+  {
     "id": "video-tessera-shuttersync",
     "name": "ShutterSync",
     "reading": "しゃったーしんく",
