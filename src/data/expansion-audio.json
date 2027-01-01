@@ -8858,6 +8858,188 @@
     "genre": "スピーカー・音響処理"
   },
   {
+    "id": "audio-karray-kobra",
+    "name": "Kobra",
+    "reading": "こぶら",
+    "english": "K-array Kobra (KK52 I / KK102 I)",
+    "aliases": [
+      "K-array Kobra",
+      "karray kobra",
+      "KK52",
+      "KK52 I",
+      "Kobra-KK52 I",
+      "KK102",
+      "KK102 I",
+      "Kobra-KK102 I"
+    ],
+    "category": "audio",
+    "subcategory": "機材・ソフト",
+    "definition": "イタリアK-arrayの、幅約6cmのとても細いラインアレイスピーカー。長さ50cmのKK52 Iと、1mのKK102 Iがある。目立たせずに声や音楽を届けたい劇場・礼拝堂・店舗などで使う。",
+    "detail": "ひとことで言うと「柱や壁に溶け込む、棒のようなスピーカー」。ステンレスの細い箱に、2インチの小さなスピーカーを縦にすき間なく並べてある。横には120°と広く、縦には狭く音が出るので、天井や床に余計な音を当てにくく、響きの多い場所でも声が聞き取りやすい。縦の広がりは背面のスイッチで、狭いSPOTと広いFLOODから選べる。アンプは内蔵しておらず、150Hzより下の低音は受け持たないので、専用の設定（プリセット）が入ったK-arrayのアンプと、必要に応じてサブウーファーを組み合わせて使う。",
+    "usage": "客席の左右に立てる小型のメイン、ステージ前のフロントフィル、舞台上のモニター、柱や壁に付ける常設の拡声に使う。",
+    "examples": [
+      "長さを選ぶとき：KK52 Iは50cmで8発、KK102 Iは1mで16発。長いKK102 Iのほうが縦の広がりを絞れて、音も大きい。2機種をつないで1本の列にもできる。",
+      "縦の広がりを決めるとき：1本だけで近くの人に広く聞かせるならFLOOD、遠くまで飛ばすときやモニターに使うときはSPOT。何本かつないで列にするときは、すべてSPOTにする。",
+      "アンプにつなぐとき：背面のインピーダンススイッチをアンプに合わせる。KA104・KA208や、アンプ内蔵サブウーファーKS1 I〜KS4 Iにつなぐなら、高いほう（KK52 Iは64Ω、KK102 Iは32Ω）にする。",
+      "本数を決めるとき：上のアンプなら、1チャンネルにKK102 I（32Ω）は8本、KK52 I（64Ω）は16本まで。KA34・KA68で十分な音量を出すなら、低いほうのインピーダンスで、KK102 I（8Ω）は2本、KK52 I（16Ω）は4本まで。",
+      "続けてつなぐとき：speakONの口は両端に1つずつあり、どちらも同じ働き。片方に入れ、もう片方から次の1本へ渡せる。音が出るのは1+/1-で、2+/2-は素通しになる。",
+      "ステージ前や足元に置くとき：ゴムの台KK-STAGEで横向きに寝かせる。角度は0°・30°・45°の3通り。",
+      "持ち運びのセットで使うとき：KK102 Iとサブウーファーを組んだPinnacle-KR102 II（KK102 Iが2本）とKR202 II（同4本）がある。",
+      "使用例：ロンドンのロイヤル・オペラ・ハウスは、張り出し舞台にKK102を8本組み込んでフロントフィルにした。国内では、増上寺で行われたTrue Colors Festival 2025のコンサートで、KK102 IとサブウーファーKS3 Iの組み合わせをサイドフィルに使った。"
+    ],
+    "pitfalls": [
+      "インピーダンスを低いほうにしたまま大きなアンプ（KA104・KA208、KS1 I〜KS4 I）につなぐと、スピーカーを壊す危険が高いと適合表にある。",
+      "スイッチは背面のプレートの下にあり、外から設定が見えにくい。設置する前に、全部の向きをそろえて確かめる。",
+      "KA02 I・KA04・KA18のような小さいアンプでは、音量が6dBより大きく下がるため推奨されていない。",
+      "名前の最後の「I」は「Mark I」のこと。古い資料には、防塵・防水IP54や最大音圧130dB（KK102）など、今と違う数字が載っている。測り方も違うので、そのまま比べない。",
+      "IP65になるのは、使わない口をふさぐキャップ（K-IP65KITA）や、つないだ口を覆うカバー（K-IP65KITB）を付けたとき。屋外ではスイッチを覆うプレートも外さない。",
+      "同じK-arrayの細長いスピーカーでも、Vyperはアルミの薄型、Pythonは3.15インチ、Kaymanは4インチのスピーカーを使う別のシリーズ。",
+      "つなぐ・吊る金具は、現行のものが「K-JOINT3」「K-FLY3」、以前のものが「K-JOINT2」「K-FLY2」。吊り方や本数は、金具の説明書と設計者の確認に従う。"
+    ],
+    "japan": "輸入代理店はオーディオブレインズ。2024年7月1日にI.S.D.Japanから引き継いだ。製品ページにはKK52 IとKK102 Iが載っているが、価格の記載はない。",
+    "us": "K-array Kobra-KK52 I / Kobra-KK102 I。",
+    "uk": "K-array Kobra-KK52 I / Kobra-KK102 I。",
+    "europe": "イタリアのK-arrayの製品。メーカーは「line array element」（ラインアレイを組むための1本）と呼ぶ。",
+    "note": "2027年1月時点で、メーカーのサイトにはKK52 IとKK102 Iが現行品として載っている。塩分や湿気に強い処理をしたマリン仕様もある。",
+    "related": [
+      "ラインアレイ",
+      "メインスピーカー",
+      "フロントフィル",
+      "モニタースピーカー",
+      "パッシブスピーカー",
+      "インピーダンス",
+      "パワーアンプ",
+      "サブウーファー",
+      "speakON"
+    ],
+    "regions": [
+      "JP",
+      "US",
+      "UK",
+      "EU"
+    ],
+    "sources": [
+      {
+        "label": "K-array｜Kobraシリーズ",
+        "url": "https://www.k-array.com/en/products/line/kobra"
+      },
+      {
+        "label": "K-array｜Kobra-KK52 I",
+        "url": "https://www.k-array.com/en/product/kobra-kk52"
+      },
+      {
+        "label": "K-array｜Kobra-KK102 I",
+        "url": "https://www.k-array.com/en/product/kobra-kk102"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobraシリーズ",
+        "url": "https://audiobrains.com/product/k-array/kobra-series/"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobra-KK52 I 仕様書",
+        "url": "https://audiobrains.com/data/k-array/spec/kobra-kk52i.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobra-KK102 I 仕様書",
+        "url": "https://audiobrains.com/data/k-array/spec/kobra-kk102i.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobra ユーザーガイド Ver. 3.1",
+        "url": "https://audiobrains.com/data/k-array/manual/kobra.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜K-array アンプ・スピーカー適合表（2026年4月28日版）",
+        "url": "https://audiobrains.com/data/k-array/others/maching-table.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜K-array製品一覧",
+        "url": "https://audiobrains.com/product/k-array/"
+      },
+      {
+        "label": "オーディオブレインズ｜Pinnacle-KR102 II",
+        "url": "https://audiobrains.com/product/k-array/pinnacle-system/pinnacle-kr102ii/"
+      },
+      {
+        "label": "オーディオブレインズ｜Pinnacle-KR202 II",
+        "url": "https://audiobrains.com/product/k-array/pinnacle-system/pinnacle-kr202ii/"
+      },
+      {
+        "label": "オーディオブレインズ｜輸入代理店業務の開始（2024年）",
+        "url": "https://audiobrains.com/news/20240603/"
+      },
+      {
+        "label": "オーディオブレインズ｜True Colors Festival 2025の導入事例",
+        "url": "https://audiobrains.com/case/true-colors-festival/"
+      },
+      {
+        "label": "K-array｜Royal Opera Houseの導入事例",
+        "url": "https://www.k-array.com/en/post/royal-opera-house"
+      },
+      {
+        "label": "K-array｜KK52 / KK102 User Guide Ver. 2.1（Full Compass掲載）",
+        "url": "https://www.fullcompass.com/common/files/26626-KArrayKK102UserGuide.pdf"
+      }
+    ],
+    "kind": "equipment",
+    "verifiedAt": "2027-01-02",
+    "manufacturer": "K-array",
+    "specs": [
+      {
+        "label": "種類",
+        "value": "KK52 I（50cm） / KK102 I（1m）。どちらもアンプなし（パッシブ）"
+      },
+      {
+        "label": "スピーカー構成",
+        "value": "2インチ×8（KK52 I） / 2インチ×16（KK102 I）"
+      },
+      {
+        "label": "再生帯域（-6dB）",
+        "value": "150Hz〜18kHz（専用プリセット使用時）"
+      },
+      {
+        "label": "最大音圧（ピーク）",
+        "value": "120dB（KK52 I） / 126dB（KK102 I）"
+      },
+      {
+        "label": "定格入力",
+        "value": "200W（KK52 I） / 400W（KK102 I）"
+      },
+      {
+        "label": "音の広がり・横",
+        "value": "120°"
+      },
+      {
+        "label": "音の広がり・縦",
+        "value": "SPOT 10°・FLOOD 60°（KK52 I） / SPOT 7°・FLOOD 35°（KK102 I）"
+      },
+      {
+        "label": "インピーダンス",
+        "value": "16Ωか64Ω（KK52 I） / 8Ωか32Ω（KK102 I）。スイッチで選ぶ"
+      },
+      {
+        "label": "入力端子",
+        "value": "speakON（NL4）×2、並列"
+      },
+      {
+        "label": "防塵・防水",
+        "value": "IP64。別売りのキャップやカバーでIP65"
+      },
+      {
+        "label": "規格",
+        "value": "EN 54-24:2008（非常放送用スピーカーの欧州規格）に適合"
+      },
+      {
+        "label": "色",
+        "value": "黒、白、RAL番号での指定色"
+      },
+      {
+        "label": "大きさ・重さ",
+        "value": "幅59×高さ497×奥行81mm、2.3kg（KK52 I） / 幅59×高さ1,000×奥行81mm、4.8kg（KK102 I）"
+      }
+    ],
+    "genre": "スピーカー・音響処理"
+  },
+  {
     "id": "audio-nadia-platform",
     "name": "NADIA",
     "reading": "なでぃあ",
