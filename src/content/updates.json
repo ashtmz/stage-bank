@@ -1,5 +1,205 @@
 [
   {
+    "id": "2027-01-02-01",
+    "date": "2027-01-02",
+    "title": "機材にKobra（K-array）を追加",
+    "summary": "K-arrayの細型ラインアレイスピーカーKobra（KK52 I / KK102 I）を機材ページに追加し、関連する用語からもたどれるようにしました。",
+    "type": "update",
+    "total": 1260,
+    "contentHash": "9675b3aa63f499e88b4f7ff2aceec167a9c4eafa9b4b73c9d3a5eed2e98e5305",
+    "added": [
+      {
+        "id": "audio-karray-kobra",
+        "name": "Kobra",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "イタリアK-arrayの、幅約6cmのとても細いラインアレイスピーカー。長さ50cmのKK52 Iと、1mのKK102 Iがある。目立たせずに声や音楽を届けたい劇場・礼拝堂・店舗などで使う。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-frontfill",
+        "name": "フロントフィル",
+        "category": "audio",
+        "kind": "term",
+        "summary": "メインスピーカーだけでは届きにくい客席前方を補うスピーカー。主系統と音量や音の到達時間を合わせて設計する。",
+        "previousName": "フロントフィル",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-impedance",
+        "name": "インピーダンス",
+        "category": "audio",
+        "kind": "term",
+        "summary": "交流信号の流れにくさを表す量で、単位はオーム。音響機器では出力側と入力側の関係が接続条件に影響する。",
+        "previousName": "インピーダンス",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-line-array",
+        "name": "ラインアレイ",
+        "category": "audio",
+        "kind": "term",
+        "summary": "複数のスピーカーユニットや筐体を列状に配置して、相互の干渉を含めた指向性を設計するスピーカー構成。",
+        "previousName": "ラインアレイ",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-main",
+        "name": "メインスピーカー",
+        "category": "audio",
+        "kind": "term",
+        "summary": "客席へ主な音を届けるスピーカー系統。左右構成、中央構成など会場により異なり、補助スピーカーと組み合わせて使う。",
+        "previousName": "メインスピーカー",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-monitor",
+        "name": "モニタースピーカー",
+        "category": "audio",
+        "kind": "term",
+        "summary": "舞台上の出演者へ必要な音を返すスピーカー。床置きのくさび形が代表的だが、配置や形状にはさまざまな種類がある。",
+        "previousName": "モニタースピーカー",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-passive",
+        "name": "パッシブスピーカー",
+        "category": "audio",
+        "kind": "term",
+        "summary": "駆動用パワーアンプを内蔵せず、外部アンプからスピーカー用の信号を受けるスピーカー。対応するアンプや配線を要する。",
+        "previousName": "パッシブスピーカー",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-subwoofer",
+        "name": "サブウーファー",
+        "category": "audio",
+        "kind": "term",
+        "summary": "低い周波数帯域の再生を主に担当するスピーカー。メイン系統と帯域を分担し、設置や時間・極性の関係が再生に影響する。",
+        "previousName": "サブウーファー",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Shure｜Should I match impedances of my microphone to my mixer?",
+        "url": "https://service.shure.com/articles/en_US/Knowledge/should-i-match-impedances-of-my-microphone-to-my-mixer"
+      },
+      {
+        "label": "Extron｜Audio Gain Structure Best Practices",
+        "url": "https://media.extron.com/public/download/files/whitepaper/gain_structure_best_practices_rev_c.pdf"
+      },
+      {
+        "label": "ヤマハ｜PAビギナーズガイド・ケーブルと端子",
+        "url": "https://jp.yamaha.com/audio/portable-pa/explore/pa-beginners-guide/equipments/cable.html"
+      },
+      {
+        "label": "ヤマハ｜Using DSP, Part 1: Powered Loudspeakers",
+        "url": "https://hub.yamaha.com/proaudio/livesound/using-dsp-part-1-powered-loudspeakers/"
+      },
+      {
+        "label": "Leeds Conservatoire｜Technical Survival Guide",
+        "url": "https://www.leedsconservatoire.ac.uk/media/u1gm0nd2/lc-technical-survival-guide-2021.pdf"
+      },
+      {
+        "label": "Shure｜Personal Monitor Systems",
+        "url": "https://content-files.shure.com/Pubs/psm-selection-and-operation-of-personal-monitor-systems/us_pro_guidepersonalmonitor_ea.pdf"
+      },
+      {
+        "label": "全国公立文化施設協会・劇場用語ハンドブック",
+        "url": "https://www.zenkoubun.jp/publication/pdf/afca/h25_yougo_hb2014.pdf"
+      },
+      {
+        "label": "Allen & Heath｜SQ+ Routing",
+        "url": "https://support.allen-heath.com/hc/en-gb/articles/46600488459025-SQ-Routing"
+      },
+      {
+        "label": "ヤマハ｜Loudspeakers",
+        "url": "https://usa.yamaha.com/products/contents/proaudio/loudspeakers/index.html"
+      },
+      {
+        "label": "L-Acoustics｜L1 System",
+        "url": "https://l-acoustics.com/products/l1-system/"
+      },
+      {
+        "label": "K-array｜Kobraシリーズ",
+        "url": "https://www.k-array.com/en/products/line/kobra"
+      },
+      {
+        "label": "K-array｜Kobra-KK52 I",
+        "url": "https://www.k-array.com/en/product/kobra-kk52"
+      },
+      {
+        "label": "K-array｜Kobra-KK102 I",
+        "url": "https://www.k-array.com/en/product/kobra-kk102"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobraシリーズ",
+        "url": "https://audiobrains.com/product/k-array/kobra-series/"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobra-KK52 I 仕様書",
+        "url": "https://audiobrains.com/data/k-array/spec/kobra-kk52i.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobra-KK102 I 仕様書",
+        "url": "https://audiobrains.com/data/k-array/spec/kobra-kk102i.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobra ユーザーガイド Ver. 3.1",
+        "url": "https://audiobrains.com/data/k-array/manual/kobra.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜K-array アンプ・スピーカー適合表（2026年4月28日版）",
+        "url": "https://audiobrains.com/data/k-array/others/maching-table.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜K-array製品一覧",
+        "url": "https://audiobrains.com/product/k-array/"
+      },
+      {
+        "label": "オーディオブレインズ｜Pinnacle-KR102 II",
+        "url": "https://audiobrains.com/product/k-array/pinnacle-system/pinnacle-kr102ii/"
+      },
+      {
+        "label": "オーディオブレインズ｜Pinnacle-KR202 II",
+        "url": "https://audiobrains.com/product/k-array/pinnacle-system/pinnacle-kr202ii/"
+      },
+      {
+        "label": "オーディオブレインズ｜輸入代理店業務の開始（2024年）",
+        "url": "https://audiobrains.com/news/20240603/"
+      },
+      {
+        "label": "オーディオブレインズ｜True Colors Festival 2025の導入事例",
+        "url": "https://audiobrains.com/case/true-colors-festival/"
+      },
+      {
+        "label": "K-array｜Royal Opera Houseの導入事例",
+        "url": "https://www.k-array.com/en/post/royal-opera-house"
+      },
+      {
+        "label": "K-array｜KK52 / KK102 User Guide Ver. 2.1（Full Compass掲載）",
+        "url": "https://www.fullcompass.com/common/files/26626-KArrayKK102UserGuide.pdf"
+      }
+    ]
+  },
+  {
     "id": "2026-12-31-01",
     "date": "2026-12-31",
     "title": "照明用語「コンモ」を追加",

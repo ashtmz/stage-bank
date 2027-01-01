@@ -5132,7 +5132,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "メインスピーカーだけでは届きにくい客席前方を補うスピーカー。主系統と音量や音の到達時間を合わせて設計する。",
-    "hash": "5110d4bbbbe5dbdff8b9f060e0ca3320c4f62aa48ae29ea39dc4fafd37e3e5d5",
+    "hash": "5ca9dbc8c54d8b4dce7013047847c629a6cc1019b57ba6f6b728d712152181a4",
     "fields": {
       "id": "3047044421dda44d677266a5961e8446bc6842ac27db988f7d2dc99e426a5fe3",
       "name": "c423f72473cf3056a7893a434de25094dc4f9096a1bcb0216fc2180dff8d0fe6",
@@ -5147,7 +5147,7 @@
       "us": "843b8495f545faa65f71923928d75ea0e1b988bd33fe41294fc917e33f5a11b8",
       "uk": "843b8495f545faa65f71923928d75ea0e1b988bd33fe41294fc917e33f5a11b8",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "7a512a8404045d6b67ee163b70cfab2f18f592cd7a73b40f842bbb1d5471c03c",
+      "related": "115ebd62d000bef18900e05bb166dce169846be2fb4deb8f78ffbbfbfff3a9b9",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "24f6f92f08dc45592b4bef0a20981775e392abbf2ca0aa88a4d08271586315ad"
     },
@@ -6119,7 +6119,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "交流信号の流れにくさを表す量で、単位はオーム。音響機器では出力側と入力側の関係が接続条件に影響する。",
-    "hash": "ee3bde1faf37f35e3c4e5c0daf66052dcf345a1298c4aad00918f8b71cb4e34e",
+    "hash": "11b15b11675ce303bed8c4a81b531d4040a4b1ca1178d2625baed0a99fd31c8e",
     "fields": {
       "id": "f2bcd5667d46841c17b77d91b1357fc30ab58bff1b8a832cced14fd0071bdf84",
       "name": "27a801104749760cc41028642b9ceb990e4ef9e6bab38374ce8695184b73ce98",
@@ -6134,7 +6134,7 @@
       "us": "033e426ad1ac6d31cc58717ec557f576cf1fdfe812aa4fd6ee9035cf062cfc21",
       "uk": "033e426ad1ac6d31cc58717ec557f576cf1fdfe812aa4fd6ee9035cf062cfc21",
       "note": "a5497c14ef5b0104fd1322f7c2634a120d386d6955dd1c8a7880197685317aa4",
-      "related": "7518b7cbb4e92e772fd187ac7d1f0c275161ce13ecff8869da16d462783dd1a9",
+      "related": "ae53aa2f7d6e41ed87df42f84e96a90b1a9b492758a9bc81c9b5bf191cdd3540",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "75d562668aeccacea27107db522ea7156e7ed36b4264a52ea832bf4c284c402a",
       "detail": "c8577620c1bc306f94e83b9dde8d551a67bca62a2db966228c0642297dcf521b",
@@ -6724,6 +6724,102 @@
     ]
   },
   {
+    "id": "audio-karray-kobra",
+    "name": "Kobra",
+    "category": "audio",
+    "kind": "equipment",
+    "definition": "イタリアK-arrayの、幅約6cmのとても細いラインアレイスピーカー。長さ50cmのKK52 Iと、1mのKK102 Iがある。目立たせずに声や音楽を届けたい劇場・礼拝堂・店舗などで使う。",
+    "hash": "4195d2e0364226776b9d83927033982b142be1e2b3bf16cc833ba51ea263be5b",
+    "fields": {
+      "id": "a0957bf5391dc3b3e8a51132af43f35a4b0b0885a1189b1719968ff12930c23a",
+      "name": "2a87621daddeff46843b13a7e0306a6db5ca1dceba989a3a0b56c2eeb3cfe539",
+      "reading": "f5574d2a7df6d6e0b906d3678f6532e65a2e00a80db2e14ee57697d1eddd0cab",
+      "english": "b846321f0d5f6e69398179c44c78ccd36bf5434424b4ffd46f2982c5440e05b0",
+      "aliases": "a10c100ad0ee5ee7442cfea2f5e2e1f6be973ac5e545155b3791622c0f5edad0",
+      "category": "53b773b65438e16d4299755882a66687096d63fe3a435d8bb340a718dc1cae29",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "c3889b44d90a13b09af8a40820ba150b0831a91d1461233595aeeb2954e3c81f",
+      "detail": "0016c75f02d8ea6ccc35294f9bc59bf47851fc449a3545bbb2bca580abf88495",
+      "usage": "c0146fcb05473ba587fe75c650cc959487b8ad2cbb0b2113fefb65864e259496",
+      "examples": "ceb6e3bf8d7a861f6732b70aca57a13315e91737e4381d0a10d329c6eb30511a",
+      "pitfalls": "462e04175340ad24836fd4916f2fceabf1e768394d84d6041bef75381c73e671",
+      "japan": "097ce3d146002e116fb0bb4ebcc0152658137c93e9d65c48c82529e9ae09c2e2",
+      "us": "fd62bc99a1d5368574b1d987e5fc354b7d0c02781b55e6c1bd4436cd50da14f2",
+      "uk": "fd62bc99a1d5368574b1d987e5fc354b7d0c02781b55e6c1bd4436cd50da14f2",
+      "europe": "3fd393e32bfc75b93b74959db2dad1eebb68dd8e73812963b37d79f683766d3f",
+      "note": "65375794b1c7767dfa4e10566c9fa76b6bd5e2bd9e4bca9a7846f5308f5e1c89",
+      "related": "fa2bfe3b568a880106933b9be50d2e66437e41a32f16158649728156ffd177dc",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "a0a66632c575549e3f2efafc9277731a7d03936e5b52d0975a1b325c633b51b0",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "8c88f1d0c390194e5d10807398b58e8b49a2b33f17e7be9bde8ef3244c3a789c",
+      "specs": "bfcbaff1821d88c1574c3b041b998c6ed3b7fb59fefabd09a0d1d98612e63370",
+      "genre": "55b8a42cdc84dd961d625f53d2121bc81fcdaf01f2f6dbb4b378dcbfe242e1d6"
+    },
+    "sources": [
+      {
+        "label": "K-array｜Kobraシリーズ",
+        "url": "https://www.k-array.com/en/products/line/kobra"
+      },
+      {
+        "label": "K-array｜Kobra-KK52 I",
+        "url": "https://www.k-array.com/en/product/kobra-kk52"
+      },
+      {
+        "label": "K-array｜Kobra-KK102 I",
+        "url": "https://www.k-array.com/en/product/kobra-kk102"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobraシリーズ",
+        "url": "https://audiobrains.com/product/k-array/kobra-series/"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobra-KK52 I 仕様書",
+        "url": "https://audiobrains.com/data/k-array/spec/kobra-kk52i.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobra-KK102 I 仕様書",
+        "url": "https://audiobrains.com/data/k-array/spec/kobra-kk102i.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜Kobra ユーザーガイド Ver. 3.1",
+        "url": "https://audiobrains.com/data/k-array/manual/kobra.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜K-array アンプ・スピーカー適合表（2026年4月28日版）",
+        "url": "https://audiobrains.com/data/k-array/others/maching-table.pdf"
+      },
+      {
+        "label": "オーディオブレインズ｜K-array製品一覧",
+        "url": "https://audiobrains.com/product/k-array/"
+      },
+      {
+        "label": "オーディオブレインズ｜Pinnacle-KR102 II",
+        "url": "https://audiobrains.com/product/k-array/pinnacle-system/pinnacle-kr102ii/"
+      },
+      {
+        "label": "オーディオブレインズ｜Pinnacle-KR202 II",
+        "url": "https://audiobrains.com/product/k-array/pinnacle-system/pinnacle-kr202ii/"
+      },
+      {
+        "label": "オーディオブレインズ｜輸入代理店業務の開始（2024年）",
+        "url": "https://audiobrains.com/news/20240603/"
+      },
+      {
+        "label": "オーディオブレインズ｜True Colors Festival 2025の導入事例",
+        "url": "https://audiobrains.com/case/true-colors-festival/"
+      },
+      {
+        "label": "K-array｜Royal Opera Houseの導入事例",
+        "url": "https://www.k-array.com/en/post/royal-opera-house"
+      },
+      {
+        "label": "K-array｜KK52 / KK102 User Guide Ver. 2.1（Full Compass掲載）",
+        "url": "https://www.fullcompass.com/common/files/26626-KArrayKK102UserGuide.pdf"
+      }
+    ]
+  },
+  {
     "id": "audio-knee",
     "name": "ニー",
     "category": "audio",
@@ -6968,7 +7064,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "複数のスピーカーユニットや筐体を列状に配置して、相互の干渉を含めた指向性を設計するスピーカー構成。",
-    "hash": "09b2764b4ed57ed633eb8f12ac06955ca32d07b184537cc88287eeb8e4914052",
+    "hash": "ec8a9a8d7ec8b66d3e8915a0e2a9303b0efc33c01c8c12c4b1859fb1cc3ca0d2",
     "fields": {
       "id": "626867b495d20186978fc7777eafbde141b511ccf7ffc98f407eec076e7cf82c",
       "name": "bf200bfb4face22c9fe6af2a883a6fe3c66bd18f90a68967249aa08059e7b8af",
@@ -6983,7 +7079,7 @@
       "us": "7545fe9b3c3171ce790fcb21decbdd7f03424ab407a9cab162eea4e4f62725f2",
       "uk": "7545fe9b3c3171ce790fcb21decbdd7f03424ab407a9cab162eea4e4f62725f2",
       "note": "9b5c72336353c09971bd025470682730a8089913a125e4104a859fb99ef65ccb",
-      "related": "31b61e2595d114b0c928efee55128da651f6211b00a6f0ac7de4b8ddf95b7269",
+      "related": "19d5d97b3dfe45dca7a8b97366a1f68fedffe70fbb4291b1693d24e02cf0b438",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "5d17a0f90dcfe5b6e763fc7c5156585953a0e332de2a5d28ea9c843e3a1d01e9",
       "detail": "8737c4b3e1960f62b9bba24ad30221bf780eb0c01bfa4702d61e897054e7191b",
@@ -7384,7 +7480,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "客席へ主な音を届けるスピーカー系統。左右構成、中央構成など会場により異なり、補助スピーカーと組み合わせて使う。",
-    "hash": "9f89707a9e4bc8d0b32dcd04dbaf843a69362c8933be9664e57880cff7857a29",
+    "hash": "329e99f5d33c3892ed82a5820dd9adaee18b36e411abdcfaa50fe8f49a3e3930",
     "fields": {
       "id": "145c0e5770a1685bd4c7ab791c20512e86ca19332a1cf7acc440281ca6650670",
       "name": "4b28311bcd88c0df75aa6dc5a6dbf95be028cda7f89359b5890a1164025cbd31",
@@ -7399,7 +7495,7 @@
       "us": "053d6c797ca2ec16bbd501aec3afff57fa918fde98427f3751c74db73d8503c7",
       "uk": "053d6c797ca2ec16bbd501aec3afff57fa918fde98427f3751c74db73d8503c7",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "eb5211e5bcad5b141e566287552f9fe9f539113b13fcafca68f230ad112364a0",
+      "related": "f9f4e91850326b642ef3ca8e623cd6ab758302bb9de24c6f3a3e53e1e3a51b10",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "141240e81c36f68178af3db4c437b5fc5348a5226891982afc5506d2a98deb0f"
     },
@@ -7795,7 +7891,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "舞台上の出演者へ必要な音を返すスピーカー。床置きのくさび形が代表的だが、配置や形状にはさまざまな種類がある。",
-    "hash": "dc19db95267b05744b8e8fe3036aea258dfa5d3611e646deee286df0ad10d89c",
+    "hash": "086444e5c77b61e1af53f1990edf26c9b361c54d05eb0699f7cdafbb631f0596",
     "fields": {
       "id": "d7369c0fdacbc442a91c827819f2b4a9c7330f2d5e1e87693287a39a85cc7e08",
       "name": "4a08d8f34614f11b94f2f5f369dff20ddfe19fd2e1beabca65d2b05cfd10b148",
@@ -7810,7 +7906,7 @@
       "us": "62c77cf0de15e1a8b16a99f068c53b7d540b46e8f8e2d81200bf82cb7148c4b2",
       "uk": "990b7c6206e26b91c56b473bf6d98feccf65664f0ea7f97daca1f60f9dd485c0",
       "note": "8db9ca9593fdb046ebe54d897b96cd9645d580d8cb7f41b560e0609e1964d842",
-      "related": "b8701b4b9792c2c86cd06910fdc74a6ab58a4a37b216253709aeeb9006b3ff89",
+      "related": "e0f0f79069036c3d5f996bc76774b27ac86f1c1aa290537dd75f0331f8cb59da",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "fd16e96066b1c1f3b41bb15b82707f90e4d32258a8229d541ff87d0ddbd5e20b",
       "detail": "f0cef00c5ef4845b0963ad8a6c0d96519ceda800b92412ac06a0c8c1c50de179",
@@ -9081,7 +9177,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "駆動用パワーアンプを内蔵せず、外部アンプからスピーカー用の信号を受けるスピーカー。対応するアンプや配線を要する。",
-    "hash": "10c7d9537b500dbeb584dda1d0b247f266cabc490cff66ad29404b67ec9ea9da",
+    "hash": "760e3eb960a864852a68de4b16fa8d534e35a21437486f759ab06594dfc0637f",
     "fields": {
       "id": "e74654d57235ffd3a6f52a059159536a314aa4139f2db2c49d8f412def4ebfd7",
       "name": "1114cf90055a57373cb9be931f3c560d06e9fa7a2041fef11abb403212f17942",
@@ -9096,7 +9192,7 @@
       "us": "cc69bda145e8977421bdeea84d56e9cf93a7bded9c78284c972c7a18bcde645c",
       "uk": "cc69bda145e8977421bdeea84d56e9cf93a7bded9c78284c972c7a18bcde645c",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "c5cfc9b951777f674c9e68b4a997b812f06926e9da4c9f7a7b004863283f2ad4",
+      "related": "a6b6a899cfc4f95d68a5a5bdd2ea35691f04abb211e635aef829093249950ca8",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "e264326fd091feddda2c95ac9e6d086ae93d8dcc97bf43a27b70e3ffff73f2dd"
     },
@@ -11823,7 +11919,7 @@
     "category": "audio",
     "kind": "term",
     "definition": "低い周波数帯域の再生を主に担当するスピーカー。メイン系統と帯域を分担し、設置や時間・極性の関係が再生に影響する。",
-    "hash": "6820aa0a2b163882407e342a72fdaa661e5a5d0d53558d1ce654d6ec8749dfc3",
+    "hash": "f515eaebb1b0f9214d7533b74a0373dd3797a4fad59a0b34215a3381d5fd3c7b",
     "fields": {
       "id": "cba2c21b5d01fa08af32cb3ee3c6eede34825a823432d7335f7931fdc01bf965",
       "name": "31aa0534f9940fb916aa6f389ea25d15443f15b24181a52987172ccb03efd7ef",
@@ -11838,7 +11934,7 @@
       "us": "7f4dc6714f0a8df5ee35fe27c0f6d2c90506bfad47d9abc98142ab6614005672",
       "uk": "7f4dc6714f0a8df5ee35fe27c0f6d2c90506bfad47d9abc98142ab6614005672",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "70f9f855cd7fd2cb950a6ccb985d6f57dcfa61c9738a8f828e033065084c9faf",
+      "related": "0f73636b9e03941c949dbeafaca849f05afc7da2cae19b482d6fdcfc5853b57e",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "141240e81c36f68178af3db4c437b5fc5348a5226891982afc5506d2a98deb0f"
     },
