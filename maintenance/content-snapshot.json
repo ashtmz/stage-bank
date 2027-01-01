@@ -5284,7 +5284,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "Meyer Soundのスピーカー用プロセッサー。卓からの信号を受けて、スピーカーごとに音量・ディレイ・EQを整えて送り出す。音声はMilan（AVB）のネットワークでも受け渡しできる。",
-    "hash": "053a5a74a94e397449355095b733ae5798f434213d026c10ed985dc63be67d58",
+    "hash": "cffc27503d42566cdc16d2b46a981852320c3b77264d48faf9edf3833e3e8d8c",
     "fields": {
       "id": "79fdc780063fc42df71ad18be26a183930a9ebe3022a7dd55e0f9610663f109d",
       "name": "cf2e1bca22286ba51f895f9d2b32b6b23fb623d0fc67898e8d2059c0f6ac3dbd",
@@ -5302,7 +5302,7 @@
       "us": "ce7307dbadb6ceeb26c850026dfa3f06ec1af7ef0f01834ccf18ed52b181c8c5",
       "uk": "ce7307dbadb6ceeb26c850026dfa3f06ec1af7ef0f01834ccf18ed52b181c8c5",
       "note": "1dc0fa84c75f9a3991dd6aee0aba654ececf48365d5c6d964338814d3b0f17f3",
-      "related": "8852c7d423ddba59d13ac0b0c9cd9d8ea62ecdb67d733932cb3521964cf66909",
+      "related": "898cc35f99e0e7069e1fc844111e23b9c88532cb81510466dbbc5cf8aafd47de",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "c396ce2f2af2e6d8102fb4ac372a39e057330fbb47ab08c385455e21ab338036",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -9972,7 +9972,7 @@
     "category": "audio",
     "kind": "equipment",
     "definition": "米国QSCの、音響・映像・機器制御を1つにまとめる設備向けシステム。「Core」という本体に音の処理と操作を集め、入出力の端末・アンプ・タッチパネルなどをネットワークでつないで使う。",
-    "hash": "aee3407755895a8551f3931fdeee6777bd266b3f28a3abf61df39e68918c0304",
+    "hash": "fcee8cd2080a8f84afca111312bb72354428615d31ed8ca1d26d2ab2b1c3e964",
     "fields": {
       "id": "1d7f00aee721fc7606e3ae45ea965ae1941c9622e846357618765bfcc257a11d",
       "name": "cc31af0ced9de519dfd47534522a7321355434f76ffcb3fc177af2d322d210fc",
@@ -9990,7 +9990,7 @@
       "us": "bbc20783aeeda6bb1b713574717af63567cee2b66961b37691a8b609848e83b5",
       "uk": "bbc20783aeeda6bb1b713574717af63567cee2b66961b37691a8b609848e83b5",
       "note": "42988b6417b906a65707282d971307a630dac89deba697d7ad83950cb7173bb1",
-      "related": "88c71099f83637da27c435b593518eabe3ca618300b36b5f18b43b662ab8ee98",
+      "related": "34f8f73ddbf66d6989052a874e22fbc00d4e1c8e1ccc2e40bd463e3486e0f126",
       "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
       "sources": "ecd3a510d0821bc5efd22f0a1009dccef46f154fe4988b454ee87a439022f314",
       "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
@@ -42081,6 +42081,186 @@
     ]
   },
   {
+    "id": "video-amx",
+    "name": "AMX",
+    "category": "video",
+    "kind": "equipment",
+    "definition": "映像・音響・照明などの機器を、1枚のタッチパネルからまとめて操作するための制御システム。米国AMX（HARMANのブランド）の製品群で、会議室やホールの常設設備に使う。",
+    "hash": "3fc253e97a740594ca2d286b7f8b66e37df5451d371167387f5c9b6d88068541",
+    "fields": {
+      "id": "509c4e0067436b217d0c66763ff44bf376f4ec108ada489a6b76355b066943f1",
+      "name": "b5aaa8cd57e486e713d1a3a67a2747fe286f0c51bf8ef395e891ef0e6486107b",
+      "reading": "867e38951c2c83f37e484524b2dbb0dd2ef37abec09cad7d3cee5bdfd5d27c02",
+      "english": "2013b32ec1addb51fa845d937ec9d61037d78e64ff4a018ae9e973e5e66ca51e",
+      "aliases": "699576b5f1eed5b2ca2ef6ad8a8656af491e3aee31fa0ceaeafc9faf475c21f4",
+      "category": "807f0525549ec1760febbccb23415a1d78b6acbb28b101cbdbff27c394c1c826",
+      "subcategory": "45353c69dad4011f9c35cf24ec0ee1e7f3633b7aea33653090411cacd1e13bd1",
+      "definition": "debc07cbbb0425439766719ce20e90b75f1319be57fa35793b1b29800e61b773",
+      "detail": "04ac4c2be449e77ddcdbc0f76e9b326389cb68562b2f1dc361dc043335c6c8d6",
+      "usage": "9020ca55c66f44c5666ccdf7308905182624799ccb28f7fd5aa5959dbeb574a0",
+      "examples": "87d3f3f7840fdff09f78d8edc4c0758d78b9256c96913c2b8094517a48df92e2",
+      "pitfalls": "36cd35d956b73a1ce5c97b40e6e305dd4098c5aed6a6896c8ec1ad3f8fa6cddf",
+      "japan": "9274bfd2bace5bcf321f7214176733470bd3a9f80d47ced9bffa949bd6d8516d",
+      "us": "b67b66650c51d0871dd1e361cbc15df04bd79b37d15ff5128cef9edd6dcfad4c",
+      "uk": "dfc86c148fa8534543571b7317cf46e45cd403eefa9d0a5a08e6eb0e54eb7914",
+      "note": "57e68b3d7ca5b61cc82bc9fc7dcf91190835579779378dcd8d2599e867e1bc59",
+      "related": "b843cbbf56aae572efd17d6dd41cf20367438decf5509f99dffabedd006ed7c7",
+      "regions": "9b02ddb6652c759e9a7100323f2b98e2870bf9e45c0a387c3fede3ab05211c5c",
+      "sources": "466c439b895a618d0e3656575e9255abfb169ba226bb382343fef25e0f5276e0",
+      "kind": "01e60fe696dab701fb969fd0ed3091dab1fa1c1bc0c149714382d00d5320db9c",
+      "manufacturer": "ffcaa393b7b334f787ae13ad420c9856add0cd32a8e4f9db2b4ab41d14b88725",
+      "version": "d0164caeaf6f18f3f017dc20600a93d5f3a178d38ab721fc993e236e98413b8d",
+      "specs": "7fdb7b06b8e6139c93e214916967aa2cf1dbadfb5557e0f431a9dc785885e6b0",
+      "genre": "8c1ec63524810aa8e1e10d1d4d5c21063c1333b4a57e8f0e872d205194ec9d07"
+    },
+    "sources": [
+      {
+        "label": "AMX｜MUSE Controllers",
+        "url": "https://www.amx.com/en-US/product_families/muse-controllers"
+      },
+      {
+        "label": "AMX｜NetLinx NX Controllers",
+        "url": "https://www.amx.com/en-US/product_families/netlinx-nx-controllers"
+      },
+      {
+        "label": "AMX｜Varia",
+        "url": "https://www.amx.com/en-US/product_families/varia"
+      },
+      {
+        "label": "HARMAN｜MU-Series Automation Controllers Instruction Manual（2024年1月22日版、B&H掲載）",
+        "url": "https://www.bhphotovideo.com/lit_files/1224260.pdf"
+      },
+      {
+        "label": "HARMAN｜AMX MUSE Programming Guide rev. 1.7",
+        "url": "https://adn.harmanpro.com/site_elements/resources/26380_1772840319/AMX%20MUSE%2C%20Programming%20Guide%2C%20rev_1-7_original.pdf"
+      },
+      {
+        "label": "HARMAN｜AMX MUSE Automator User Guide rev. 1.3",
+        "url": "https://adn.harmanpro.com/site_elements/resources/26343_1771000108/AMX%20MUSE,%20Automator%20User%20Guide,%20rev_1-3_original.pdf"
+      },
+      {
+        "label": "HARMAN｜AMX MUSE発表（2023年9月20日）",
+        "url": "https://pro.harman.com/news/amx-introduces-amx-muse-automation-platform-and-four-new-controllers"
+      },
+      {
+        "label": "HARMAN Professional Forums｜AMX Muse",
+        "url": "https://proforums.harman.com/amx/discussion/139041/amx-muse"
+      },
+      {
+        "label": "HARMAN｜AMX Varia G5 Control Persona",
+        "url": "https://pro.harman.com/insights/amx/enterprise-av-control-amx-varia-g5-control-persona/"
+      },
+      {
+        "label": "HARMAN｜AMX買収完了（2014年6月13日）",
+        "url": "https://news.harman.com/releases/harman-completes-acquisition-of-amx"
+      },
+      {
+        "label": "ヒビノエレクトリ｜AMX 日本語サイト",
+        "url": "https://amxjp.net/"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-1000",
+        "url": "https://amxjp.net/MU-1000.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-1300",
+        "url": "https://amxjp.net/MU-1300.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-2300",
+        "url": "https://amxjp.net/MU-2300.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-3300",
+        "url": "https://amxjp.net/MU-3300.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-1200",
+        "url": "https://amxjp.net/NX-1200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-2200",
+        "url": "https://amxjp.net/NX-2200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-3200",
+        "url": "https://amxjp.net/NX-3200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-4200",
+        "url": "https://amxjp.net/NX-4200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-SL50",
+        "url": "https://amxjp.net/VARIA-SL50.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-SL80",
+        "url": "https://amxjp.net/VARIA-SL80.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-100",
+        "url": "https://amxjp.net/VARIA-100.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-80",
+        "url": "https://amxjp.net/VARIA-80.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-150",
+        "url": "https://amxjp.net/VARIA-150.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MT-1002（在庫限りの表示）",
+        "url": "https://amxjp.net/MT-1002.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜TPC-IPA（TPControlのライセンス）",
+        "url": "https://amxjp.net/TPC-IPA.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜DVX-3266-4K",
+        "url": "https://amxjp.net/DVX-3266-4K.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NMX-ENC-N2612S（SVSI）",
+        "url": "https://amxjp.net/NMX-ENC-N2612S.html"
+      },
+      {
+        "label": "サウンドビジョン｜AMX",
+        "url": "https://www.soundvision.co.jp/corporate_product/avsystem/amx/"
+      },
+      {
+        "label": "d&b audiotechnik｜AMXとの統合",
+        "url": "https://www.dbaudio.com/jp/ja/solutions/integration-and-interoperability/amx/"
+      },
+      {
+        "label": "レスター｜讀賣テレビ放送 ホール映像音響設備",
+        "url": "https://www.restargp.com/service/case/solutions200501ytv/"
+      },
+      {
+        "label": "HARMAN｜Seongnam Arts Center の導入事例",
+        "url": "https://pro.harman.com/case_studies/seongnam-arts-center-south-korea"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY Network Platform",
+        "url": "https://docs.meyersound.com/products/en/galileo-galaxy-network-platform.html"
+      },
+      {
+        "label": "Smart Workplace Guide｜Crestron vs AMX vs Extron",
+        "url": "https://smartworkplaceguide.com/av-technology/crestron-vs-amx-vs-extron-2026-av-control-system-compared/"
+      },
+      {
+        "label": "ENTTEC｜A Short History of DMX512（AMX192）",
+        "url": "https://support.enttec.com/dmx/dmx-basics/a-short-history-of-dmx512"
+      },
+      {
+        "label": "Wikipedia｜AMX192",
+        "url": "https://en.wikipedia.org/wiki/AMX192"
+      }
+    ]
+  },
+  {
     "id": "video-aspect",
     "name": "アスペクト比",
     "category": "video",
@@ -46367,7 +46547,7 @@
     "category": "video",
     "kind": "term",
     "definition": "光学系を使って映像をスクリーンや舞台面へ投影する機器。設置条件、明るさ、レンズの選定が画面に影響する。",
-    "hash": "cda7e40dd5dfc8bcc8610c14274302dd8cddebefb999a41f1d0d3ac1b4a8d460",
+    "hash": "e77b1317971b4a75edcfddef98b26baff249299a1163a5f3e4994a4da08a5fc6",
     "fields": {
       "id": "d8687ab60455b9be6df1511085d0101b1cb0bf6de9a88ab6a3ab02c2115e37dd",
       "name": "f41bd1e16126f5901f693883bcde6901657267c59899f95707916fa11c014cb7",
@@ -46382,7 +46562,7 @@
       "us": "fa0e916440e2a6ec4e19c8d8386ed775786bf8bf7c57e23eeac7aba8481bf6c3",
       "uk": "fa0e916440e2a6ec4e19c8d8386ed775786bf8bf7c57e23eeac7aba8481bf6c3",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "24095502846a6ece6b4dbd9848dfe478032557f61d4f7392004ba925c237c797",
+      "related": "2593d8fa5171a3472056249bdcb53010f086dabee74a9855d20c6b60e7af3c45",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "d1cbbf5248091da505ba581d7fa55fe5cc7470c4adf557ddb311978266310c69"
     },
@@ -47573,7 +47753,7 @@
     "category": "video",
     "kind": "term",
     "definition": "複数の映像入力から出力する映像を選び、切替や合成を行う機器。音響のミキサーとは扱う主信号が異なる。",
-    "hash": "81bc89f4311c45c48bf5c003017de686fae14ae361f7072a635524c477d26534",
+    "hash": "50d7df13ddbdc94d10eeadf8eb02da278e83ff982b49e605801e7123dbaee369",
     "fields": {
       "id": "3b4afd87a33b5a9182cefa6a85115783fe60022899876e5b46ab0f57ca363e38",
       "name": "da2b11aab6ecce336fdaf2691871271984080219e938f816b6bcb4c48a95a35e",
@@ -47588,7 +47768,7 @@
       "us": "411e02ae00f8b66567c57315a5b51219c468c9ca9bdd888fa2e104f35da8e0a5",
       "uk": "e59fac73ab251036606957efc199d372f1ad1a166641133fa74b0fcbb0bcbb2e",
       "note": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
-      "related": "620ff7c1abfe217049e514d696bf66c2a34bba9b5377d8de6b833fde2ae3187f",
+      "related": "bfb5f87df91865402fa83d07a2ffd9f3ede8bfe00bc75fd3a19129561b96d4a8",
       "regions": "5a62ed0749d6f369972a500bd2e3cfda013334b9da5d3f8c94cd8539bbd368ec",
       "sources": "a0a3bb7dd539d91fe707b72ea209da592ce580c13ae8630459c1094dccba5ee9"
     },

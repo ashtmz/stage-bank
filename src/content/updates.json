@@ -1,5 +1,376 @@
 [
   {
+    "id": "2027-01-02-02",
+    "date": "2027-01-02",
+    "title": "機材「AMX」を追加",
+    "summary": "映像・音響・照明をまとめて操作するHARMANの制御システムAMXを、MUSEとNetLinx NXの2系統、タッチパネルVariaを含む1項目として追加し、機材のジャンル「統合制御システム」を新設しました。",
+    "type": "update",
+    "total": 1261,
+    "contentHash": "02ce815de72bb46eb3d9875684d9010b4929a717497370aed069136ff6b371d9",
+    "added": [
+      {
+        "id": "video-amx",
+        "name": "AMX",
+        "category": "video",
+        "kind": "equipment",
+        "summary": "映像・音響・照明などの機器を、1枚のタッチパネルからまとめて操作するための制御システム。米国AMX（HARMANのブランド）の製品群で、会議室やホールの常設設備に使う。"
+      }
+    ],
+    "changed": [
+      {
+        "id": "audio-galileo-galaxy",
+        "name": "GALAXY",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "Meyer Soundのスピーカー用プロセッサー。卓からの信号を受けて、スピーカーごとに音量・ディレイ・EQを整えて送り出す。音声はMilan（AVB）のネットワークでも受け渡しできる。",
+        "previousName": "GALAXY",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "audio-qsys",
+        "name": "Q-SYS",
+        "category": "audio",
+        "kind": "equipment",
+        "summary": "米国QSCの、音響・映像・機器制御を1つにまとめる設備向けシステム。「Core」という本体に音の処理と操作を集め、入出力の端末・アンプ・タッチパネルなどをネットワークでつないで使う。",
+        "previousName": "Q-SYS",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "video-projector",
+        "name": "プロジェクター",
+        "category": "video",
+        "kind": "term",
+        "summary": "光学系を使って映像をスクリーンや舞台面へ投影する機器。設置条件、明るさ、レンズの選定が画面に影響する。",
+        "previousName": "プロジェクター",
+        "fields": [
+          "related"
+        ]
+      },
+      {
+        "id": "video-switcher",
+        "name": "映像スイッチャー",
+        "category": "video",
+        "kind": "term",
+        "summary": "複数の映像入力から出力する映像を選び、切替や合成を行う機器。音響のミキサーとは扱う主信号が異なる。",
+        "previousName": "映像スイッチャー",
+        "fields": [
+          "related"
+        ]
+      }
+    ],
+    "removed": [],
+    "sources": [
+      {
+        "label": "Meyer Sound｜Galileo GALAXY",
+        "url": "https://meyersound.com/product/galileo-galaxy/"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY Network Platform",
+        "url": "https://docs.meyersound.com/products/en/galileo-galaxy-network-platform.html"
+      },
+      {
+        "label": "Meyer Sound｜GALAXY Enclosures and I/O",
+        "url": "https://docs.meyersound.com/products/en/galaxy-enclosures-and-i-o.html"
+      },
+      {
+        "label": "Meyer Sound｜Datasheet — Galileo GALAXY 816",
+        "url": "https://docs-prod.meyersound.com/products/en/datasheet---galileo-galaxy-816.html"
+      },
+      {
+        "label": "Meyer Sound｜User Guide — Galileo GALAXY",
+        "url": "https://docs.meyersound.com/products/en/user-guide---galileo-galaxy.html"
+      },
+      {
+        "label": "Meyer Sound｜Low-Mid Beam Control",
+        "url": "https://docs.meyersound.com/products/en/low-mid-beam-control.html"
+      },
+      {
+        "label": "Meyer Sound｜Galileo GALAXY 発表（2016年）",
+        "url": "https://meyersound.com/news/galileo-galaxy-infocomm"
+      },
+      {
+        "label": "Q-SYS｜Core 24f",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-24f/"
+      },
+      {
+        "label": "Q-SYS｜Core 8 Flex",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-8-flex/"
+      },
+      {
+        "label": "Q-SYS｜Core Nano",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/core-nano/"
+      },
+      {
+        "label": "Q-SYS｜NV-32-H (Core Capable)",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/nv-32-h-core-capable/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X10",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x10/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X20r",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x20r/"
+      },
+      {
+        "label": "Q-SYS｜Server Core X50r",
+        "url": "https://www.qsys.com/products-solutions/q-sys/processing/server-core-x50r/"
+      },
+      {
+        "label": "Q-SYS｜Core Comparison Chart",
+        "url": "https://www.qsys.com/resource-files/productresources/dn/dsp_cores/q_dn_core_comparison_chart.pdf"
+      },
+      {
+        "label": "Q-SYS｜QIO Series",
+        "url": "https://www.qsys.com/products-solutions/q-sys/control-io-controllers/qio-series/"
+      },
+      {
+        "label": "Q-SYS｜CX-Q Series（生産終了の表示）",
+        "url": "https://www.qsys.com/products-solutions/q-sys/audio-network-amplifiers/cx-q-series/"
+      },
+      {
+        "label": "Q-SYS｜Discontinued Q-SYS Processors",
+        "url": "https://www.qsys.com/products-solutions/discontinued-products/q-sys-legacy-dsp/"
+      },
+      {
+        "label": "Q-SYS｜Q-SYS Designer Software",
+        "url": "https://www.qsys.com/products-solutions/q-sys/software/q-sys-designer-software/"
+      },
+      {
+        "label": "Q-SYS Help｜What's New in Q-SYS 10.5",
+        "url": "https://help.qsys.com/Content/Q-Sys_Designer/QDS_Release_Notes.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Installing and Updating Q-SYS Software and Firmware",
+        "url": "https://help.qsys.com/Content/Q-Sys_Designer/0015_Installing_Q-SYS.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Software Requirements",
+        "url": "https://help.qsys.com/Content/Q-SYS_Compatibility/Software_Requirements.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Compatibility by Software Version",
+        "url": "https://help.qsys.com/Content/Q-SYS_Compatibility/Hardware_Compatibility_QDS_Version.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Licensing",
+        "url": "https://help.qsys.com/content/Core_Manager/Core_Management/Licensing.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Q-SYS Redundancy",
+        "url": "https://help.qsys.com/content/Redundancy/Redundancy.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Q-SYS Core Redundancy",
+        "url": "https://help.qsys.com/Content/Redundancy/Redundancy_Core.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Clocking, Audio, Video, & Control",
+        "url": "https://help.qsys.com/Content/Networking/Clocking_Audio_Video_Control.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Network Switches & Infrastructure",
+        "url": "https://help.qsys.com/q-sys_10.0/Content/Networking/Switches_Infrastructure.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Dante Audio",
+        "url": "https://help.qsys.com/q-sys_10.3/Content/Networking/Dante_Audio.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Software Dante TX",
+        "url": "https://help.qsys.com/Content/Schematic_Library/soft_dante_output.htm"
+      },
+      {
+        "label": "Q-SYS Help｜Other Networked Audio（AES67・AVB）",
+        "url": "https://help.qsys.com/q-sys_10.3/Content/Networking/Other_Networked_Audio.htm"
+      },
+      {
+        "label": "Q-SYS｜Royal Theatre の導入事例",
+        "url": "https://www.qsys.com/resources/news/detail/vancouver-islands-largest-performance-theatre-selects-q-sys-for-network-audio-and-control/"
+      },
+      {
+        "label": "Q-SYS｜One Night Records の導入事例",
+        "url": "https://www.qsys.com/resource-files/casestudies/q_cs_onenightrecords_case_study.pdf"
+      },
+      {
+        "label": "Q-SYS｜横浜スタジアムの導入事例",
+        "url": "https://jp.qsys.com/resources/news/detail/yokohama-stadium-hits-a-home-run-with-the-q-sys-audio-video-and-control-ecosystem/"
+      },
+      {
+        "label": "AV.technology｜Footbridge Theatre",
+        "url": "https://av.technology/case-studies/footbridge-theatre"
+      },
+      {
+        "label": "音響特機｜QSC社輸入代理店業務終了のご案内",
+        "url": "https://www.otk.co.jp/media/news/a122"
+      },
+      {
+        "label": "ヒビノインターサウンド｜QSC社、Q-SYS関連製品の国内輸入販売業務を開始（2022年）",
+        "url": "https://www.hibino-intersound.co.jp/information/6885.html"
+      },
+      {
+        "label": "ヒビノインターサウンド（取扱ブランド一覧）",
+        "url": "https://www.hibino-intersound.co.jp/"
+      },
+      {
+        "label": "tvONE｜オートメーション（「Q-シス」の表記）",
+        "url": "https://tvone.com/ja/about/creative-partnerships/automation"
+      },
+      {
+        "label": "AMX｜MUSE Controllers",
+        "url": "https://www.amx.com/en-US/product_families/muse-controllers"
+      },
+      {
+        "label": "AMX｜NetLinx NX Controllers",
+        "url": "https://www.amx.com/en-US/product_families/netlinx-nx-controllers"
+      },
+      {
+        "label": "AMX｜Varia",
+        "url": "https://www.amx.com/en-US/product_families/varia"
+      },
+      {
+        "label": "HARMAN｜MU-Series Automation Controllers Instruction Manual（2024年1月22日版、B&H掲載）",
+        "url": "https://www.bhphotovideo.com/lit_files/1224260.pdf"
+      },
+      {
+        "label": "HARMAN｜AMX MUSE Programming Guide rev. 1.7",
+        "url": "https://adn.harmanpro.com/site_elements/resources/26380_1772840319/AMX%20MUSE%2C%20Programming%20Guide%2C%20rev_1-7_original.pdf"
+      },
+      {
+        "label": "HARMAN｜AMX MUSE Automator User Guide rev. 1.3",
+        "url": "https://adn.harmanpro.com/site_elements/resources/26343_1771000108/AMX%20MUSE,%20Automator%20User%20Guide,%20rev_1-3_original.pdf"
+      },
+      {
+        "label": "HARMAN｜AMX MUSE発表（2023年9月20日）",
+        "url": "https://pro.harman.com/news/amx-introduces-amx-muse-automation-platform-and-four-new-controllers"
+      },
+      {
+        "label": "HARMAN Professional Forums｜AMX Muse",
+        "url": "https://proforums.harman.com/amx/discussion/139041/amx-muse"
+      },
+      {
+        "label": "HARMAN｜AMX Varia G5 Control Persona",
+        "url": "https://pro.harman.com/insights/amx/enterprise-av-control-amx-varia-g5-control-persona/"
+      },
+      {
+        "label": "HARMAN｜AMX買収完了（2014年6月13日）",
+        "url": "https://news.harman.com/releases/harman-completes-acquisition-of-amx"
+      },
+      {
+        "label": "ヒビノエレクトリ｜AMX 日本語サイト",
+        "url": "https://amxjp.net/"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-1000",
+        "url": "https://amxjp.net/MU-1000.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-1300",
+        "url": "https://amxjp.net/MU-1300.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-2300",
+        "url": "https://amxjp.net/MU-2300.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MU-3300",
+        "url": "https://amxjp.net/MU-3300.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-1200",
+        "url": "https://amxjp.net/NX-1200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-2200",
+        "url": "https://amxjp.net/NX-2200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-3200",
+        "url": "https://amxjp.net/NX-3200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NX-4200",
+        "url": "https://amxjp.net/NX-4200.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-SL50",
+        "url": "https://amxjp.net/VARIA-SL50.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-SL80",
+        "url": "https://amxjp.net/VARIA-SL80.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-100",
+        "url": "https://amxjp.net/VARIA-100.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-80",
+        "url": "https://amxjp.net/VARIA-80.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜VARIA-150",
+        "url": "https://amxjp.net/VARIA-150.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜MT-1002（在庫限りの表示）",
+        "url": "https://amxjp.net/MT-1002.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜TPC-IPA（TPControlのライセンス）",
+        "url": "https://amxjp.net/TPC-IPA.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜DVX-3266-4K",
+        "url": "https://amxjp.net/DVX-3266-4K.html"
+      },
+      {
+        "label": "ヒビノエレクトリ｜NMX-ENC-N2612S（SVSI）",
+        "url": "https://amxjp.net/NMX-ENC-N2612S.html"
+      },
+      {
+        "label": "サウンドビジョン｜AMX",
+        "url": "https://www.soundvision.co.jp/corporate_product/avsystem/amx/"
+      },
+      {
+        "label": "d&b audiotechnik｜AMXとの統合",
+        "url": "https://www.dbaudio.com/jp/ja/solutions/integration-and-interoperability/amx/"
+      },
+      {
+        "label": "レスター｜讀賣テレビ放送 ホール映像音響設備",
+        "url": "https://www.restargp.com/service/case/solutions200501ytv/"
+      },
+      {
+        "label": "HARMAN｜Seongnam Arts Center の導入事例",
+        "url": "https://pro.harman.com/case_studies/seongnam-arts-center-south-korea"
+      },
+      {
+        "label": "Smart Workplace Guide｜Crestron vs AMX vs Extron",
+        "url": "https://smartworkplaceguide.com/av-technology/crestron-vs-amx-vs-extron-2026-av-control-system-compared/"
+      },
+      {
+        "label": "ENTTEC｜A Short History of DMX512（AMX192）",
+        "url": "https://support.enttec.com/dmx/dmx-basics/a-short-history-of-dmx512"
+      },
+      {
+        "label": "Wikipedia｜AMX192",
+        "url": "https://en.wikipedia.org/wiki/AMX192"
+      },
+      {
+        "label": "Blackmagic Design｜ATEM SDI",
+        "url": "https://www.blackmagicdesign.com/products/atemsdi/gettingstarted"
+      },
+      {
+        "label": "Epson｜Projector range guide",
+        "url": "https://www.epson.co.nz/brochures/Projector%20range%20guide%20August%202025.pdf"
+      }
+    ]
+  },
+  {
     "id": "2027-01-02-01",
     "date": "2027-01-02",
     "title": "機材にKobra（K-array）を追加",
